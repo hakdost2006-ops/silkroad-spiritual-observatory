@@ -8,6 +8,7 @@ import { PageHeader, Panel, FieldLabel, Chip, Ornament } from "../components/ui-
 import { KubrawiyyaStory } from "../components/KubrawiyyaStory";
 import { YasawiyyaStory } from "../components/YasawiyyaStory";
 import { KhwajaganStory } from "../components/KhwajaganStory";
+import { NaqshbandiyyaMasthead } from "../components/NaqshbandiyyaMasthead";
 import {
   ArrowRight,
   BookOpenText,
@@ -271,6 +272,7 @@ function NaqshbandiyyaPage() {
 
   return (
     <div>
+      <NaqshbandiyyaMasthead />
       <section className="relative isolate overflow-hidden bg-lapis-deep text-ivory">
         {baha?.image && (
           <img

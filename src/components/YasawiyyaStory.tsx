@@ -1,3 +1,4 @@
+import { YasaviyyaMasthead } from "./YasaviyyaMasthead";
 import { Link } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 import {
@@ -39,6 +40,7 @@ const chapterLabels = [
 export function YasawiyyaStory() {
   return (
     <div>
+      <YasaviyyaMasthead />
       <section className="relative isolate min-h-[78vh] overflow-hidden bg-lapis-deep text-ivory">
         <img
           src={mausoleumImage}
