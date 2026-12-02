@@ -11,6 +11,8 @@ import {
   kubraWorks,
 } from "../data/kubra-corpus";
 import kubraIllustration from "../assets/kubra/najm-al-din-kubra-devotional-illustration.webp";
+import { KhwajaganMasthead } from "../components/KhwajaganMasthead";
+import { KubrawiyyaMasthead } from "../components/KubrawiyyaMasthead";
 import { PageHeader, Panel, FieldLabel, Ornament } from "../components/ui-primitives";
 import { MapPin, Route as RouteIcon } from "lucide-react";
 
@@ -52,9 +54,17 @@ function MasterPage() {
       ? masterReadings
       : library.filter((item) => item.order === master.order)
   ).slice(0, 4);
+  const collectionTheme =
+    master.order === "kubrawiyya"
+      ? "kubrawiyya-theme"
+      : master.order === "khwajagan"
+        ? "khwajagan-theme"
+        : undefined;
 
   return (
-    <div>
+    <div className={collectionTheme}>
+      {master.order === "kubrawiyya" && <KubrawiyyaMasthead />}
+      {master.order === "khwajagan" && <KhwajaganMasthead />}
       <PageHeader eyebrow={order?.name} title={master.name} intro={master.impact} />
       {master.image && (
         <section className="border-b border-gold/25 bg-parchment">

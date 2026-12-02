@@ -3,6 +3,8 @@ import { ArrowLeft, Landmark, MapPin, Network, UserRound } from "lucide-react";
 import { getSite } from "../data/sites";
 import { getMaster } from "../data/masters";
 import { getOrder } from "../data/orders";
+import { KhwajaganMasthead } from "../components/KhwajaganMasthead";
+import { KubrawiyyaMasthead } from "../components/KubrawiyyaMasthead";
 import { PageHeader, Panel, FieldLabel } from "../components/ui-primitives";
 
 export const Route = createFileRoute("/sites/$slug")({
@@ -24,8 +26,18 @@ export const Route = createFileRoute("/sites/$slug")({
 
 function SitePage() {
   const { site } = Route.useLoaderData();
+  const collectionTheme = site.orders.includes("kubrawiyya")
+    ? "kubrawiyya-theme"
+    : site.orders.includes("khwajagan")
+      ? "khwajagan-theme"
+      : undefined;
+
   return (
-    <div>
+    <div className={collectionTheme}>
+      {site.orders.includes("kubrawiyya") && <KubrawiyyaMasthead />}
+      {!site.orders.includes("kubrawiyya") && site.orders.includes("khwajagan") && (
+        <KhwajaganMasthead />
+      )}
       <PageHeader
         eyebrow={`${site.city} · ${site.country}`}
         title={site.name}

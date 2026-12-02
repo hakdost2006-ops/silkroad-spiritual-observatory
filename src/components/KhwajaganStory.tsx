@@ -14,6 +14,7 @@ import mapImg from "../assets/silk-road-map.jpg";
 import { getMaster } from "../data/masters";
 import { masterDeepReadings } from "../data/master-deep-readings";
 import { khwajaganLibrary } from "../data/khwajagan-library";
+import { KhwajaganMasthead } from "./KhwajaganMasthead";
 
 const masters = [
   {
@@ -182,7 +183,8 @@ const sacredPlaces = [
 
 export function KhwajaganStory() {
   return (
-    <div>
+    <div className="khwajagan-theme">
+      <KhwajaganMasthead pageTitle />
       <section className="relative isolate overflow-hidden bg-lapis-deep text-ivory">
         <img
           src={mapImg}
@@ -190,14 +192,14 @@ export function KhwajaganStory() {
           className="absolute inset-0 h-full w-full object-cover opacity-20"
         />
         <div className="absolute inset-0 bg-lapis-deep/80" />
-        <div className="relative mx-auto max-w-7xl px-5 py-20 lg:px-8 lg:py-28">
+        <div className="relative mx-auto max-w-7xl px-5 py-16 lg:px-8 lg:py-20">
           <div className="flex items-center gap-3 text-[11px] uppercase tracking-[0.3em] text-gold">
             <Network className="h-4 w-4" />
             Masters of Wisdom
           </div>
-          <h1 className="mt-5 max-w-4xl font-serif text-5xl leading-[1.02] md:text-7xl">
-            The Khwajagan
-          </h1>
+          <h2 className="mt-5 max-w-4xl font-serif text-5xl leading-[1.02] md:text-7xl">
+            A path shaped in companionship
+          </h2>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ivory/80 md:text-xl">
             The Path of the Masters: Central Asian teachers, places, and teaching communities. It is
             not one uninterrupted medieval institution, but a living field from which the Yasawiyya
@@ -590,7 +592,12 @@ export function KhwajaganStory() {
                 <h3 className="mt-2 font-serif text-3xl text-gold-soft">{site.place}</h3>
                 <p className="mt-4 text-sm leading-relaxed text-ivory/70">{site.body}</p>
                 <Link
-                  to={site.to}
+                  {...(site.to === "/map"
+                    ? { to: "/map" as const }
+                    : {
+                        to: "/sites/$slug" as const,
+                        params: { slug: site.to.slice("/sites/".length) },
+                      })}
                   className="mt-6 inline-flex items-center gap-2 border-b border-gold/60 pb-1 text-sm text-gold-soft hover:text-ivory"
                 >
                   Locate in the Atlas <MapPinned className="h-3.5 w-3.5" />

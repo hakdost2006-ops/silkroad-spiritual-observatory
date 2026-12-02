@@ -21,6 +21,7 @@ import {
   kubrawiyyaRoute,
   type KubrawiyyaJourneyChapter,
 } from "../data/kubrawiyya-journey";
+import { KubrawiyyaMasthead } from "./KubrawiyyaMasthead";
 import { Panel } from "./ui-primitives";
 
 const chapterLabels = [
@@ -39,8 +40,9 @@ export function KubrawiyyaStory() {
   const hamadani = getMaster("ali-hamadani");
 
   return (
-    <div>
-      <section className="relative isolate min-h-[78vh] overflow-hidden bg-lapis-deep text-ivory">
+    <div className="kubrawiyya-theme">
+      <KubrawiyyaMasthead pageTitle />
+      <section className="relative isolate min-h-[62vh] overflow-hidden bg-lapis-deep text-ivory">
         <img
           src={kubraMausoleumExterior}
           alt="Mausoleum of Najm al-Din Kubra at Kunya-Urgench"
@@ -48,12 +50,14 @@ export function KubrawiyyaStory() {
         />
         <div className="absolute inset-0 bg-lapis-deep/72" />
         <div className="absolute inset-0 bg-gradient-to-t from-lapis-deep via-lapis-deep/25 to-lapis-deep/45" />
-        <div className="relative mx-auto flex min-h-[78vh] max-w-7xl items-end px-5 pb-16 pt-32 lg:px-8 lg:pb-20">
+        <div className="relative mx-auto flex min-h-[62vh] max-w-7xl items-end px-5 pb-16 pt-24 lg:px-8 lg:pb-20">
           <div className="max-w-5xl">
             <div className="flex items-center gap-3 text-[11px] uppercase tracking-[0.28em] text-gold">
               <RouteIcon className="h-4 w-4" /> Biography of an order
             </div>
-            <h1 className="mt-5 font-serif text-6xl leading-none md:text-8xl">Kubrawiyya</h1>
+            <h2 className="mt-5 max-w-3xl font-serif text-5xl leading-none md:text-7xl">
+              A spiritual house in motion
+            </h2>
             <p className="mt-6 max-w-3xl font-serif text-2xl leading-relaxed text-ivory/90 md:text-3xl">
               Born from a traveller's search, formed in Khwarazm, scattered by conquest, and carried
               across Persia, Central Asia, Kashmir, India, and China.

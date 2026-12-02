@@ -145,6 +145,34 @@
   --sidebar-ring: oklch(0.551 0.027 264.364);
 }
 
+.kubrawiyya-theme {
+  --lapis-deep: #061e28;
+  --lapis: #17434a;
+  --turquoise: #3f817a;
+  --gold: #b9a16b;
+  --gold-soft: #d7c69b;
+  --ruby: #8c5342;
+  --primary: #17434a;
+  --primary-foreground: var(--ivory);
+  --accent: #b9a16b;
+  --accent-foreground: #061e28;
+  --ring: #b9a16b;
+}
+
+.khwajagan-theme {
+  --lapis-deep: #0b2b24;
+  --lapis: #285148;
+  --turquoise: #4f7b6b;
+  --gold: #b8a06c;
+  --gold-soft: #d8c69c;
+  --ruby: #875342;
+  --primary: #285148;
+  --primary-foreground: var(--ivory);
+  --accent: #b8a06c;
+  --accent-foreground: #0b2b24;
+  --ring: #b8a06c;
+}
+
 @layer base {
   * {
     border-color: var(--color-border);

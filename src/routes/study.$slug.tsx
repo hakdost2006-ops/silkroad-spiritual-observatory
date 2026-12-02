@@ -4,6 +4,7 @@ import { kubraStudySections, kubraStudySources } from "../data/kubra-study";
 import { yasawiStudySections, yasawiStudySources } from "../data/yasawi-study";
 import { kubraPrinciples } from "../data/kubra-corpus";
 import { PageHeader, Panel } from "../components/ui-primitives";
+import { KubrawiyyaMasthead } from "../components/KubrawiyyaMasthead";
 import kubraIllustration from "../assets/kubra/najm-al-din-kubra-devotional-illustration.webp";
 import kubraMausoleumExterior from "../assets/kubra/kunya-urgench-kubra-mausoleum-exterior.jpg";
 import kubraMausoleumPortal from "../assets/kubra/kunya-urgench-kubra-mausoleum-portal.jpg";
@@ -315,7 +316,8 @@ function HikmetWitnessPanel() {
 
 function KubraStudyPage() {
   return (
-    <div>
+    <div className="kubrawiyya-theme">
+      <KubrawiyyaMasthead />
       <PageHeader
         eyebrow="Long-form study · Kubrawiyya"
         title="Najm al-Dīn Kubrā: The Master of Inner Light"
