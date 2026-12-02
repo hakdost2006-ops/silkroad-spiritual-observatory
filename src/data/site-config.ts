@@ -8,5 +8,5 @@ export const siteConfig = {
   creditLine: "Munir Samarkandi and the Navoi Society, with AI assistance",
   licence: "CC BY-NC 4.0",
   licenceUrl: "https://creativecommons.org/licenses/by-nc/4.0/",
-  contactEmail: "",
+  contactEmail: "cocreatewithone@gmail.com",
 };
