@@ -7,6 +7,7 @@ import { masters } from "../data/masters";
 import { sites } from "../data/sites";
 import { timeline } from "../data/timeline";
 import { Ornament, SectionHeader, CardLink, Chip } from "../components/ui-primitives";
+import { publishedArticles } from "../data/journal";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -73,8 +74,8 @@ function Index() {
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <SectionHeader
             eyebrow="Featured Houses"
-            title="Sufi houses of the sober and the ecstatic"
-            intro="From the loud Turkic dhikr of the steppe to the silent engraved remembrance of Bukhara — five doorways into the Central Asian path."
+            title="Houses of remembrance"
+            intro="Voiced dhikr and silent dhikr, poetry and vigilance, vision and service: Central Asian Sufism spoke in more than one voice."
           />
           <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {featuredOrderSlugs.map((slug, i) => {
@@ -229,6 +230,47 @@ function Index() {
       </section>
 
       {/* NURSAFARDIYYA CTA */}
+      {/* JOURNAL AND ACADEMY */}
+      <section className="border-y border-gold/30 py-20">
+        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <SectionHeader
+              eyebrow="From the Journal"
+              title="New research every week"
+              intro="Short, sourced articles on the masters, schools, texts and history."
+            />
+            <Link to="/journal" className="inline-flex items-center gap-2 text-lapis-deep hover:text-ruby">
+              All articles <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
+            {publishedArticles.slice(0, 3).map((article) => (
+              <Link
+                key={article.slug}
+                to="/journal/$slug"
+                params={{ slug: article.slug }}
+                className="group flex flex-col border border-gold/25 bg-card p-6 transition-colors hover:border-gold"
+              >
+                <div className="text-[10px] uppercase tracking-[0.24em] text-gold">{article.category}</div>
+                <h3 className="mt-3 font-serif text-2xl leading-tight text-lapis-deep">{article.title}</h3>
+                <p className="mt-3 flex-1 text-sm leading-relaxed text-stone">{article.dek}</p>
+              </Link>
+            ))}
+          </div>
+          <Link
+            to="/academy"
+            className="mt-10 grid gap-4 bg-lapis-deep p-8 text-ivory transition-colors hover:bg-lapis md:grid-cols-[1fr_auto] md:items-center"
+          >
+            <div>
+              <div className="text-[10px] uppercase tracking-[0.26em] text-gold">Turaniya · the Sufi Atlas Academy</div>
+              <div className="mt-2 font-serif text-3xl">Learn the masters from their own texts, at your own pace</div>
+              <p className="mt-2 text-ivory/70">Course 1: Muhammad Parsa's Decisive Discourse.</p>
+            </div>
+            <ArrowRight className="h-6 w-6 text-gold" />
+          </Link>
+        </div>
+      </section>
+
       <section className="py-24 md:py-32 bg-parchment relative overflow-hidden">
         <div className="absolute inset-0 bg-tile-pattern opacity-25" aria-hidden />
         <div className="relative mx-auto max-w-4xl px-5 lg:px-8 text-center">

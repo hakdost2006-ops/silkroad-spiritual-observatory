@@ -69,7 +69,7 @@ export const nursafardiyyaPractices: NursafardiyyaPractice[] = [
     slug: "zikr-sema",
     title: "Zikr and Martial Cosmic Sema",
     kicker: "Voice, breath, movement",
-    body: "The tradition preserves awakening meditation through Zikr and a martial cosmic Sema dance language. This belongs in the portal as a core practice stream, with clear archival framing and safety notes.",
+    body: "The tradition preserves awakening meditation through Zikr and a martial cosmic Sema dance language.",
     sourceNote:
       "Official brochure: Nursafardiyya's awakening meditation (Zikr) and martial cosmic (Sema) dances, 2008.",
   },
@@ -93,7 +93,7 @@ export const nursafardiyyaPractices: NursafardiyyaPractice[] = [
     slug: "martial-arts",
     title: "Zurmergan Sufi Martial Arts",
     kicker: "Embodied vigilance",
-    body: "Nursafardiyya martial material connects discipline, movement, stance, and spiritual attention. It should be treated as a major visual section with book plates, posture diagrams, and historical context.",
+    body: "Nursafardiyya martial material connects discipline, movement, stance, and spiritual attention.",
     sourceNote:
       "Official book archive includes Zurmergan Sufi martial arts in pictures, beginning part, 2012.",
   },
@@ -155,7 +155,7 @@ export const nursafardiyyaTeachers: NursafardiyyaTeacher[] = [
     period: "1093-1166",
     place: "Sayram / Yasi, Turkistan",
     description:
-      "Ahmad Yassaviy stands first in this Nursafardiyya portal because the Qatron booklet says Sufi Tabib began his path through the Yassaviya way of spiritual perfection and regarded Yassaviy as a spiritual teacher. For the atlas, this makes the Yassaviyya current the direct lineage bridge into Nursafardiyya. Yassaviy is also a founding figure of Turkic Sufi poetry and communal remembrance; his legacy anchors the portal in Central Asian language, place, and devotional practice rather than in a generic Sufi genealogy.",
+      "Ahmad Yassaviy stands first here because the Qatron booklet says Sufi Tabib began his path through the Yassaviya way of spiritual perfection and regarded Yassaviy as a spiritual teacher. The Atlas records this as a spiritual affiliation claimed by the school, not a documented chain of teachers. Yassaviy is also a founding figure of Turkic Sufi poetry and communal remembrance; his legacy anchors the school's self-understanding in Central Asian language, place, and devotional practice rather than in a generic Sufi genealogy.",
     highlights: [
       "Earliest and primary lineage reference for this page.",
       "Associated with Turkic hikmat poetry, remembrance, and the sacred geography of Yasi/Turkistan.",
@@ -176,7 +176,7 @@ export const nursafardiyyaTeachers: NursafardiyyaTeacher[] = [
     description:
       "Safarboy Kushkarov is presented in the Qatron materials as the modern organizing teacher behind Nursafardiyya. The booklet describes his early life in the Jizzak region, his training in languages, his healing work with herbs, massage, pulse-reading, prayer, and internal breathing, and his return to Uzbekistan in the early 1990s after work abroad. He founded Yassaviy Turkiston and later related centers, then gathered Nursafardiyya into a practical school of medicine, movement, respiration, calligraphy, martial arts, choreography, cosmetology, and national tradition.",
     highlights: [
-      "Founder of the modern Nursafardiyya teaching structure represented in this portal.",
+      "Founder of the modern Nursafardiyya teaching structure presented here.",
       "Linked by the Qatron text to ancestral medicine, martial discipline, breathwork, and Uzbek cultural values.",
       "Presented through official Nursafardiyya visual identity until a verified portrait is supplied.",
     ],
@@ -193,7 +193,7 @@ export const nursafardiyyaTeachers: NursafardiyyaTeacher[] = [
     period: "2012 publication",
     place: "Tashkent",
     description:
-      "Ulugbek Kushkarov is credited on the 2012 illustrated Zurmergan manual. That manual frames Zurmergan as a Sufi martial art that should be studied with a master because the movement details, respiration system, power-center work, and combat application differ from ordinary martial systems. In the portal, he belongs inside the Zurmergan transmission section: not as a decorative biographical note, but as the named author through whom this martial stream becomes legible in text, image, and training sequence.",
+      "Ulugbek Kushkarov is credited on the 2012 illustrated Zurmergan manual. That manual frames Zurmergan as a Sufi martial art that should be studied with a master because the movement details, respiration system, power-center work, and combat application differ from ordinary martial systems. He is the named author through whom this martial stream is documented in text and image.",
     highlights: [
       "Named author of the official Zurmergan illustrated manual.",
       "Connects martial movement, breath, internal power, and master-guided study.",
@@ -518,7 +518,7 @@ export const silsilaNodes: SilsilaNode[] = [
   {
     id: "ahmad-yasawi",
     name: "Ahmad Yasawi",
-    dates: "c. 1093-1166",
+    dates: "d. 1166 (traditional)",
     place: "Yasi / Turkistan",
     order: "Yasaviyya",
     x: 36,
@@ -538,7 +538,7 @@ export const silsilaNodes: SilsilaNode[] = [
   {
     id: "ghujdawani",
     name: "Abd al-Khaliq Ghujdawani",
-    dates: "d. 1179",
+    dates: "12th century",
     place: "Ghujduwan",
     order: "Khwajagan",
     x: 39,
@@ -588,9 +588,9 @@ export const silsilaNodes: SilsilaNode[] = [
 ];
 
 export const silsilaLinks: SilsilaLink[] = [
-  { from: "ahmad-yasawi", to: "nursafardiyya", label: "Yassaviyya living practice context" },
-  { from: "yusuf-hamadani", to: "ahmad-yasawi", label: "Yasavi stream" },
-  { from: "yusuf-hamadani", to: "ghujdawani", label: "Khwajagan stream" },
-  { from: "ghujdawani", to: "bahauddin", label: "silent dhikr inheritance" },
-  { from: "bahauddin", to: "khwaja-ahrar", label: "Naqshbandi social flowering" },
+  { from: "ahmad-yasawi", to: "nursafardiyya", label: "Spiritual affiliation claimed by the school" },
+  { from: "yusuf-hamadani", to: "ahmad-yasawi", label: "Lineage tradition" },
+  { from: "yusuf-hamadani", to: "ghujdawani", label: "Lineage tradition" },
+  { from: "ghujdawani", to: "bahauddin", label: "Spiritual affiliation, through intermediate masters" },
+  { from: "bahauddin", to: "khwaja-ahrar", label: "Through Yaʿqub Charkhi" },
 ];

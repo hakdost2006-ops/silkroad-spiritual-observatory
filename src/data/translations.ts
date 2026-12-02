@@ -42,7 +42,7 @@ export const translationProjects: TranslationProject[] = [
     priority: "Phase 1",
     status: "Selected for translation",
     rationale:
-      "Respiration should become the first English foundation because breath connects zikr, meditation, healing, movement, and Zurmergan martial discipline.",
+      "Breath connects zikr, meditation, healing, movement and Zurmergan martial discipline in the school's teaching, so this book comes first.",
     websiteRole:
       "This pilot book will define the portal's vocabulary for breathwork and become the model for every later translated book page.",
     sourceBookIds: ["nafasiyoti-lat", "nafasiyoti-cyr"],
@@ -71,7 +71,7 @@ export const translationProjects: TranslationProject[] = [
     priority: "Phase 2",
     status: "Opening chapter translated",
     rationale:
-      "Medicine should follow respiration because it is one of Nursafardiyya's most active public fields and needs careful English framing.",
+      "Medicine is one of the school's most active public fields. It is presented as cultural history, never as medical advice.",
     websiteRole:
       "This book will anchor the Sufi Medicine section with cultural context, glossary, and clear non-medical-advice boundaries.",
     sourceBookIds: ["sufiy-tabobati-lat", "sufiy-tabobati-cyr"],
@@ -100,7 +100,7 @@ export const translationProjects: TranslationProject[] = [
     priority: "Phase 3",
     status: "Source preparation",
     rationale:
-      "The martial arts book should follow breathing and medicine so Zurmergan can be explained through breath, discipline, ethics, and safety.",
+      "Zurmergan is explained through breath, discipline and ethics, as the school's own books present it.",
     websiteRole:
       "This book will become the main English gateway into Zurmergan before the illustrated manual and movement levels are translated.",
     sourceBookIds: ["sufiy-jang-sanati-lat", "sufiy-jang-sanati-cyr"],
@@ -129,7 +129,7 @@ export const translationProjects: TranslationProject[] = [
     priority: "Phase 4",
     status: "English overview in development",
     rationale:
-      "The illustrated Zurmergan book is visually powerful, but it should come after the core martial vocabulary is established.",
+      "The illustrated introduction to Zurmergan follows once its vocabulary is settled in English.",
     websiteRole:
       "This book can become the first richly visual translation module with image plates, captions, and careful practice boundaries.",
     sourceBookIds: ["zurmergan-pictures-lat", "zurmergan-pictures-cyr"],

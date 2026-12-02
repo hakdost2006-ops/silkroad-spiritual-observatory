@@ -2,6 +2,8 @@ import { masters } from "./masters";
 import { orders } from "./orders";
 import { translationProjects } from "./translations";
 import { sites } from "./sites";
+import { letterLessons } from "./letters";
+import { publishedArticles } from "./journal";
 import { localeHref, localizedPaths, type Locale } from "../i18n/locale";
 
 export const siteOrigin = "https://sufiatlas.com";
@@ -12,6 +14,7 @@ const staticEnglishPaths = [
   "/about",
   "/academy",
   "/golden-sufi-center",
+  "/journal",
   "/library",
   "/library/idries-shah",
   "/lineage/naqshbandiyya",
@@ -20,6 +23,8 @@ const staticEnglishPaths = [
   "/nursafardiyya",
   "/orders",
   "/lineages",
+  "/sciences",
+  "/sciences/letters",
   "/studies",
   "/study/ahmad-yasawi",
   "/study/najm-al-din-kubra",
@@ -32,6 +37,8 @@ const dynamicEnglishPaths = [
   ...orders.map((order) => `/orders/${order.slug}`),
   ...sites.map((site) => `/sites/${site.slug}`),
   ...translationProjects.map((project) => `/translations/${project.slug}`),
+  ...letterLessons.map((lesson) => `/sciences/letters/${lesson.slug}`),
+  ...publishedArticles.map((article) => `/journal/${article.slug}`),
 ];
 
 export const indexableEnglishPaths = Array.from(

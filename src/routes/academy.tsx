@@ -1,174 +1,150 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  ArrowRight,
-  BookOpenText,
-  CircleCheck,
-  Compass,
-  FileSearch,
-  Route as RouteIcon,
-  ShieldCheck,
-} from "lucide-react";
+import { ArrowRight, BookOpenText, Lock, ShieldCheck } from "lucide-react";
 import silkRoadMap from "../assets/silk-road-map.jpg";
-import yasawiManuscript from "../assets/calligraphy/ahmad-yasawi-hikmet-manuscript.jpg";
+import { Ornament, Panel, SectionHeader, FieldLabel } from "../components/ui-primitives";
+import { courseOne, modernThemes, tiers, upcomingCourses } from "../data/turaniya";
 
 export const Route = createFileRoute("/academy")({
   head: () => ({
     meta: [
-      { title: "Sufi Atlas Academy | Central Asian Sufi History and Texts" },
+      { title: "Turaniya — the Sufi Atlas Academy" },
       {
         name: "description",
         content:
-          "A developing source-based online curriculum for studying Central Asian Sufi histories, writings, lineages, and sacred geography.",
+          "Self-paced courses on the masters and schools of Central Asian Sufism, built on their own texts. Begin with Muhammad Parsa's Decisive Discourse.",
       },
-      { property: "og:title", content: "Sufi Atlas Academy" },
+      { property: "og:title", content: "Turaniya — the Sufi Atlas Academy" },
       {
         property: "og:description",
         content:
-          "Foundational study of Central Asian Sufi histories, texts, lineages, and sacred geography.",
+          "Learn the masters and schools of Central Asian Sufism from their own texts, at your own pace.",
       },
     ],
   }),
-  component: AcademyPage,
+  component: TuraniyaPage,
 });
 
-const learningPath = [
-  [
-    "01",
-    "Foundations",
-    "Place Sufi traditions within Islam and within the history of Central Asia.",
-  ],
-  [
-    "02",
-    "Read Sources",
-    "Distinguish witness, transcription, translation, commentary, and interpretation.",
-  ],
-  [
-    "03",
-    "Follow Lineages",
-    "Read a silsila as spiritual memory and as a claim requiring historical evidence.",
-  ],
-  [
-    "04",
-    "Enter an Order Track",
-    "Study a school through its masters, writings, institutions, and living afterlives.",
-  ],
-  [
-    "05",
-    "Build a Cited Capstone",
-    "Make a careful argument whose sources, uncertainties, and limits remain visible.",
-  ],
-] as const;
+const statusLabel = {
+  "editor-reviewed": "Open",
+  "in-review": "In editorial review",
+  planned: "In preparation",
+} as const;
 
-const yasawiLessons = [
-  [
-    "The steppe and the oasis",
-    "Why Sayram, Otrar, Yasi, Bukhara, and Khwarazm formed more than a background to the tradition.",
-  ],
-  [
-    "Aḥmad Yasawī between history and sacred memory",
-    "How to honour the Arslan Baba narratives while distinguishing them from contemporary biography.",
-  ],
-  [
-    "How a hikmet reaches us",
-    "A guided comparison of manuscript culture, the 1904 and 1912 Kazan printings, and modern Uzbek editions.",
-  ],
-  [
-    "Four successor roads",
-    "Mansur Ata, Said Ata, Danishmand, and Hakim Ata as different forms of descent and transmission.",
-  ],
-  [
-    "The shrine as an archive",
-    "How the Timurid mausoleum, pilgrimage, architecture, and public memory continued the order's life.",
-  ],
-] as const;
-
-const sourceChain = [
-  ["Witness", "The manuscript, historical printing, object, or documented testimony itself."],
-  [
-    "Transcription",
-    "A readable rendering that records uncertainty rather than repairing it invisibly.",
-  ],
-  ["Translation", "A new-language reading accountable to the wording and structure of its source."],
-  [
-    "Commentary",
-    "Historical, linguistic, Qur'anic, and Sufi context kept distinct from the translated voice.",
-  ],
-  [
-    "Lesson",
-    "A learning experience that cites all four earlier layers and never erases their boundaries.",
-  ],
-] as const;
-
-function AcademyPage() {
+function TuraniyaPage() {
   return (
-    <div className="bg-background">
-      <section className="relative flex min-h-[78vh] items-end overflow-hidden border-b border-gold/30 text-ivory">
+    <div>
+      <section className="relative overflow-hidden border-b border-gold/30 bg-lapis-deep text-ivory">
         <img
           src={silkRoadMap}
-          alt="Historical map evoking the routes and cities of Central Asian Sufi traditions"
-          className="absolute inset-0 h-full w-full object-cover"
+          alt=""
+          className="absolute inset-0 h-full w-full object-cover opacity-20"
         />
-        <div className="absolute inset-0 bg-lapis-deep/80" aria-hidden />
-        <div className="relative mx-auto w-full max-w-7xl px-5 pb-16 pt-32 lg:px-8 lg:pb-20">
-          <div className="max-w-4xl">
-            <div className="text-[11px] uppercase tracking-[0.28em] text-gold">
-              Founding curriculum in development
-            </div>
-            <h1 className="mt-5 font-serif text-5xl leading-none sm:text-6xl lg:text-7xl">
-              Sufi Atlas Academy
-            </h1>
-            <p className="mt-7 max-w-3xl text-xl leading-relaxed text-ivory/85 md:text-2xl">
-              Study the histories, writings, geographies, and living afterlives of Central Asian
-              Sufi traditions through sources whose origins and limits remain visible.
-            </p>
-            <p className="mt-5 max-w-2xl border-l-2 border-gold pl-4 text-sm leading-relaxed text-ivory/65">
-              Historical and textual education only. The Academy is not a tariqa and does not offer
-              initiation, ritual authorization, personalized spiritual direction, or clinical care.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-x-7 gap-y-4 text-sm">
-              <a
-                href="#course-readiness"
-                className="inline-flex min-h-11 items-center gap-2 border-b border-gold text-ivory hover:text-gold"
-              >
-                Review the course roadmap <ArrowRight className="h-4 w-4" />
-              </a>
-              <a
-                href="#method"
-                className="inline-flex min-h-11 items-center gap-2 border-b border-ivory/35 text-ivory/80 hover:text-gold"
-              >
-                See how knowledge is built <ArrowRight className="h-4 w-4" />
-              </a>
-              <Link
-                to="/orders"
-                className="inline-flex min-h-11 items-center gap-2 border-b border-ivory/35 text-ivory/80 hover:text-gold"
-              >
-                Explore the research atlas <Compass className="h-4 w-4" />
-              </Link>
-            </div>
+        <div className="absolute inset-0 bg-star-tile opacity-[0.08]" aria-hidden />
+        <div className="relative mx-auto max-w-7xl px-5 py-20 lg:px-8 md:py-28">
+          <div className="text-[11px] uppercase tracking-[0.3em] text-gold">
+            The Sufi Atlas Academy
+          </div>
+          <h1 className="mt-4 font-serif text-6xl leading-none md:text-7xl">Turaniya</h1>
+          <p className="mt-6 max-w-2xl text-xl leading-relaxed text-ivory/80">
+            Learn the masters and schools of Central Asian Sufism from their own texts, at your own
+            pace. Turaniya takes its name from Turan, the old name for the lands beyond the Oxus
+            where these masters lived and taught.
+          </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <a
+              href="#course-one"
+              className="inline-flex items-center gap-2 bg-gold px-5 py-3 text-lapis-deep transition-colors hover:bg-gold-soft"
+            >
+              Begin with Course 1 <ArrowRight className="h-4 w-4" />
+            </a>
+            <a
+              href="#tiers"
+              className="inline-flex items-center gap-2 border border-gold/50 px-5 py-3 text-ivory transition-colors hover:border-gold"
+            >
+              How the school works
+            </a>
           </div>
         </div>
       </section>
 
-      <section className="border-b border-gold/25 bg-card">
-        <div className="mx-auto max-w-7xl px-5 py-16 lg:px-8">
-          <div className="grid gap-10 lg:grid-cols-[0.7fr_1.3fr]">
+      <section id="tiers" className="mx-auto max-w-7xl scroll-mt-28 px-5 py-20 lg:px-8">
+        <SectionHeader
+          eyebrow="Three tiers"
+          title="Foundations first, then the deeper sciences"
+          intro="Everyone begins with the primary texts. Each tier opens after the one before it, so that advanced study rests on a real grounding in the masters' own words."
+        />
+        <div className="mt-12 grid gap-5 lg:grid-cols-3">
+          {tiers.map((tier) => (
+            <Panel key={tier.id} className="flex flex-col">
+              <div className="flex items-baseline justify-between">
+                <span className="font-serif text-5xl text-gold">{tier.numeral}</span>
+                {tier.id === "advanced" ? (
+                  <Lock className="h-5 w-5 text-stone" />
+                ) : (
+                  <BookOpenText className="h-5 w-5 text-gold" />
+                )}
+              </div>
+              <h3 className="mt-3 font-serif text-3xl text-lapis-deep">{tier.name}</h3>
+              <div className="mt-1 text-xs uppercase tracking-[0.2em] text-stone">
+                {tier.access}
+              </div>
+              <p className="mt-4 flex-1 leading-relaxed text-stone">{tier.description}</p>
+              {tier.gate && (
+                <div className="mt-5 border-t border-gold/25 pt-4">
+                  <FieldLabel>Gate to the next tier</FieldLabel>
+                  <p className="text-sm leading-relaxed text-stone">{tier.gate}</p>
+                </div>
+              )}
+            </Panel>
+          ))}
+        </div>
+      </section>
+
+      <section id="course-one" className="scroll-mt-28 bg-parchment py-20">
+        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+          <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
             <div>
-              <Eyebrow>Learning path</Eyebrow>
-              <h2 className="mt-3 font-serif text-4xl leading-tight text-lapis-deep">
-                From orientation to responsible interpretation
+              <div className="text-[11px] uppercase tracking-[0.28em] text-gold">
+                Foundations · Course 1
+              </div>
+              <h2 className="mt-3 font-serif text-5xl leading-tight text-lapis-deep">
+                {courseOne.title}
               </h2>
+              <p className="mt-2 font-serif text-xl text-stone">{courseOne.subtitle}</p>
+              <p className="mt-6 leading-relaxed text-stone">{courseOne.description}</p>
+              <p className="mt-4 text-sm text-stone">{courseOne.author}</p>
+              <p className="mt-6 border-l-2 border-gold pl-4 text-sm leading-relaxed text-stone">
+                {courseOne.translationNote}
+              </p>
+              <Link
+                to="/journal/$slug"
+                params={{ slug: "parsa-decisive-discourse" }}
+                className="mt-6 inline-flex items-center gap-2 text-lapis-deep hover:text-ruby"
+              >
+                Read: Muhammad Parsa and The Decisive Discourse <ArrowRight className="h-4 w-4" />
+              </Link>
             </div>
-            <ol className="divide-y divide-gold/25 border-y border-gold/25">
-              {learningPath.map(([number, title, body]) => (
+            <ol className="space-y-3">
+              {courseOne.modules.map((module) => (
                 <li
-                  key={number}
-                  className="grid gap-3 py-5 sm:grid-cols-[3rem_12rem_1fr] sm:items-start"
+                  key={module.number}
+                  className="grid gap-4 border border-gold/25 bg-card p-5 sm:grid-cols-[auto_1fr_auto] sm:items-start"
                 >
-                  <span className="font-serif text-xl text-gold">{number}</span>
-                  <strong className="font-serif text-xl font-medium text-lapis-deep">
-                    {title}
-                  </strong>
-                  <span className="text-sm leading-relaxed text-stone">{body}</span>
+                  <span className="font-serif text-3xl text-gold">
+                    {String(module.number).padStart(2, "0")}
+                  </span>
+                  <div>
+                    <h3 className="font-serif text-2xl leading-tight text-lapis-deep">
+                      {module.title}
+                    </h3>
+                    <p className="mt-1 text-sm leading-relaxed text-stone">{module.question}</p>
+                    <p className="mt-2 text-xs text-stone/70">Printed pages {module.pages}</p>
+                  </div>
+                  <span
+                    className={`justify-self-start whitespace-nowrap border px-2.5 py-1 text-[10px] uppercase tracking-[0.18em] ${module.status === "editor-reviewed" ? "border-lapis-deep bg-lapis-deep text-ivory" : "border-gold/40 text-stone"}`}
+                  >
+                    {statusLabel[module.status]}
+                  </span>
                 </li>
               ))}
             </ol>
@@ -177,212 +153,69 @@ function AcademyPage() {
       </section>
 
       <section className="mx-auto max-w-7xl px-5 py-20 lg:px-8">
-        <div className="max-w-3xl">
-          <Eyebrow>First historical module</Eyebrow>
-          <h2 className="mt-3 font-serif text-4xl leading-tight text-lapis-deep md:text-5xl">
-            Reading the Yasawiyya
-          </h2>
-          <p className="mt-5 text-lg leading-relaxed text-stone">
-            A five-part guided study of how a Turkic devotional voice became a path, a textual
-            tradition, a network of communities, and a sacred geography. This preview teaches
-            historical method and source literacy; it does not teach private devotional practice.
-          </p>
-        </div>
-        <div className="mt-12 grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
-          <figure>
-            <img
-              src={yasawiManuscript}
-              alt="Detail from an Ahmad Yasawi hikmet manuscript witness"
-              className="h-[28rem] w-full object-cover object-top"
-            />
-            <figcaption className="mt-3 text-xs leading-relaxed text-stone">
-              Manuscript detail used as a historical witness, not as a decorative claim of direct
-              authorship. Source and rights information remain attached in the Atlas visual archive.
-            </figcaption>
-          </figure>
-          <div className="divide-y divide-gold/25 border-y border-gold/25">
-            {yasawiLessons.map(([title, body], index) => (
-              <article key={title} className="grid gap-3 py-6 sm:grid-cols-[2.5rem_1fr]">
-                <span className="font-serif text-2xl text-gold">{index + 1}</span>
-                <div>
-                  <h3 className="font-serif text-2xl text-lapis-deep">{title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-stone">{body}</p>
-                </div>
-              </article>
-            ))}
-            <div className="flex flex-wrap gap-6 py-6 text-sm">
-              <Link
-                to="/orders/$slug"
-                params={{ slug: "yasaviyya" }}
-                className="inline-flex min-h-11 items-center gap-2 border-b border-gold/60 text-lapis-deep hover:text-gold"
-              >
-                Read the Yasawiyya study <BookOpenText className="h-4 w-4" />
-              </Link>
-              <Link
-                to="/masters/$slug"
-                params={{ slug: "hakim-ata" }}
-                className="inline-flex min-h-11 items-center gap-2 border-b border-gold/60 text-lapis-deep hover:text-gold"
-              >
-                Meet Hakim Ata <RouteIcon className="h-4 w-4" />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="method" className="border-y border-gold/25 bg-parchment scroll-mt-20">
-        <div className="mx-auto max-w-7xl px-5 py-20 lg:px-8">
-          <div className="grid gap-10 lg:grid-cols-[0.75fr_1.25fr]">
-            <div>
-              <Eyebrow>Source method</Eyebrow>
-              <h2 className="mt-3 font-serif text-4xl leading-tight text-lapis-deep">
-                A lesson cannot erase the path by which knowledge arrived
-              </h2>
-            </div>
-            <div className="divide-y divide-gold/30 border-y border-gold/30">
-              {sourceChain.map(([title, body], index) => (
-                <details key={title} className="group py-5" open={index === 0}>
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-serif text-2xl text-lapis-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold">
-                    <span className="flex items-center gap-4">
-                      <span className="text-sm text-gold">0{index + 1}</span>
-                      {title}
-                    </span>
-                    <span
-                      className="text-gold transition-transform group-open:rotate-45"
-                      aria-hidden
-                    >
-                      +
-                    </span>
-                  </summary>
-                  <p className="ml-10 mt-3 max-w-2xl text-sm leading-relaxed text-stone">{body}</p>
-                </details>
+        <div className="grid gap-10 lg:grid-cols-2">
+          <div>
+            <SectionHeader eyebrow="Coming to Foundations" title="The next courses" />
+            <ul className="mt-8 space-y-4">
+              {upcomingCourses.map((course) => (
+                <li key={course.title} className="border-l-2 border-gold/50 pl-4">
+                  <h3 className="font-serif text-2xl text-lapis-deep">{course.title}</h3>
+                  <p className="mt-1 leading-relaxed text-stone">{course.text}</p>
+                </li>
               ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="course-readiness"
-        className="mx-auto w-full max-w-7xl scroll-mt-20 overflow-hidden px-5 py-20 lg:px-8"
-      >
-        <div className="grid w-full min-w-0 gap-12 lg:grid-cols-2">
-          <div className="min-w-0">
-            <Eyebrow>Course readiness</Eyebrow>
-            <h2 className="mt-3 font-serif text-4xl text-lapis-deep">
-              Open only when the sources are ready
-            </h2>
-            <div className="mt-8 w-full max-w-full overflow-x-auto border-y border-gold/25">
-              <table className="w-full min-w-[34rem] text-left text-sm">
-                <thead className="border-b border-gold/25 text-[10px] uppercase tracking-[0.2em] text-gold">
-                  <tr>
-                    <th className="py-3 pr-5 font-medium">Track</th>
-                    <th className="py-3 pr-5 font-medium">State</th>
-                    <th className="py-3 font-medium">Next gate</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-gold/20 text-stone">
-                  <ReadinessRow
-                    track="Kubrawiyya"
-                    state="Pilot being prepared"
-                    gate="Independent textual and scholarly review"
-                  />
-                  <ReadinessRow
-                    track="Yasawiyya"
-                    state="Historical preview ready"
-                    gate="Hikmet collation and language review"
-                  />
-                  <ReadinessRow
-                    track="Khwajagan-Naqshbandiyya"
-                    state="Research dossier"
-                    gate="Formative Persian primary sources"
-                  />
-                  <ReadinessRow
-                    track="Comparative seminars"
-                    state="Closed"
-                    gate="Two order tracks must pass review"
-                  />
-                  <ReadinessRow
-                    track="Sufi medicine"
-                    state="Withheld"
-                    gate="Textual, rights, medical, and safety review"
-                  />
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <div className="min-w-0 border-l-4 border-gold bg-card p-7 md:p-9">
-            <div className="flex items-center gap-3 text-gold">
-              <ShieldCheck className="h-6 w-6" />
-              <Eyebrow>Authority and care</Eyebrow>
-            </div>
-            <h2 className="mt-4 font-serif text-3xl text-lapis-deep">
-              What this Academy will not pretend to be
-            </h2>
-            <ul className="mt-7 space-y-4 text-sm leading-relaxed text-stone">
-              <Commitment>It does not initiate students or certify spiritual authority.</Commitment>
-              <Commitment>
-                It does not reconstruct private practices from books and fragments.
-              </Commitment>
-              <Commitment>It does not prescribe medical or mental-health treatment.</Commitment>
-              <Commitment>
-                It will not hide the use of learner data or uncited machine-generated claims.
-              </Commitment>
             </ul>
-            <p className="mt-8 border-t border-gold/25 pt-6 text-sm leading-relaxed text-stone">
-              The planned AI study companion will retrieve approved sources, cite substantive
-              answers, identify uncertainty, and refuse the roles of shaykh, mufti, therapist,
-              physician, and initiator. No learner-facing AI is active on this page.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="border-t border-gold/25 bg-lapis-deep text-ivory">
-        <div className="mx-auto grid max-w-7xl gap-8 px-5 py-16 lg:grid-cols-[0.8fr_1.2fr] lg:px-8">
-          <div className="flex items-start gap-4 text-gold">
-            <FileSearch className="mt-1 h-7 w-7" />
-            <span className="text-[10px] uppercase tracking-[0.25em]">Founding note</span>
           </div>
           <div>
-            <h2 className="font-serif text-4xl">Building slowly enough to be trustworthy</h2>
-            <p className="mt-5 max-w-3xl leading-relaxed text-ivory/70">
-              The Academy is being assembled from the Atlas research library, controlled
-              translations, and independent review. Courses open only after their sources, rights,
-              reviewers, accessibility, and safety controls are ready. This preview collects no
-              enrollment or payment information.
+            <SectionHeader eyebrow="Also open now" title="The Science of Letters" />
+            <p className="mt-6 leading-relaxed text-stone">
+              Five free foundation pages introduce the Arabic alphabet, abjad numbers and the history
+              of the science of letters from al-Būnī to Timurid Herat. Close reading of Ibn Turka
+              belongs to Studies; the full corpus to the Advanced School.
             </p>
+            <Link
+              to="/sciences/letters"
+              className="mt-6 inline-flex items-center gap-2 bg-lapis-deep px-5 py-3 text-ivory transition-colors hover:bg-lapis"
+            >
+              Open the foundation pages <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
         </div>
       </section>
+
+      <section className="bg-lapis-deep py-20 text-ivory">
+        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+          <div className="text-[11px] uppercase tracking-[0.28em] text-gold">Why this matters now</div>
+          <h2 className="mt-3 max-w-3xl font-serif text-5xl leading-tight">
+            Old masters, present questions
+          </h2>
+          <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {modernThemes.map((theme) => (
+              <div key={theme.title} className="border border-gold/25 bg-ivory/[0.04] p-6">
+                <h3 className="font-serif text-2xl text-gold-soft">{theme.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-ivory/75">{theme.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-3xl px-5 py-20 lg:px-8">
+        <div className="flex items-center gap-3 text-gold">
+          <ShieldCheck className="h-5 w-5" />
+          <span className="text-[11px] uppercase tracking-[0.28em]">What Turaniya is not</span>
+        </div>
+        <ul className="mt-6 space-y-3 leading-relaxed text-stone">
+          <li>It is a school of history and texts. It is not a tariqa, and it gives no initiation, spiritual authorization or personal guidance.</li>
+          <li>It describes practices as the sources describe them. It does not teach dhikr, breathwork, retreat or healing as exercises.</li>
+          <li>It gives no medical, psychological or religious rulings.</li>
+          <li>Course materials are AI-assisted and reviewed by the editors before they open. Each lesson shows its review status and the pages it draws on.</li>
+        </ul>
+        <Ornament className="my-12" />
+        <p className="text-sm leading-relaxed text-stone">
+          Learner accounts, progress tracking and Advanced School enrolment are in development. This
+          page collects no personal or payment information.
+        </p>
+      </section>
     </div>
-  );
-}
-
-function Eyebrow({ children }: { children: React.ReactNode }) {
-  return <span className="text-[10px] uppercase tracking-[0.25em] text-gold">{children}</span>;
-}
-
-function ReadinessRow({ track, state, gate }: { track: string; state: string; gate: string }) {
-  return (
-    <tr>
-      <th className="py-4 pr-5 font-serif text-lg font-medium text-lapis-deep">{track}</th>
-      <td className="py-4 pr-5">
-        <span className="inline-flex items-center gap-2">
-          <CircleCheck className="h-4 w-4 text-gold" />
-          {state}
-        </span>
-      </td>
-      <td className="py-4">{gate}</td>
-    </tr>
-  );
-}
-
-function Commitment({ children }: { children: React.ReactNode }) {
-  return (
-    <li className="flex gap-3">
-      <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-gold" />
-      <span>{children}</span>
-    </li>
   );
 }

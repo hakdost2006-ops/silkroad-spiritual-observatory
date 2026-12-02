@@ -66,6 +66,7 @@ export const navigationCopy: Record<
       {
         label: "Library",
         items: [
+          { label: "Journal", description: "New research every week", href: "/journal" },
           {
             label: "Catalogue",
             description: "Texts, manuscripts, and scholarship",
@@ -93,7 +94,11 @@ export const navigationCopy: Record<
           },
         ],
       },
-      { label: "Academy", href: "/academy", items: [] },
+      {
+        label: "Sciences",
+        items: [{ label: "The Science of Letters", description: "Alphabet, abjad and the lettrist tradition", href: "/sciences/letters" }],
+      },
+      { label: "Turaniya", href: "/academy", items: [] },
     ],
     about: "About",
     search: "Search",
@@ -146,6 +151,7 @@ export const navigationCopy: Record<
       {
         label: "Kutubxona",
         items: [
+          { label: "Jurnal", description: "Har hafta yangi tadqiqot", href: "/journal" },
           {
             label: "Katalog",
             description: "Matnlar, qo‘lyozmalar va tadqiqotlar",
@@ -173,7 +179,11 @@ export const navigationCopy: Record<
           },
         ],
       },
-      { label: "Akademiya", href: "/academy", items: [] },
+      {
+        label: "Ilmlar",
+        items: [{ label: "Ilm al-huruf", description: "Alifbo, abjad va harflar ilmi an’anasi", href: "/sciences/letters" }],
+      },
+      { label: "Turaniya", href: "/academy", items: [] },
     ],
     about: "Biz haqimizda",
     search: "Qidiruv",
@@ -218,6 +228,7 @@ export const navigationCopy: Record<
       {
         label: "Библиотека",
         items: [
+          { label: "Журнал", description: "Новые исследования каждую неделю", href: "/journal" },
           {
             label: "Каталог",
             description: "Тексты, рукописи и исследования",
@@ -245,7 +256,11 @@ export const navigationCopy: Record<
           },
         ],
       },
-      { label: "Академия", href: "/academy", items: [] },
+      {
+        label: "Науки",
+        items: [{ label: "Наука о буквах", description: "Алфавит, абджад и традиция науки о буквах", href: "/sciences/letters" }],
+      },
+      { label: "Турания", href: "/academy", items: [] },
     ],
     about: "О проекте",
     search: "Поиск",

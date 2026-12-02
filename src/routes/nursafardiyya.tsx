@@ -299,7 +299,7 @@ function NursafardiyyaPage() {
         <SectionHeader
           eyebrow="Knowledge Architecture"
           title="A living Uzbek archive of practice"
-          intro="Instead of one flat page, Nursafardiyya is now structured as a knowledge portal: doctrine, practice, healing, martial discipline, archive, centers, and lineage."
+          intro="Doctrine, practice, healing, martial discipline, archive, centers and lineage, as the school's own materials present them."
         />
         <Ornament className="my-12" />
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -361,16 +361,17 @@ function NursafardiyyaPage() {
           <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
               <div className="text-[11px] uppercase tracking-[0.28em] text-gold">
-                Silsila Bridge
+                Spiritual affiliation
               </div>
               <h2 className="mt-4 font-serif text-5xl leading-tight text-lapis-deep">
-                A Yassaviyya bridge into a contemporary Uzbek tradition
+                A Yassaviyya affiliation in a contemporary Uzbek school
               </h2>
               <p className="mt-6 leading-relaxed text-stone">
-                The Nursafardiyya materials point to Hoja Ahmad Yassaviy as the spiritual teacher
-                honored by Sufi Tabib. In this atlas, Nursafardiyya is therefore connected directly
-                to the Yassaviyya stream only. Kubrawiyya and Naqshbandiyya remain neighboring
-                Central Asian orders, not direct Nursafardiyya lineage links.
+                The Nursafardiyya materials name Hoja Ahmad Yassaviy as the spiritual teacher
+                honoured by the founder, Sufi Tabib. This is a spiritual affiliation claimed across
+                eight centuries, not a documented teacher-to-student chain, and the Atlas marks it
+                as living reception. Kubrawiyya and Naqshbandiyya are neighbouring Central Asian
+                orders, not part of this claim.
               </p>
               <Link
                 to="/lineages"
@@ -407,7 +408,7 @@ function NursafardiyyaPage() {
         <SectionHeader
           eyebrow="Teachers and Transmission"
           title="Ahmad Yassaviy first, then the living transmitters"
-          intro="The page now starts the Nursafardiyya lineage story with Ahmad Yassaviy, then follows the modern teachers and authors named in the official archive."
+          intro="The school honours Ahmad Yassaviy as its spiritual reference. The modern teachers and authors below are those named in its official archive."
         />
         <div className="mt-12 space-y-8">
           {nursafardiyyaTeachers.map((teacher, index) => (
@@ -514,8 +515,7 @@ function NursafardiyyaPage() {
                 >
                   <div>
                     <div className="text-[10px] uppercase tracking-[0.24em] text-gold">
-                      Direction {String(direction.number).padStart(2, "0")} ·{" "}
-                      {direction.translationPriority}
+                      Direction {String(direction.number).padStart(2, "0")}
                     </div>
                     <h3 className="mt-2 font-serif text-3xl leading-tight text-gold-soft">
                       {direction.title}
@@ -523,12 +523,9 @@ function NursafardiyyaPage() {
                     <p className="mt-3 text-sm leading-relaxed text-ivory/70">
                       {direction.qatronDescription}
                     </p>
-                    <p className="mt-4 text-sm leading-relaxed text-ivory/85">
-                      {direction.designIntent}
-                    </p>
                     <div className="mt-5 border-l border-gold/40 pl-4">
                       <div className="text-[10px] uppercase tracking-[0.22em] text-gold">
-                        Portal question
+                        Guiding question
                       </div>
                       <p className="mt-2 text-sm italic leading-relaxed text-ivory/70">
                         {direction.portalQuestion}
@@ -560,7 +557,7 @@ function NursafardiyyaPage() {
                       </div>
                     ) : (
                       <p className="mt-3 text-xs leading-relaxed text-ivory/55">
-                        Source mapping for this direction is in progress.
+                        No source book is linked to this direction yet.
                       </p>
                     )}
                     <div className="mt-5 flex flex-wrap gap-2">
@@ -586,7 +583,7 @@ function NursafardiyyaPage() {
         <SectionHeader
           eyebrow="Zurmergan Lineage"
           title="Sufi martial arts as disciplined transmission"
-          intro="The official materials frame Zurmergan as a serious master-guided system, not a performance layer. It belongs in the portal as a dedicated strand with teacher, manual, principles, and safety boundaries."
+          intro="The official materials present Zurmergan as a master-guided system of movement, breath and ethical formation rather than a performance art."
         />
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {zurmerganPrinciples.map((principle) => (
@@ -830,8 +827,8 @@ function NursafardiyyaPage() {
             <Sword className="h-7 w-7 text-gold" />
             <h2 className="mt-4 font-serif text-3xl text-lapis-deep">Martial boundary</h2>
             <p className="mt-3 text-stone leading-relaxed">
-              Martial arts materials should become visual learning pages with posture plates,
-              context, and careful practice disclaimers.
+              Martial arts materials are described from the school's published manuals. They are
+              not training instructions; Zurmergan is taught in person by its own teachers.
             </p>
           </Panel>
           <Panel>

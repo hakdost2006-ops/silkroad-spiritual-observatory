@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, BookOpen, Languages, Layers3 } from "lucide-react";
 import { Chip, PageHeader, SectionHeader } from "../components/ui-primitives";
+import { atlasEditions } from "../data/editions";
 import {
   getProjectBooks,
   getProjectDirections,
@@ -11,13 +12,13 @@ import {
 export const Route = createFileRoute("/translations/")({
   head: () => ({
     meta: [
-      { title: "Translation Library — Sufi Atlas" },
+      { title: "Translations — Sufi Atlas" },
       {
         name: "description",
         content:
-          "A source-aware English reading program for the Nursafardiyya Uzbek book archive, with official editions, terminology, context, and carefully prepared public pages.",
+          "The Atlas's English editions of Navoi, Muhammad Parsa, Ibn Turka and Najm al-Din Kubra, and its reading program for the Nursafardiyya book archive.",
       },
-      { property: "og:title", content: "Nursafardiyya Translation Library" },
+      { property: "og:title", content: "Sufi Atlas Translations" },
       {
         property: "og:description",
         content:
@@ -32,27 +33,38 @@ function TranslationLibraryPage() {
   return (
     <div>
       <PageHeader
-        eyebrow="Translation Library"
-        title="From Uzbek source books to English reading pages"
-        intro="A source-aware bridge between the official Nursafardiyya editions and the English portal. Each book is approached through bibliographic context, terminology, translation, and editorial review."
+        eyebrow="Translations"
+        title="The masters in English"
+        intro="The Atlas translates primary texts of Central Asian Sufism that have never been available in English. Every edition names its source and shows how far its review has gone."
       />
 
       <section className="mx-auto max-w-7xl px-5 lg:px-8 py-16">
-        <div className="grid gap-5 md:grid-cols-4">
-          {[
-            ["4", "foundation projects"],
-            ["3", "core knowledge fields"],
-            ["14", "Qatron directions"],
-            ["English", "public layer"],
-          ].map(([value, label]) => (
-            <div key={label} className="border border-gold/25 bg-card p-5">
-              <div className="font-serif text-4xl text-lapis-deep">{value}</div>
-              <div className="mt-2 text-[10px] uppercase tracking-[0.22em] text-stone/65">
-                {label}
-              </div>
-            </div>
+        <SectionHeader eyebrow="Atlas editions" title="Four foundational texts" />
+        <div className="mt-10 grid gap-5 md:grid-cols-2">
+          {atlasEditions.map((edition) => (
+            <article key={edition.original} className="flex flex-col border border-gold/25 bg-card p-6">
+              <div className="text-[10px] uppercase tracking-[0.24em] text-gold">{edition.language}</div>
+              <h2 className="mt-2 font-serif text-3xl leading-tight text-lapis-deep">{edition.title}</h2>
+              <p className="font-serif text-lg italic text-stone">{edition.original}</p>
+              <p className="mt-1 text-sm text-stone">{edition.author}</p>
+              <dl className="mt-5 flex-1 space-y-2 text-sm text-stone">
+                <div><dt className="inline text-lapis-deep">Source: </dt><dd className="inline">{edition.source}</dd></div>
+                <div><dt className="inline text-lapis-deep">Extent: </dt><dd className="inline">{edition.extent}</dd></div>
+                <div><dt className="inline text-lapis-deep">Review: </dt><dd className="inline">{edition.status}</dd></div>
+                <div><dt className="inline text-lapis-deep">On the site: </dt><dd className="inline">{edition.use}</dd></div>
+              </dl>
+              {edition.href && (
+                <a href={edition.href} className="mt-5 inline-flex items-center gap-2 text-sm text-lapis-deep hover:text-ruby">
+                  About this edition <ArrowRight className="h-4 w-4" />
+                </a>
+              )}
+            </article>
           ))}
         </div>
+        <p className="mt-6 max-w-3xl text-xs leading-relaxed text-stone/80">
+          All four are AI-assisted research translations by Munir Samarkandi and the Navoi Society,
+          checked by the editor. See <a href="/about#ai" className="underline decoration-gold/50">how AI is used</a>.
+        </p>
       </section>
 
       <section className="bg-lapis-deep py-18 text-ivory">
@@ -88,9 +100,9 @@ function TranslationLibraryPage() {
 
       <section className="mx-auto max-w-7xl px-5 lg:px-8 py-20">
         <SectionHeader
-          eyebrow="Foundation Sequence"
-          title="Build the English foundation"
-          intro="The first English layer follows breath, healing, and martial discipline. Together these fields establish a coherent vocabulary for later work on poetry, history, and specialized movement manuals."
+          eyebrow="Nursafardiyya reading program"
+          title="Nursafardiyya books in English"
+          intro="English reading pages for the published Uzbek books of the Nursafardiyya school, beginning with breath, healing and martial discipline. The books themselves remain with the school."
         />
         <div className="mt-12 space-y-5">
           {translationProjects.map((project) => {
@@ -113,9 +125,6 @@ function TranslationLibraryPage() {
                   <div className="mt-2 text-sm italic text-stone/75">{project.title}</div>
                   <p className="mt-5 max-w-4xl text-lg leading-relaxed text-stone">
                     {project.rationale}
-                  </p>
-                  <p className="mt-4 max-w-4xl leading-relaxed text-stone/80">
-                    {project.websiteRole}
                   </p>
                   <div className="mt-5 flex flex-wrap gap-2">
                     {directions.map((direction) => (

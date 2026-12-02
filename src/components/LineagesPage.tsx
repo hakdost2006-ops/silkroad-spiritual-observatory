@@ -90,13 +90,21 @@ export function LineagesPage() {
 
             <Panel>
               <div className="text-[10px] uppercase tracking-[0.28em] text-gold">
-                Next Build Layer
+                Kinds of link
               </div>
               <ul className="mt-4 space-y-3 text-sm text-stone">
-                <li>Attach each node to a master biography.</li>
-                <li>Add route lines across the sacred map.</li>
-                <li>Separate verified historical links from devotional inheritance.</li>
-                <li>Show present-day houses and centers in Uzbekistan.</li>
+                <li>
+                  <span className="text-lapis-deep">Documented:</span> a teacher-pupil relation
+                  supported by early sources.
+                </li>
+                <li>
+                  <span className="text-lapis-deep">Lineage tradition:</span> a link the order's
+                  own later genealogies record.
+                </li>
+                <li>
+                  <span className="text-lapis-deep">Spiritual affiliation:</span> a bond across
+                  time, such as a later school honouring an earlier master.
+                </li>
               </ul>
             </Panel>
           </aside>
@@ -108,7 +116,7 @@ export function LineagesPage() {
           <SectionHeader
             eyebrow="Lineage Notes"
             title="Masters, places, and houses"
-            intro="Each line below can become a researched path page with sources, dates, maps, texts, and downloadable archive materials."
+            intro="Each line below is one link in the chain, with the places it joins and what the link means."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {silsilaLinks.map((link) => {
