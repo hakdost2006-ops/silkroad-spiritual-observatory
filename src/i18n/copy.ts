@@ -1,8 +1,8 @@
 export const pageCopy = {
   uz: {
-    homeTitle: "Ipak yo‘li tasavvuf atlasi",
+    homeTitle: "Sufi Atlas",
     homeIntro:
-      "Markaziy Osiyo tariqatlari, ustozlari, muqaddas maskanlari, qo‘lyozmalari, shifo an’analari va ma’naviy amaliyotini birlashtiruvchi tirik atlas.",
+      "Markaziy Osiyo tasavvuf an’analari silsilalar, ustozlar, muqaddas maskanlar, qo‘lyozmalar, tafakkur tarixi va bugungi jamoalar orqali yoritiladi.",
     ordersTitle: "Markaziy Osiyo silsilalari",
     ordersIntro:
       "Ipak yo‘lining ma’naviy tasavvurini shakllantirgan to‘qqiz silsila va tirik tarmoq.",
@@ -11,12 +11,12 @@ export const pageCopy = {
       "Ustozlarning hayoti, hissasi va xotirasini saqlovchi ziyorat maskanlariga bag‘ishlangan tarjimai hol sahifalari.",
     libraryTitle: "Tasavvuf kutubxonasi",
     libraryIntro:
-      "Qo‘lyozmalar, tarjimalar, maqolalar va yozuvlar arxivi. Asarlar asl bibliografik nomlari bilan qayd etiladi; havolalar manba yoki huquq egasiga olib boradi.",
+      "Qo‘lyozmalar, tarjimalar, maqolalar va audio-video yozuvlarni qidirish mumkin bo‘lgan arxiv — tariqat, til, asr va format bo‘yicha saralanadi.",
     aboutTitle: "E’tibor bilan tuzilgan atlas",
     aboutIntro:
       "Markaziy Osiyo tariqatlari, ustozlari, ziyoratgohlari, qo‘lyozmalari va tirik amaliyotiga bag‘ishlangan ilmiy va ma’naviy arxiv.",
     aboutParagraphs: [
-      "Ipak yo‘li tasavvuf atlasi Markaziy Osiyoning buyuk tasavvuf an’analariga — Kubraviya, Yassaviya, Xojagon, Naqshbandiya va ularning tarmoqlariga — hamda O‘zbekistonning Nursafardiya kabi tirik an’analariga bag‘ishlangan o‘sib boruvchi arxivdir.",
+      "Sufi Atlas Markaziy Osiyoning buyuk tasavvuf tariqatlariga — Kubraviya, Yassaviya, Xojagon, Naqshbandiya va ularga aloqador tarmoqlarga — hamda O‘zbekistonning Nursafardiya kabi tirik an’analariga bag‘ishlangan o‘sib boruvchi arxivdir.",
       "Atlas muharrirlar va amaliyot ahli tomonidan olimlar va tirik ustozlar bilan muloqotda e’tibor bilan tuziladi. Tuzatishlar, hissalar va qo‘lyozmaga oid ma’lumotlar mamnuniyat bilan qabul qilinadi.",
     ],
     aboutSections: [
@@ -34,7 +34,7 @@ export const pageCopy = {
       ],
       [
         "Salomatlik materiallari",
-        "An’anaviy shifo va o‘simlik materiallari arxiv resurslari sifatida beriladi; ular tibbiy maslahat emas.",
+        "An’anaviy shifo va giyohlarga oid materiallar salomatlikka doir arxiv manbalari sifatida beriladi; ular tibbiy maslahat emas.",
       ],
     ],
     read: "O‘qish",
@@ -141,9 +141,9 @@ export const pageCopy = {
     retry: "Qayta urinish",
   },
   ru: {
-    homeTitle: "Суфийский атлас Шёлкового пути",
+    homeTitle: "Sufi Atlas",
     homeIntro:
-      "Живой атлас тарикатов, наставников, священных мест, рукописей, целительских традиций и духовной практики Центральной Азии.",
+      "Суфийские традиции Центральной Азии представлены через линии преемственности, наставников, священные места, рукописи, историю мысли и живые общины.",
     ordersTitle: "Силсилы Центральной Азии",
     ordersIntro:
       "Девять линий преемственности и живых ветвей, сформировавших духовное воображение Шёлкового пути.",
@@ -152,12 +152,12 @@ export const pageCopy = {
       "Биографические страницы об учителях, их вкладе и паломнических ландшафтах, сохраняющих их память.",
     libraryTitle: "Суфийская библиотека",
     libraryIntro:
-      "Архив рукописей, переводов, статей и записей. Произведения указаны под оригинальными библиографическими названиями; ссылки ведут к источнику или правообладателю.",
+      "Архив рукописей, переводов, статей и аудиовизуальных записей с возможностью поиска и фильтрами по тарикату, языку, веку и формату.",
     aboutTitle: "Атлас, составленный с заботой",
     aboutIntro:
       "Научный и духовно созвучный архив суфийских тарикатов, наставников, святынь, рукописей и живой практики Центральной Азии.",
     aboutParagraphs: [
-      "Суфийский атлас Шёлкового пути — растущий архив великих традиций центральноазиатского суфизма: Кубравийи, Ясавийи, Хваджаган, Накшбандийи и связанных ветвей, а также живых традиций, включая Нурсафардийю Узбекистана.",
+      "Sufi Atlas — растущий архив, посвящённый великим орденам центральноазиатского суфизма: Кубравийе, Ясавийе, Хваджаган, Накшбандийе и связанным с ними ветвям, а также живым традициям, включая Нурсафардийю Узбекистана.",
       "Атлас внимательно составляют редакторы и практикующие в диалоге с учёными и живыми наставниками. Исправления, дополнения и сведения о рукописях приветствуются.",
     ],
     aboutSections: [
@@ -175,7 +175,7 @@ export const pageCopy = {
       ],
       [
         "Материалы об оздоровлении",
-        "Традиционное целительство и растительные средства представлены как архивные материалы, а не медицинские рекомендации.",
+        "Традиционное целительство и материалы о травах представлены как архивные ресурсы об оздоровлении, а не как медицинские рекомендации.",
       ],
     ],
     read: "Читать",

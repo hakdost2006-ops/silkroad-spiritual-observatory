@@ -3,6 +3,9 @@ import { getMaster } from "../data/masters";
 import { getOrder } from "../data/orders";
 import { getSite } from "../data/sites";
 import { localeHref, useLocale } from "../i18n/locale";
+import { breadcrumbCopy } from "../i18n/breadcrumbs";
+import { translationIndexCopy } from "../i18n/translation-index";
+import { orderNames } from "../i18n/catalog";
 
 type Crumb = { label: string; href?: string };
 
@@ -63,16 +66,38 @@ function crumbsFor(path: string): Crumb[] {
 
 export function AtlasBreadcrumbs() {
   const { locale, path } = useLocale();
-  const crumbs = crumbsFor(path);
+  const localized = locale === "en" ? undefined : breadcrumbCopy[locale];
+  const [section, slug] = path.split("/").filter(Boolean);
+  const crumbs = crumbsFor(path).map((crumb, index, all) => {
+    if (locale === "en") return crumb;
+    const project =
+      section === "translations" && slug
+        ? translationIndexCopy[locale].projects[
+            slug as keyof (typeof translationIndexCopy)[typeof locale]["projects"]
+          ]
+        : undefined;
+    const finalLabel =
+      index === all.length - 1
+        ? (project?.title ?? (section === "orders" && slug ? orderNames[locale][slug] : undefined))
+        : undefined;
+    const terms = breadcrumbCopy[locale].terms;
+    return {
+      ...crumb,
+      label: finalLabel ?? terms[crumb.label as keyof typeof terms] ?? crumb.label,
+    };
+  });
   if (!crumbs.length) return null;
   return (
-    <nav aria-label="Breadcrumb" className="border-b border-gold/20 bg-parchment/65">
+    <nav
+      aria-label={localized?.label ?? "Breadcrumb"}
+      className="border-b border-gold/20 bg-parchment/65"
+    >
       <ol className="mx-auto flex max-w-7xl items-center gap-1 overflow-x-auto px-5 py-2.5 text-xs text-stone lg:px-8">
         <li>
           <a
             href={localeHref("/", locale)}
             className="inline-flex items-center p-1 hover:text-lapis-deep"
-            aria-label="Home"
+            aria-label={localized?.home ?? "Home"}
           >
             <Home className="h-3.5 w-3.5" />
           </a>

@@ -1,8 +1,11 @@
 import { useMemo, useState } from "react";
 import { ArrowRight, ExternalLink, Search } from "lucide-react";
 import heroImage from "../assets/hero-registan.jpg";
+import mapImage from "../assets/silk-road-map.jpg";
 import hikmetImage from "../assets/calligraphy/ahmad-yasawi-hikmet-manuscript.jpg";
-import { orders } from "../data/orders";
+import { featuredOrderSlugs, getOrder, orders } from "../data/orders";
+import { sites } from "../data/sites";
+import { timeline } from "../data/timeline";
 import { masters } from "../data/masters";
 import { library, libraryFilters } from "../data/library";
 import {
@@ -13,19 +16,29 @@ import {
   yasawiyyaSuccessorRoads,
 } from "../data/yasawiyya-journey";
 import { pageCopy } from "../i18n/copy";
+import { homeFeatured } from "../i18n/home-featured";
+import { homePlaces, homeSections } from "../i18n/home-sections";
+import { aboutSupplement } from "../i18n/about";
 import { chrome, localeHref, type TranslatedLocale } from "../i18n/locale";
 import { masterImpacts, orderNames, orderSummaries, paired } from "../i18n/catalog";
-import { libraryDescriptions } from "../i18n/library";
+import { libraryDescriptions, librarySourceNotices } from "../i18n/library";
 import { evidenceLabels, yasawiyyaTranslations } from "../i18n/yasawiyya";
 import { yasawiyyaSupplements } from "../i18n/yasawiyya-supplements";
 import { LocalizedTranslationIndex } from "./LocalizedTranslationIndex";
+import { LocalizedTranslationProject } from "./LocalizedTranslationProject";
+import { isLocalizedTranslationSlug } from "../i18n/translation-detail";
 
 const mausoleumImage =
   "https://upload.wikimedia.org/wikipedia/commons/6/6c/Mausoleum_of_Khoja_Ahmed_Yasawi_in_Hazrat-e_Turkestan%2C_Kazakhstan.jpg";
 
 export function LocalizedAtlas({ locale, path }: { locale: TranslatedLocale; path: string }) {
+  const projectSlug = path.startsWith("/translations/") ? path.slice("/translations/".length) : "";
+  if (isLocalizedTranslationSlug(projectSlug))
+    return <LocalizedTranslationProject locale={locale} slug={projectSlug} />;
   if (path === "/translations") return <LocalizedTranslationIndex locale={locale} />;
   const copy = pageCopy[locale];
+  const wisdomPath = "/orders/khwajagan";
+  const wisdomHref = localeHref(wisdomPath, locale);
   const title =
     path === "/"
       ? copy.homeTitle
@@ -77,17 +90,31 @@ export function LocalizedAtlas({ locale, path }: { locale: TranslatedLocale; pat
             <div className="mt-8 flex flex-wrap gap-4">
               <a
                 className="border border-gold bg-gold px-4 py-3 text-sm text-lapis-deep"
-                href={path === "/" ? localeHref("/orders", locale) : "#steppe-and-oasis"}
+                href={path === "/" ? wisdomHref : "#steppe-and-oasis"}
               >
-                {copy.read} <ArrowRight className="ml-2 inline h-4 w-4" />
+                {path === "/" ? homeFeatured[locale].wisdom : copy.read}
+                {path === "/" && wisdomHref === wisdomPath ? ` · ${copy.english}` : ""}{" "}
+                <ArrowRight className="ml-2 inline h-4 w-4" aria-hidden />
               </a>
               <a
                 className="border border-gold/50 px-4 py-3 text-sm"
                 href={localeHref("/library", locale)}
               >
-                {copy.libraryTitle}
+                {path === "/" ? homeFeatured[locale].library : copy.libraryTitle}
               </a>
             </div>
+          )}
+          {path === "/" && (
+            <dl className="mt-10 grid max-w-3xl grid-cols-2 gap-5 border-t border-gold/30 pt-6 sm:grid-cols-4">
+              {[orders.length, masters.length, sites.length, timeline.length].map(
+                (count, index) => (
+                  <div key={homeFeatured[locale].stats[index]}>
+                    <dt className="text-sm text-ivory/80">{homeFeatured[locale].stats[index]}</dt>
+                    <dd className="font-serif text-3xl">{count}</dd>
+                  </div>
+                ),
+              )}
+            </dl>
           )}
         </div>
         {path === "/orders/yasaviyya" && (
@@ -121,28 +148,17 @@ export function LocalizedAtlas({ locale, path }: { locale: TranslatedLocale; pat
       </div>
       {path === "/" && (
         <>
-          <Orders locale={locale} />
-          <section className="bg-parchment">
-            <div className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
-              <h2 className="font-serif text-3xl text-lapis-deep">{copy.geography}</h2>
-              <p className="mt-5 text-stone">{copy.timelineIntro}</p>
-              <div className="mt-6 flex flex-wrap gap-5">
-                <a className="underline" href="/map" lang="en">
-                  {copy.map} · {copy.english}
-                </a>
-                <a className="underline" href="/timeline" lang="en">
-                  {copy.timeline} · {copy.english}
-                </a>
-              </div>
-            </div>
-          </section>
-          <Masters locale={locale} />
+          <FeaturedHouses locale={locale} />
+          <HomeSections locale={locale} />
         </>
       )}
       {path === "/orders" && <Orders locale={locale} />}
       {path === "/masters" && <Masters locale={locale} />}
       {path === "/about" && (
-        <section className="mx-auto max-w-3xl px-5 py-14 text-stone lg:px-8">
+        <section
+          id="method"
+          className="mx-auto max-w-3xl scroll-mt-28 px-5 py-14 text-stone lg:px-8"
+        >
           <p className="text-lg leading-relaxed">{copy.aboutParagraphs[0]}</p>
           <div className="mt-10 grid gap-8 sm:grid-cols-2">
             {copy.aboutSections.map(([heading, text]) => (
@@ -153,6 +169,18 @@ export function LocalizedAtlas({ locale, path }: { locale: TranslatedLocale; pat
             ))}
           </div>
           <p className="mt-10 leading-relaxed">{copy.aboutParagraphs[1]}</p>
+          <div className="mt-12 grid gap-8 border-t border-gold/30 pt-10 sm:grid-cols-2">
+            {(["corrections", "contact"] as const).map((id) => {
+              const text = aboutSupplement[locale][id];
+              return (
+                <section id={id} key={id} className="scroll-mt-28">
+                  <p className="text-xs text-gold">{text.label}</p>
+                  <h2 className="mt-3 font-serif text-2xl text-lapis-deep">{text.title}</h2>
+                  <p className="mt-3 text-sm leading-relaxed">{text.body}</p>
+                </section>
+              );
+            })}
+          </div>
         </section>
       )}
       {path === "/library" && <Library locale={locale} />}
@@ -225,6 +253,7 @@ function Masters({ locale }: { locale: TranslatedLocale }) {
 }
 
 const enumLabels: Record<string, [string, string]> = {
+  "13th / modern edition": ["13-asr / zamonaviy nashr", "XIII век / современное издание"],
   Arabic: ["Arabcha", "Арабский"],
   Persian: ["Forscha", "Персидский"],
   Turkic: ["Turkiy", "Тюркский"],
@@ -240,6 +269,138 @@ const enumLabels: Record<string, [string, string]> = {
   "golden-sufi": ["Golden Sufi Center", "Golden Sufi Center"],
   "idries-shah": ["Idris Shoh", "Идрис Шах"],
 };
+
+function HomeSections({ locale }: { locale: TranslatedLocale }) {
+  const copy = homeSections[locale];
+  const link = (path: string, label: string) => {
+    const href = localeHref(path, locale);
+    return (
+      <a className="inline-block underline" href={href}>
+        {label}
+        {href === path ? ` · ${pageCopy[locale].english}` : ""}
+      </a>
+    );
+  };
+  const heading = ([eyebrow, title, intro]: readonly [string, string, string]) => (
+    <>
+      <p className="text-sm">{eyebrow}</p>
+      <h2 className="mt-3 font-serif text-3xl">{title}</h2>
+      <p className="mt-4 max-w-3xl">{intro}</p>
+    </>
+  );
+  return (
+    <>
+      <section className="bg-parchment text-lapis-deep">
+        <div className="mx-auto grid max-w-7xl gap-8 px-5 py-14 lg:grid-cols-2 lg:px-8">
+          <div>
+            {heading(copy.geography)}
+            <ul className="my-6 grid grid-cols-2 gap-3">
+              {sites.slice(0, 10).map((site) => (
+                <li key={site.slug} className="border-b border-gold/20 pb-2">
+                  {paired(homePlaces[site.city], locale) || site.city}
+                  <span className="block text-sm text-stone">
+                    {paired(homePlaces[site.country], locale) || site.country}
+                  </span>
+                </li>
+              ))}
+            </ul>
+            {link("/map", copy.map)}
+          </div>
+          <img
+            src={mapImage}
+            alt={copy.mapAlt}
+            width={1600}
+            height={1008}
+            loading="lazy"
+            className="h-auto w-full self-center"
+          />
+        </div>
+      </section>
+      <section className="mx-auto max-w-7xl px-5 py-14 text-lapis-deep lg:px-8">
+        {heading(copy.masters)}
+        <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {masters.map((master) => (
+            <li key={master.slug} className="border-l-2 border-gold/40 pl-4">
+              {link(`/masters/${master.slug}`, master.name)}
+              <p className="mt-2 text-sm text-stone">
+                {master.dates} · {paired(homePlaces[master.region], locale) || master.region}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section className="bg-lapis-deep text-ivory">
+        <div className="mx-auto grid max-w-7xl gap-8 px-5 py-14 lg:grid-cols-2 lg:px-8">
+          <div>
+            {heading(copy.library)}
+            <div className="mt-6">{link("/library", copy.libraryLink)}</div>
+          </div>
+          <ul className="space-y-3">
+            {copy.formats.map((format) => (
+              <li
+                key={format}
+                className="flex flex-wrap items-center justify-between gap-2 border-b border-ivory/20 pb-2"
+              >
+                <span>{format}</span>
+                <span className="text-sm text-ivory/80">{copy.catalogueFormat}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+      <section className="bg-parchment text-lapis-deep">
+        <div className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
+          {heading(copy.tradition)}
+          <ul className="my-6 flex flex-wrap gap-3">
+            {copy.topics.map((topic) => (
+              <li key={topic} className="border border-gold/40 px-3 py-1 text-sm">
+                {topic}
+              </li>
+            ))}
+          </ul>
+          <p className="mb-6 text-sm text-stone">{pageCopy[locale].aboutSections[3][1]}</p>
+          {link("/nursafardiyya", copy.traditionLink)}
+        </div>
+      </section>
+    </>
+  );
+}
+
+function FeaturedHouses({ locale }: { locale: TranslatedLocale }) {
+  const copy = homeFeatured[locale];
+  return (
+    <section className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
+      <p className="text-xs text-stone">{copy.eyebrow}</p>
+      <h2 className="mt-3 font-serif text-3xl text-lapis-deep">{copy.title}</h2>
+      <p className="mt-4 max-w-3xl text-stone">{copy.intro}</p>
+      <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {featuredOrderSlugs.map((slug) => {
+          const order = getOrder(slug);
+          const text = copy.orders[slug as keyof typeof copy.orders];
+          if (!order || !text) return null;
+          const path = `/orders/${slug}`;
+          const href = localeHref(path, locale);
+          return (
+            <article key={slug} className="border border-gold/30 bg-card p-5">
+              <p className="text-sm text-stone">{text[0]}</p>
+              <h3 className="mt-2 font-serif text-2xl text-lapis-deep">
+                {orderNames[locale][slug] ?? order.name}
+              </h3>
+              {order.altNames && (
+                <p className="mt-2 text-sm text-stone">{order.altNames.join(" · ")}</p>
+              )}
+              <p className="mt-3 text-stone">{text[1]}</p>
+              <a className="mt-4 inline-block underline" href={href}>
+                {copy.pathway}
+                {href === path ? ` · ${pageCopy[locale].english}` : ""}
+              </a>
+            </article>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
 
 function Library({ locale }: { locale: TranslatedLocale }) {
   const copy = pageCopy[locale];
@@ -329,7 +490,7 @@ function Library({ locale }: { locale: TranslatedLocale }) {
         <div className="min-w-0 divide-y divide-gold/30 border-t border-gold/30">
           {results.length === 0 && <p className="py-8">{copy.empty}</p>}
           {results.map((item) => (
-            <article key={item.id} className="py-7">
+            <article id={item.id} key={item.id} className="scroll-mt-28 py-7">
               <p className="text-xs text-gold">
                 {label(item.language)} · {label(item.format)} · {label(item.century)}
               </p>
@@ -338,6 +499,11 @@ function Library({ locale }: { locale: TranslatedLocale }) {
               <p className="mt-4 leading-relaxed text-stone">
                 {paired(libraryDescriptions[item.id], locale)}
               </p>
+              {librarySourceNotices[item.id] && (
+                <p className="mt-4 text-sm leading-relaxed text-stone">
+                  {paired(librarySourceNotices[item.id], locale)}
+                </p>
+              )}
               <details className="mt-4 text-xs leading-relaxed text-stone">
                 <summary className="cursor-pointer">
                   {copy.source} · {copy.original}

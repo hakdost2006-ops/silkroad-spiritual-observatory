@@ -9,6 +9,9 @@ export const localizedPaths = [
   "/masters",
   "/library",
   "/translations",
+  "/translations/nursafardiyya-nafasiyoti",
+  "/translations/nursafardiyya-sufiy-jang-sanati",
+  "/translations/zurmergan-illustrated-introduction",
   "/orders/yasaviyya",
 ] as const;
 
@@ -20,10 +23,13 @@ export function resolveLocale(pathname: string): { locale: Locale; path: string 
 }
 
 export function localeHref(path: string, locale: Locale): string {
-  const normalized = path.replace(/\/$/, "") || "/";
+  const target = new URL(path, "https://sufiatlas.com");
+  if (target.origin !== "https://sufiatlas.com") return path;
+  const normalized = target.pathname.replace(/\/$/, "") || "/";
+  const suffix = target.search + target.hash;
   if (locale === "en" || !localizedPaths.some((candidate) => candidate === normalized))
-    return normalized;
-  return `/${locale}${normalized === "/" ? "" : normalized}`;
+    return normalized + suffix;
+  return `/${locale}${normalized === "/" ? "" : normalized}${suffix}`;
 }
 
 export function useLocale() {
@@ -67,7 +73,7 @@ export const chrome = {
     ],
   },
   uz: {
-    subtitle: "Markaziy Osiyo tasavvuf maktablari",
+    subtitle: "Markaziy Osiyo tasavvufi",
     skip: "Asosiy mazmunga o‘tish",
     menu: "Menyu",
     language: "Til",
@@ -96,7 +102,7 @@ export const chrome = {
     ],
   },
   ru: {
-    subtitle: "Суфийские школы Центральной Азии",
+    subtitle: "Суфизм Центральной Азии",
     skip: "Перейти к содержанию",
     menu: "Меню",
     language: "Язык",

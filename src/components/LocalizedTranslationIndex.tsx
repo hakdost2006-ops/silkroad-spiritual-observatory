@@ -1,6 +1,7 @@
 import { ArrowRight, ExternalLink } from "lucide-react";
 import { getProjectBooks, getProjectDirections, translationProjects } from "../data/translations";
 import { chrome, type TranslatedLocale } from "../i18n/locale";
+import { localeHref, localizedPaths } from "../i18n/locale";
 import { translationIndexCopy } from "../i18n/translation-index";
 
 export function LocalizedTranslationIndex({ locale }: { locale: TranslatedLocale }) {
@@ -99,13 +100,14 @@ export function LocalizedTranslationIndex({ locale }: { locale: TranslatedLocale
                     ))}
                   </ul>
                   <a
-                    href={`/translations/${project.slug}`}
+                    href={localeHref(`/translations/${project.slug}`, locale)}
                     lang={locale}
                     className="mt-6 inline-block text-sm leading-relaxed text-lapis-deep underline"
                   >
                     {copy.open} <ArrowRight className="inline h-4 w-4" aria-hidden="true" />
                     <br />
-                    {copy.englishPage}
+                    {!localizedPaths.some((path) => path === `/translations/${project.slug}`) &&
+                      copy.englishPage}
                   </a>
                 </div>
               </article>
