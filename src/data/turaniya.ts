@@ -18,8 +18,8 @@ export const tiers = [
     name: "Foundations",
     access: "Free and open to all",
     description:
-      "Self-paced courses built on the primary texts of the Central Asian masters, with short quizzes and one written reflection per course.",
-    gate: "Complete Course 1 and two further foundation courses, pass each module quiz with 80%, and submit the reflections.",
+      "The orientation and the first course in each of the three doors: Parsa's Decisive Discourse, the Threshold and first two Paths of the Divine Names, and the twenty-eight Arabic letters.",
+    gate: "Complete the foundation course in two different doors and pass every lesson check.",
   },
   {
     id: "studies",
@@ -27,8 +27,8 @@ export const tiers = [
     name: "Studies",
     access: "Free with a learner account",
     description:
-      "Close-reading seminars: Parsa on the inward meaning of scripture, Kubra's Fawāʾiḥ al-jamāl, and the first part of Ibn Turka's Book of Inquiries.",
-    gate: "A cited essay of about 2,000 words, read by the editors.",
+      "The full Parsa course, Names Paths 3–8, the letter correspondences in Ibn Turka and al-Būnī, and courses on Navoi, Yasawi and Kubra.",
+    gate: "A written reflection of about 800 words on one primary passage, read by the editor or a named reviewer.",
   },
   {
     id: "advanced",
@@ -36,10 +36,129 @@ export const tiers = [
     name: "Advanced School",
     access: "Paid enrolment, opening later",
     description:
-      "The full Science of Letters curriculum and other advanced sciences, with tutoring and source access. Talismanic and divinatory literature is studied as historical documents, never as instruction.",
+      "Reading seminars on Ibn Turka's Book of Inquiries and al-Būnī's Laṭāʾif al-ishārāt, Names Paths 9–12 with the lettrist commentaries, and manuscript skills. Talismanic literature is studied as historical documents, never as instruction.",
     gate: "",
   },
 ] as const;
+
+export const orientation = [
+  {
+    title: "What Sufism is, and is not",
+    text: "The path inside Islam, its Qurʾanic and prophetic roots, what an order is, and why Turaniya teaches texts rather than initiation.",
+  },
+  {
+    title: "A map of Central Asian Sufism",
+    text: "Khurasan, Bukhara, Khwarazm and the steppe: the Khwajagan, Naqshbandiyya, Yasawiyya and Kubrawiyya on one map and one timeline.",
+  },
+  {
+    title: "How to read a source",
+    text: "Manuscript, edition, translation and commentary; the Atlas evidence labels; what an AI-assisted research translation is.",
+  },
+  {
+    title: "The courtesy of study",
+    text: "Parsa's rule that what seems objectionable should be put down to one's own limited understanding, and the Academy's boundaries.",
+  },
+];
+
+export type Door = {
+  id: string;
+  letter: string;
+  name: string;
+  suits: string;
+  foundation: { title: string; units: string[] };
+  studies: string[];
+  advanced: string;
+};
+
+export const doors: Door[] = [
+  {
+    id: "masters",
+    letter: "A",
+    name: "Masters and Texts",
+    suits: "the lives and teachings of the masters in their own words",
+    foundation: {
+      title: "The Decisive Discourse, Modules 1–4",
+      units: [
+        "The masters and their language",
+        "Outward and inward",
+        "Passing away and abiding",
+        "The case of Hallaj",
+      ],
+    },
+    studies: [
+      "Parsa Modules 5–12: divine unity, love and the guide, lights and Names, the robe and the people of blame, the Poles and the Khwajagan",
+      "The Breezes of Love: Navoi's lives of the masters",
+      "The Voice of the Hikmets: Ahmad Yasawi",
+      "The Ten Principles: Najm al-Din Kubra, from the Arabic",
+    ],
+    advanced: "Persian and Arabic reading circles on the masters' texts.",
+  },
+  {
+    id: "names",
+    letter: "B",
+    name: "The Most Beautiful Names",
+    suits: "the meaning of God's Names and how they shape character",
+    foundation: {
+      title: "The Threshold and the first two Paths",
+      units: [
+        "The Threshold: Allah and the Basmala",
+        "Path 1: Mercy, tenderness and love (8 Names)",
+        "Path 2: Forgiveness, answering and patient return (8 Names)",
+      ],
+    },
+    studies: [
+      "Path 3: Sovereignty, majesty and transcendence (14)",
+      "Path 4: Purity, peace, protection and trust (9)",
+      "Path 5: Creation, form and originality (6)",
+      "Path 6: Life, death, resurrection and permanence (7)",
+      "Path 7: Provision, opening and abundance (7)",
+      "Path 8: Knowledge, perception and wisdom (7)",
+    ],
+    advanced:
+      "Paths 9–12 (33 Names), with al-Būnī's commentary on the Names and Ibn Turka on Adam and the Ninety-Nine Names, read as history of ideas.",
+  },
+  {
+    id: "letters",
+    letter: "C",
+    name: "The Arabic Letters",
+    suits: "the alphabet, its sounds and numbers, and the lettrist tradition",
+    foundation: {
+      title: "The twenty-eight letters",
+      units: [
+        "The letters and their sounds",
+        "Shapes, dots and families",
+        "Two orders of the alphabet",
+        "Letters as numbers",
+        "Sun and moon letters",
+        "The opening letters of the Qurʾān",
+        "The point and the alif",
+        "From al-Būnī to Herat",
+      ],
+    },
+    studies: [
+      "The four elemental classes of letters (al-Būnī)",
+      "Letters, lunar mansions and planets",
+      "The numerical letter (Ibn Turka)",
+      "The written letter (Ibn Turka)",
+      "The spoken letter and the breath (Ibn Turka)",
+      "Names and letters: bridge to the Names door",
+      "Reading the cosmograms",
+      "Letters and power in Timurid Iran",
+    ],
+    advanced:
+      "Full seminars on Ibn Turka's 34 chapters and on Laṭāʾif al-ishārāt; Manbaʿ uṣūl al-ḥikma as a text; manuscript skills.",
+  },
+];
+
+export const nameLessonParts = [
+  "The word: Arabic, root and letters",
+  "In the Qurʾān and hadith",
+  "The classical commentators",
+  "The Central Asian voice",
+  "The life gate",
+  "Character: reflecting the Name in conduct",
+  "Remembrance, described with its source",
+];
 
 export const courseOne = {
   slug: "parsa-decisive-discourse",
@@ -47,7 +166,7 @@ export const courseOne = {
   subtitle: "Muhammad Parsa's Faṣl al-khiṭāb and the language of the masters",
   author: "Khwaja Muhammad Parsa of Bukhara (d. 1420), disciple of Baha al-Din Naqshband",
   description:
-    "Parsa gathered what the great masters and scholars said about the path and set it in order. The course reads his compendium from the beginning: how the masters use words, how outward Law and inward meaning fit together, how to treat what one cannot yet understand, and the states and stations of the path.",
+    "Parsa gathered what the great masters and scholars said about the path and set it in order. The course follows his own contents table in twelve modules. The first four form the free foundation course: how the masters use words, how outward Law and inward meaning fit together, passing away and abiding, and the case of Hallaj.",
   translationNote:
     "Built on the Sufi Atlas English research translation of the complete printed text (528 pages). Pages 1–116 have passed a stronger review; lessons drawn from later pages will say so.",
   modules: [
@@ -60,23 +179,23 @@ export const courseOne = {
     },
     {
       number: 2,
-      title: "Outward Law and inward meaning",
-      pages: "9–15",
-      question: "What does it mean that no inward meaning contradicts the outward Law?",
+      title: "Outward and inward",
+      pages: "8–28",
+      question: "Khidr and Moses, verses whose meaning is hidden, and the seven duties of a reader toward them.",
       status: "planned",
     },
     {
       number: 3,
-      title: "The seven duties toward difficult words",
-      pages: "15–25",
-      question: "How should a reader treat what he cannot understand?",
+      title: "Passing away and abiding",
+      pages: "29–48",
+      question: "Gatheredness and separation, the one drawn to God, ascension, and knowledge set against state.",
       status: "planned",
     },
     {
       number: 4,
-      title: "States and stations",
-      pages: "25–49",
-      question: "Passing away and abiding, gatheredness and separation, knowledge and state.",
+      title: "The case of Hallaj",
+      pages: "49–79",
+      question: "Sobriety and intoxication, what the masters said of Hallaj, and how to read “I am the Real”.",
       status: "planned",
     },
   ] as CourseModule[],

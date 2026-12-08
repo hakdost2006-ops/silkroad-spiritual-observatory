@@ -2,7 +2,14 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, BookOpenText, Lock, ShieldCheck } from "lucide-react";
 import silkRoadMap from "../assets/silk-road-map.jpg";
 import { Ornament, Panel, SectionHeader, FieldLabel } from "../components/ui-primitives";
-import { courseOne, modernThemes, tiers, upcomingCourses } from "../data/turaniya";
+import {
+  courseOne,
+  doors,
+  modernThemes,
+  nameLessonParts,
+  orientation,
+  tiers,
+} from "../data/turaniya";
 
 export const Route = createFileRoute("/academy")({
   head: () => ({
@@ -52,10 +59,10 @@ function TuraniyaPage() {
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
-              href="#course-one"
+              href="#begin"
               className="inline-flex items-center gap-2 bg-gold px-5 py-3 text-lapis-deep transition-colors hover:bg-gold-soft"
             >
-              Begin with Course 1 <ArrowRight className="h-4 w-4" />
+              Where to begin <ArrowRight className="h-4 w-4" />
             </a>
             <a
               href="#tiers"
@@ -64,6 +71,96 @@ function TuraniyaPage() {
               How the school works
             </a>
           </div>
+        </div>
+      </section>
+
+      <section id="begin" className="mx-auto max-w-7xl scroll-mt-28 px-5 py-20 lg:px-8">
+        <SectionHeader
+          eyebrow="Where to begin"
+          title="Orientation: The Way In"
+          intro="Four short free lessons, about fifteen minutes each, open the school. They need no account. At the end you choose one of three doors, and you may open more than one."
+        />
+        <ol className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+          {orientation.map((lesson, i) => (
+            <li key={lesson.title} className="border border-gold/25 bg-card p-5">
+              <span className="font-serif text-3xl text-gold">{String(i + 1).padStart(2, "0")}</span>
+              <h3 className="mt-2 font-serif text-2xl leading-tight text-lapis-deep">
+                {lesson.title}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-stone">{lesson.text}</p>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-6 text-sm text-stone">The orientation lessons are in preparation.</p>
+      </section>
+
+      <section id="doors" className="scroll-mt-28 border-y border-gold/25 bg-parchment py-20">
+        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+          <SectionHeader
+            eyebrow="Three doors"
+            title="Masters, Names and Letters"
+            intro="Each door has a free foundation course, deeper study with a learner account, and an Advanced School. You can be advanced in one door and a beginner in another."
+          />
+          <div className="mt-12 grid gap-5 lg:grid-cols-3">
+            {doors.map((door) => (
+              <Panel key={door.id} className="flex flex-col">
+                <div className="flex items-baseline gap-3">
+                  <span className="font-serif text-5xl text-gold">{door.letter}</span>
+                  <h3 className="font-serif text-3xl leading-tight text-lapis-deep">{door.name}</h3>
+                </div>
+                <p className="mt-3 text-sm text-stone">For readers who want {door.suits}.</p>
+                <div className="mt-6">
+                  <FieldLabel>I · Foundation course</FieldLabel>
+                  <p className="font-serif text-xl text-lapis-deep">{door.foundation.title}</p>
+                  <ol className="mt-2 space-y-1 text-sm text-stone">
+                    {door.foundation.units.map((unit, i) => (
+                      <li key={unit}>
+                        <span className="text-gold">{i + 1}.</span> {unit}
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+                <div className="mt-6 border-t border-gold/25 pt-4">
+                  <FieldLabel>II · Studies</FieldLabel>
+                  <ul className="space-y-1 text-sm text-stone">
+                    {door.studies.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="mt-6 flex-1 border-t border-gold/25 pt-4">
+                  <FieldLabel>III · Advanced School</FieldLabel>
+                  <p className="text-sm text-stone">{door.advanced}</p>
+                </div>
+                {door.id === "masters" && (
+                  <a href="#course-one" className="mt-6 inline-flex items-center gap-2 text-lapis-deep hover:text-ruby">
+                    See the Parsa course <ArrowRight className="h-4 w-4" />
+                  </a>
+                )}
+                {door.id === "letters" && (
+                  <Link to="/sciences/letters" className="mt-6 inline-flex items-center gap-2 text-lapis-deep hover:text-ruby">
+                    Open the letter pages already live <ArrowRight className="h-4 w-4" />
+                  </Link>
+                )}
+                {door.id === "names" && (
+                  <div className="mt-6 text-sm text-stone">
+                    <FieldLabel>Every Name lesson</FieldLabel>
+                    <ol className="list-decimal space-y-0.5 pl-5">
+                      {nameLessonParts.map((part) => (
+                        <li key={part}>{part}</li>
+                      ))}
+                    </ol>
+                  </div>
+                )}
+              </Panel>
+            ))}
+          </div>
+          <p className="mt-8 max-w-3xl text-sm leading-relaxed text-stone">
+            The twelve Paths of the Names are an editorial arrangement of the familiar list of
+            ninety-nine, not a claim that the Names were revealed in groups. Practices are shown with
+            their source: Qurʾanic and prophetic texts are quoted; later devotional and lettrist
+            practice is described as history, never prescribed.
+          </p>
         </div>
       </section>
 
@@ -100,12 +197,12 @@ function TuraniyaPage() {
         </div>
       </section>
 
-      <section id="course-one" className="scroll-mt-28 bg-parchment py-20">
+      <section id="course-one" className="scroll-mt-28 py-20">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
             <div>
               <div className="text-[11px] uppercase tracking-[0.28em] text-gold">
-                Foundations · Course 1
+                Door A · Foundation course
               </div>
               <h2 className="mt-3 font-serif text-5xl leading-tight text-lapis-deep">
                 {courseOne.title}
@@ -148,36 +245,6 @@ function TuraniyaPage() {
                 </li>
               ))}
             </ol>
-          </div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-7xl px-5 py-20 lg:px-8">
-        <div className="grid gap-10 lg:grid-cols-2">
-          <div>
-            <SectionHeader eyebrow="Coming to Foundations" title="The next courses" />
-            <ul className="mt-8 space-y-4">
-              {upcomingCourses.map((course) => (
-                <li key={course.title} className="border-l-2 border-gold/50 pl-4">
-                  <h3 className="font-serif text-2xl text-lapis-deep">{course.title}</h3>
-                  <p className="mt-1 leading-relaxed text-stone">{course.text}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <SectionHeader eyebrow="Also open now" title="The Science of Letters" />
-            <p className="mt-6 leading-relaxed text-stone">
-              Five free foundation pages introduce the Arabic alphabet, abjad numbers and the history
-              of the science of letters from al-Būnī to Timurid Herat. Close reading of Ibn Turka
-              belongs to Studies; the full corpus to the Advanced School.
-            </p>
-            <Link
-              to="/sciences/letters"
-              className="mt-6 inline-flex items-center gap-2 bg-lapis-deep px-5 py-3 text-ivory transition-colors hover:bg-lapis"
-            >
-              Open the foundation pages <ArrowRight className="h-4 w-4" />
-            </Link>
           </div>
         </div>
       </section>
