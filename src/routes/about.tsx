@@ -132,7 +132,10 @@ function About() {
           ))}
         </div>
         <p className="mt-8 leading-relaxed text-stone">
-          Practices are described as the sources describe them; the Atlas does not teach them.
+          The Atlas and its courses describe practices as the sources describe them; practice
+          itself is learned from a living teacher. Turaniya students who complete the Studies
+          level may ask to continue in personal study with the editor, privately and at his
+          discretion.
           Healing materials are presented as history, not medical advice. Books still in copyright
           are linked to their publishers, never hosted. The Atlas's own translations are published
           under{" "}

@@ -374,11 +374,12 @@ function TuraniyaPage() {
       <section className="mx-auto max-w-3xl px-5 py-20 lg:px-8">
         <div className="flex items-center gap-3 text-gold">
           <ShieldCheck className="h-5 w-5" />
-          <span className="text-[11px] uppercase tracking-[0.28em]">What Turaniya is not</span>
+          <span className="text-[11px] uppercase tracking-[0.28em]">What Turaniya is, and is not</span>
         </div>
         <ul className="mt-6 space-y-3 leading-relaxed text-stone">
-          <li>It is a school of history and texts. It is not a tariqa, and it gives no initiation, spiritual authorization or personal guidance.</li>
-          <li>Apart from Qurʾanic verses and prophetic supplications offered for recitation with their sources, it describes practices as the sources describe them. It does not teach order-specific dhikr, breathwork, retreat or healing as exercises.</li>
+          <li>Turaniya is a school of texts. It is not a tariqa, and its courses give no initiation or spiritual authorization.</li>
+          <li>Behind the school is a living practice, not only an archive. Students who complete the Studies level may ask to continue in personal study with the editor, who was formed in the Naqshbandi and Yasawi traditions of Central Asia. This is offered privately, at the teacher's discretion, and is not a pledge to any order.</li>
+          <li>In the courses, apart from Qurʾanic verses and prophetic supplications offered for recitation with their sources, practices are described as the sources describe them. Order-specific dhikr, breathwork, retreat and healing are not taught as online exercises; they belong to study with a teacher.</li>
           <li>It gives no medical, psychological or religious rulings.</li>
           <li>Course materials are AI-assisted and reviewed by the editors before they open. Each lesson shows its review status and the pages it draws on.</li>
         </ul>

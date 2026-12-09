@@ -28,7 +28,7 @@ export const tiers = [
     access: "Free with a learner account",
     description:
       "The full Parsa course, Names Paths 3–8, the letter correspondences in Ibn Turka and al-Būnī, and courses on Navoi, Yasawi and Kubra.",
-    gate: "A written reflection of about 800 words on one primary passage, read by the editor or a named reviewer.",
+    gate: "A written reflection of about 800 words on one primary passage. Each is read personally by the editor, who replies; for some students it opens the way to personal study.",
   },
   {
     id: "advanced",
