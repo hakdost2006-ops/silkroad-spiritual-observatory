@@ -188,8 +188,12 @@ function TuraniyaPage() {
                       {door.foundation.units.map((unit, i) => (
                         <li key={unit}>
                           <span className="text-gold">{i + 1}.</span>{" "}
-                          {i === 0 ? (
-                            <Link to="/academy/parsa/$slug" params={{ slug: "who-is-speaking" }} className="text-lapis-deep underline decoration-gold/40 hover:text-ruby">
+                          {i < 2 ? (
+                            <Link
+                              to="/academy/parsa/$slug"
+                              params={{ slug: i === 0 ? "who-is-speaking" : "nothing-inward-against-the-law" }}
+                              className="text-lapis-deep underline decoration-gold/40 hover:text-ruby"
+                            >
                               {unit}
                             </Link>
                           ) : (

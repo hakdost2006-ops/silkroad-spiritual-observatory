@@ -30,8 +30,11 @@ function ParsaLessonPage() {
   const { lesson } = Route.useLoaderData();
   const moduleLessons = parsaLessons.filter((entry) => entry.module === lesson.module);
   const index = moduleLessons.findIndex((entry) => entry.slug === lesson.slug);
-  const previous = moduleLessons[index - 1];
-  const next = moduleLessons[index + 1];
+  const previous =
+    moduleLessons[index - 1] ??
+    parsaLessons.filter((entry) => entry.module === lesson.module - 1).at(-1);
+  const next =
+    moduleLessons[index + 1] ?? parsaLessons.find((entry) => entry.module === lesson.module + 1);
   const module = courseOne.modules.find((entry) => entry.number === lesson.module);
 
   return (

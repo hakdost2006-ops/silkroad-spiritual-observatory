@@ -205,14 +205,14 @@ export const courseOne = {
     {
       number: 2,
       title: "Outward and inward",
-      pages: "8–28",
-      question: "Khidr and Moses, verses whose meaning is hidden, and the seven duties of a reader toward them.",
-      status: "planned",
+      pages: "9–25",
+      question: "No inward meaning against the Law; verses whose meaning is hidden, and the seven duties of a reader toward them.",
+      status: "in-review",
     },
     {
       number: 3,
       title: "Passing away and abiding",
-      pages: "29–48",
+      pages: "26–48",
       question: "Gatheredness and separation, the one drawn to God, ascension, and knowledge set against state.",
       status: "planned",
     },
