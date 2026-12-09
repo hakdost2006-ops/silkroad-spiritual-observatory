@@ -9,104 +9,45 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as TimelineRouteImport } from './routes/timeline'
-import { Route as StudiesRouteImport } from './routes/studies'
-import { Route as SitesRouteImport } from './routes/sites'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as SilsilaRouteImport } from './routes/silsila'
-import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
-import { Route as NursafardiyyaRouteImport } from './routes/nursafardiyya'
-import { Route as MapRouteImport } from './routes/map'
-import { Route as LineagesRouteImport } from './routes/lineages'
-import { Route as LibraryRouteImport } from './routes/library'
-import { Route as KhwajaganRouteImport } from './routes/khwajagan'
-import { Route as GoldenSufiCenterRouteImport } from './routes/golden-sufi-center'
-import { Route as AcademyRouteImport } from './routes/academy'
-import { Route as AboutRouteImport } from './routes/about'
-import { Route as LocaleRouteImport } from './routes/$locale'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as TranslationsIndexRouteImport } from './routes/translations.index'
-import { Route as SitesIndexRouteImport } from './routes/sites.index'
-import { Route as OrdersIndexRouteImport } from './routes/orders.index'
-import { Route as MastersIndexRouteImport } from './routes/masters.index'
+import { Route as LocaleRouteImport } from './routes/$locale'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as AcademyRouteImport } from './routes/academy'
+import { Route as GoldenSufiCenterRouteImport } from './routes/golden-sufi-center'
+import { Route as KhwajaganRouteImport } from './routes/khwajagan'
+import { Route as LibraryRouteImport } from './routes/library'
+import { Route as LineagesRouteImport } from './routes/lineages'
+import { Route as MapRouteImport } from './routes/map'
+import { Route as NursafardiyyaRouteImport } from './routes/nursafardiyya'
+import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
+import { Route as SilsilaRouteImport } from './routes/silsila'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SitesRouteImport } from './routes/sites'
+import { Route as StudiesRouteImport } from './routes/studies'
+import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as LocaleIndexRouteImport } from './routes/$locale.index'
-import { Route as TranslationsSlugRouteImport } from './routes/translations.$slug'
-import { Route as StudySlugRouteImport } from './routes/study.$slug'
-import { Route as SitesSlugRouteImport } from './routes/sites.$slug'
-import { Route as OrdersSlugRouteImport } from './routes/orders.$slug'
-import { Route as MastersSlugRouteImport } from './routes/masters.$slug'
-import { Route as LineageNaqshbandiyyaRouteImport } from './routes/lineage.naqshbandiyya'
-import { Route as LibraryIdriesShahRouteImport } from './routes/library.idries-shah'
 import { Route as LocaleSplatRouteImport } from './routes/$locale.$'
+import { Route as JournalIndexRouteImport } from './routes/journal.index'
+import { Route as JournalSlugRouteImport } from './routes/journal.$slug'
+import { Route as LibraryIdriesShahRouteImport } from './routes/library.idries-shah'
+import { Route as LineageNaqshbandiyyaRouteImport } from './routes/lineage.naqshbandiyya'
+import { Route as MastersIndexRouteImport } from './routes/masters.index'
+import { Route as MastersSlugRouteImport } from './routes/masters.$slug'
+import { Route as OrdersIndexRouteImport } from './routes/orders.index'
+import { Route as OrdersSlugRouteImport } from './routes/orders.$slug'
+import { Route as SciencesIndexRouteImport } from './routes/sciences.index'
+import { Route as SitesIndexRouteImport } from './routes/sites.index'
+import { Route as SitesSlugRouteImport } from './routes/sites.$slug'
+import { Route as StudySlugRouteImport } from './routes/study.$slug'
+import { Route as TranslationsIndexRouteImport } from './routes/translations.index'
+import { Route as TranslationsSlugRouteImport } from './routes/translations.$slug'
+import { Route as AcademyOrientationSlugRouteImport } from './routes/academy_.orientation.$slug'
+import { Route as SciencesLettersIndexRouteImport } from './routes/sciences.letters.index'
+import { Route as SciencesLettersSlugRouteImport } from './routes/sciences.letters.$slug'
 
-const TimelineRoute = TimelineRouteImport.update({
-  id: '/timeline',
-  path: '/timeline',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const StudiesRoute = StudiesRouteImport.update({
-  id: '/studies',
-  path: '/studies',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitesRoute = SitesRouteImport.update({
-  id: '/sites',
-  path: '/sites',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SilsilaRoute = SilsilaRouteImport.update({
-  id: '/silsila',
-  path: '/silsila',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const RobotsDottxtRoute = RobotsDottxtRouteImport.update({
-  id: '/robots.txt',
-  path: '/robots.txt',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const NursafardiyyaRoute = NursafardiyyaRouteImport.update({
-  id: '/nursafardiyya',
-  path: '/nursafardiyya',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MapRoute = MapRouteImport.update({
-  id: '/map',
-  path: '/map',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LineagesRoute = LineagesRouteImport.update({
-  id: '/lineages',
-  path: '/lineages',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LibraryRoute = LibraryRouteImport.update({
-  id: '/library',
-  path: '/library',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KhwajaganRoute = KhwajaganRouteImport.update({
-  id: '/khwajagan',
-  path: '/khwajagan',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const GoldenSufiCenterRoute = GoldenSufiCenterRouteImport.update({
-  id: '/golden-sufi-center',
-  path: '/golden-sufi-center',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AcademyRoute = AcademyRouteImport.update({
-  id: '/academy',
-  path: '/academy',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AboutRoute = AboutRouteImport.update({
-  id: '/about',
-  path: '/about',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LocaleRoute = LocaleRouteImport.update({
@@ -114,29 +55,74 @@ const LocaleRoute = LocaleRouteImport.update({
   path: '/$locale',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TranslationsIndexRoute = TranslationsIndexRouteImport.update({
-  id: '/translations/',
-  path: '/translations/',
+const AcademyRoute = AcademyRouteImport.update({
+  id: '/academy',
+  path: '/academy',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SitesIndexRoute = SitesIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => SitesRoute,
-} as any)
-const OrdersIndexRoute = OrdersIndexRouteImport.update({
-  id: '/orders/',
-  path: '/orders/',
+const GoldenSufiCenterRoute = GoldenSufiCenterRouteImport.update({
+  id: '/golden-sufi-center',
+  path: '/golden-sufi-center',
   getParentRoute: () => rootRouteImport,
 } as any)
-const MastersIndexRoute = MastersIndexRouteImport.update({
-  id: '/masters/',
-  path: '/masters/',
+const KhwajaganRoute = KhwajaganRouteImport.update({
+  id: '/khwajagan',
+  path: '/khwajagan',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LibraryRoute = LibraryRouteImport.update({
+  id: '/library',
+  path: '/library',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LineagesRoute = LineagesRouteImport.update({
+  id: '/lineages',
+  path: '/lineages',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MapRoute = MapRouteImport.update({
+  id: '/map',
+  path: '/map',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NursafardiyyaRoute = NursafardiyyaRouteImport.update({
+  id: '/nursafardiyya',
+  path: '/nursafardiyya',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RobotsDottxtRoute = RobotsDottxtRouteImport.update({
+  id: '/robots.txt',
+  path: '/robots.txt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SilsilaRoute = SilsilaRouteImport.update({
+  id: '/silsila',
+  path: '/silsila',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitesRoute = SitesRouteImport.update({
+  id: '/sites',
+  path: '/sites',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StudiesRoute = StudiesRouteImport.update({
+  id: '/studies',
+  path: '/studies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TimelineRoute = TimelineRouteImport.update({
+  id: '/timeline',
+  path: '/timeline',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LocaleIndexRoute = LocaleIndexRouteImport.update({
@@ -144,34 +130,19 @@ const LocaleIndexRoute = LocaleIndexRouteImport.update({
   path: '/',
   getParentRoute: () => LocaleRoute,
 } as any)
-const TranslationsSlugRoute = TranslationsSlugRouteImport.update({
-  id: '/translations/$slug',
-  path: '/translations/$slug',
+const LocaleSplatRoute = LocaleSplatRouteImport.update({
+  id: '/$',
+  path: '/$',
+  getParentRoute: () => LocaleRoute,
+} as any)
+const JournalIndexRoute = JournalIndexRouteImport.update({
+  id: '/journal/',
+  path: '/journal/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const StudySlugRoute = StudySlugRouteImport.update({
-  id: '/study/$slug',
-  path: '/study/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitesSlugRoute = SitesSlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => SitesRoute,
-} as any)
-const OrdersSlugRoute = OrdersSlugRouteImport.update({
-  id: '/orders/$slug',
-  path: '/orders/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MastersSlugRoute = MastersSlugRouteImport.update({
-  id: '/masters/$slug',
-  path: '/masters/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LineageNaqshbandiyyaRoute = LineageNaqshbandiyyaRouteImport.update({
-  id: '/lineage/naqshbandiyya',
-  path: '/lineage/naqshbandiyya',
+const JournalSlugRoute = JournalSlugRouteImport.update({
+  id: '/journal/$slug',
+  path: '/journal/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LibraryIdriesShahRoute = LibraryIdriesShahRouteImport.update({
@@ -179,10 +150,75 @@ const LibraryIdriesShahRoute = LibraryIdriesShahRouteImport.update({
   path: '/idries-shah',
   getParentRoute: () => LibraryRoute,
 } as any)
-const LocaleSplatRoute = LocaleSplatRouteImport.update({
-  id: '/$',
-  path: '/$',
-  getParentRoute: () => LocaleRoute,
+const LineageNaqshbandiyyaRoute = LineageNaqshbandiyyaRouteImport.update({
+  id: '/lineage/naqshbandiyya',
+  path: '/lineage/naqshbandiyya',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MastersIndexRoute = MastersIndexRouteImport.update({
+  id: '/masters/',
+  path: '/masters/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MastersSlugRoute = MastersSlugRouteImport.update({
+  id: '/masters/$slug',
+  path: '/masters/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrdersIndexRoute = OrdersIndexRouteImport.update({
+  id: '/orders/',
+  path: '/orders/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrdersSlugRoute = OrdersSlugRouteImport.update({
+  id: '/orders/$slug',
+  path: '/orders/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SciencesIndexRoute = SciencesIndexRouteImport.update({
+  id: '/sciences/',
+  path: '/sciences/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitesIndexRoute = SitesIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => SitesRoute,
+} as any)
+const SitesSlugRoute = SitesSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => SitesRoute,
+} as any)
+const StudySlugRoute = StudySlugRouteImport.update({
+  id: '/study/$slug',
+  path: '/study/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TranslationsIndexRoute = TranslationsIndexRouteImport.update({
+  id: '/translations/',
+  path: '/translations/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TranslationsSlugRoute = TranslationsSlugRouteImport.update({
+  id: '/translations/$slug',
+  path: '/translations/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AcademyOrientationSlugRoute = AcademyOrientationSlugRouteImport.update({
+  id: '/academy_/orientation/$slug',
+  path: '/academy/orientation/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SciencesLettersIndexRoute = SciencesLettersIndexRouteImport.update({
+  id: '/sciences/letters/',
+  path: '/sciences/letters/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SciencesLettersSlugRoute = SciencesLettersSlugRouteImport.update({
+  id: '/sciences/letters/$slug',
+  path: '/sciences/letters/$slug',
+  getParentRoute: () => rootRouteImport,
 } as any)
 
 export interface FileRoutesByFullPath {
@@ -203,6 +239,7 @@ export interface FileRoutesByFullPath {
   '/studies': typeof StudiesRoute
   '/timeline': typeof TimelineRoute
   '/$locale/$': typeof LocaleSplatRoute
+  '/journal/$slug': typeof JournalSlugRoute
   '/library/idries-shah': typeof LibraryIdriesShahRoute
   '/lineage/naqshbandiyya': typeof LineageNaqshbandiyyaRoute
   '/masters/$slug': typeof MastersSlugRoute
@@ -211,10 +248,15 @@ export interface FileRoutesByFullPath {
   '/study/$slug': typeof StudySlugRoute
   '/translations/$slug': typeof TranslationsSlugRoute
   '/$locale/': typeof LocaleIndexRoute
+  '/journal/': typeof JournalIndexRoute
   '/masters/': typeof MastersIndexRoute
   '/orders/': typeof OrdersIndexRoute
+  '/sciences/': typeof SciencesIndexRoute
   '/sites/': typeof SitesIndexRoute
   '/translations/': typeof TranslationsIndexRoute
+  '/academy/orientation/$slug': typeof AcademyOrientationSlugRoute
+  '/sciences/letters/$slug': typeof SciencesLettersSlugRoute
+  '/sciences/letters/': typeof SciencesLettersIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -232,6 +274,7 @@ export interface FileRoutesByTo {
   '/studies': typeof StudiesRoute
   '/timeline': typeof TimelineRoute
   '/$locale/$': typeof LocaleSplatRoute
+  '/journal/$slug': typeof JournalSlugRoute
   '/library/idries-shah': typeof LibraryIdriesShahRoute
   '/lineage/naqshbandiyya': typeof LineageNaqshbandiyyaRoute
   '/masters/$slug': typeof MastersSlugRoute
@@ -240,10 +283,15 @@ export interface FileRoutesByTo {
   '/study/$slug': typeof StudySlugRoute
   '/translations/$slug': typeof TranslationsSlugRoute
   '/$locale': typeof LocaleIndexRoute
+  '/journal': typeof JournalIndexRoute
   '/masters': typeof MastersIndexRoute
   '/orders': typeof OrdersIndexRoute
+  '/sciences': typeof SciencesIndexRoute
   '/sites': typeof SitesIndexRoute
   '/translations': typeof TranslationsIndexRoute
+  '/academy/orientation/$slug': typeof AcademyOrientationSlugRoute
+  '/sciences/letters/$slug': typeof SciencesLettersSlugRoute
+  '/sciences/letters': typeof SciencesLettersIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -264,6 +312,7 @@ export interface FileRoutesById {
   '/studies': typeof StudiesRoute
   '/timeline': typeof TimelineRoute
   '/$locale/$': typeof LocaleSplatRoute
+  '/journal/$slug': typeof JournalSlugRoute
   '/library/idries-shah': typeof LibraryIdriesShahRoute
   '/lineage/naqshbandiyya': typeof LineageNaqshbandiyyaRoute
   '/masters/$slug': typeof MastersSlugRoute
@@ -272,10 +321,15 @@ export interface FileRoutesById {
   '/study/$slug': typeof StudySlugRoute
   '/translations/$slug': typeof TranslationsSlugRoute
   '/$locale/': typeof LocaleIndexRoute
+  '/journal/': typeof JournalIndexRoute
   '/masters/': typeof MastersIndexRoute
   '/orders/': typeof OrdersIndexRoute
+  '/sciences/': typeof SciencesIndexRoute
   '/sites/': typeof SitesIndexRoute
   '/translations/': typeof TranslationsIndexRoute
+  '/academy_/orientation/$slug': typeof AcademyOrientationSlugRoute
+  '/sciences/letters/$slug': typeof SciencesLettersSlugRoute
+  '/sciences/letters/': typeof SciencesLettersIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -297,6 +351,7 @@ export interface FileRouteTypes {
     | '/studies'
     | '/timeline'
     | '/$locale/$'
+    | '/journal/$slug'
     | '/library/idries-shah'
     | '/lineage/naqshbandiyya'
     | '/masters/$slug'
@@ -305,10 +360,15 @@ export interface FileRouteTypes {
     | '/study/$slug'
     | '/translations/$slug'
     | '/$locale/'
+    | '/journal/'
     | '/masters/'
     | '/orders/'
+    | '/sciences/'
     | '/sites/'
     | '/translations/'
+    | '/academy/orientation/$slug'
+    | '/sciences/letters/$slug'
+    | '/sciences/letters/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -326,6 +386,7 @@ export interface FileRouteTypes {
     | '/studies'
     | '/timeline'
     | '/$locale/$'
+    | '/journal/$slug'
     | '/library/idries-shah'
     | '/lineage/naqshbandiyya'
     | '/masters/$slug'
@@ -334,10 +395,15 @@ export interface FileRouteTypes {
     | '/study/$slug'
     | '/translations/$slug'
     | '/$locale'
+    | '/journal'
     | '/masters'
     | '/orders'
+    | '/sciences'
     | '/sites'
     | '/translations'
+    | '/academy/orientation/$slug'
+    | '/sciences/letters/$slug'
+    | '/sciences/letters'
   id:
     | '__root__'
     | '/'
@@ -357,6 +423,7 @@ export interface FileRouteTypes {
     | '/studies'
     | '/timeline'
     | '/$locale/$'
+    | '/journal/$slug'
     | '/library/idries-shah'
     | '/lineage/naqshbandiyya'
     | '/masters/$slug'
@@ -365,10 +432,15 @@ export interface FileRouteTypes {
     | '/study/$slug'
     | '/translations/$slug'
     | '/$locale/'
+    | '/journal/'
     | '/masters/'
     | '/orders/'
+    | '/sciences/'
     | '/sites/'
     | '/translations/'
+    | '/academy_/orientation/$slug'
+    | '/sciences/letters/$slug'
+    | '/sciences/letters/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -388,114 +460,29 @@ export interface RootRouteChildren {
   SitesRoute: typeof SitesRouteWithChildren
   StudiesRoute: typeof StudiesRoute
   TimelineRoute: typeof TimelineRoute
+  JournalSlugRoute: typeof JournalSlugRoute
   LineageNaqshbandiyyaRoute: typeof LineageNaqshbandiyyaRoute
   MastersSlugRoute: typeof MastersSlugRoute
   OrdersSlugRoute: typeof OrdersSlugRoute
   StudySlugRoute: typeof StudySlugRoute
   TranslationsSlugRoute: typeof TranslationsSlugRoute
+  JournalIndexRoute: typeof JournalIndexRoute
   MastersIndexRoute: typeof MastersIndexRoute
   OrdersIndexRoute: typeof OrdersIndexRoute
+  SciencesIndexRoute: typeof SciencesIndexRoute
   TranslationsIndexRoute: typeof TranslationsIndexRoute
+  AcademyOrientationSlugRoute: typeof AcademyOrientationSlugRoute
+  SciencesLettersSlugRoute: typeof SciencesLettersSlugRoute
+  SciencesLettersIndexRoute: typeof SciencesLettersIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/timeline': {
-      id: '/timeline'
-      path: '/timeline'
-      fullPath: '/timeline'
-      preLoaderRoute: typeof TimelineRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/studies': {
-      id: '/studies'
-      path: '/studies'
-      fullPath: '/studies'
-      preLoaderRoute: typeof StudiesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sites': {
-      id: '/sites'
-      path: '/sites'
-      fullPath: '/sites'
-      preLoaderRoute: typeof SitesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/silsila': {
-      id: '/silsila'
-      path: '/silsila'
-      fullPath: '/silsila'
-      preLoaderRoute: typeof SilsilaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/robots.txt': {
-      id: '/robots.txt'
-      path: '/robots.txt'
-      fullPath: '/robots.txt'
-      preLoaderRoute: typeof RobotsDottxtRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/nursafardiyya': {
-      id: '/nursafardiyya'
-      path: '/nursafardiyya'
-      fullPath: '/nursafardiyya'
-      preLoaderRoute: typeof NursafardiyyaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/map': {
-      id: '/map'
-      path: '/map'
-      fullPath: '/map'
-      preLoaderRoute: typeof MapRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/lineages': {
-      id: '/lineages'
-      path: '/lineages'
-      fullPath: '/lineages'
-      preLoaderRoute: typeof LineagesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/library': {
-      id: '/library'
-      path: '/library'
-      fullPath: '/library'
-      preLoaderRoute: typeof LibraryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/khwajagan': {
-      id: '/khwajagan'
-      path: '/khwajagan'
-      fullPath: '/khwajagan'
-      preLoaderRoute: typeof KhwajaganRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/golden-sufi-center': {
-      id: '/golden-sufi-center'
-      path: '/golden-sufi-center'
-      fullPath: '/golden-sufi-center'
-      preLoaderRoute: typeof GoldenSufiCenterRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academy': {
-      id: '/academy'
-      path: '/academy'
-      fullPath: '/academy'
-      preLoaderRoute: typeof AcademyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about': {
-      id: '/about'
-      path: '/about'
-      fullPath: '/about'
-      preLoaderRoute: typeof AboutRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/$locale': {
@@ -505,39 +492,102 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocaleRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/translations/': {
-      id: '/translations/'
-      path: '/translations'
-      fullPath: '/translations/'
-      preLoaderRoute: typeof TranslationsIndexRouteImport
+    '/academy': {
+      id: '/academy'
+      path: '/academy'
+      fullPath: '/academy'
+      preLoaderRoute: typeof AcademyRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/sites/': {
-      id: '/sites/'
-      path: '/'
-      fullPath: '/sites/'
-      preLoaderRoute: typeof SitesIndexRouteImport
-      parentRoute: typeof SitesRoute
-    }
-    '/orders/': {
-      id: '/orders/'
-      path: '/orders'
-      fullPath: '/orders/'
-      preLoaderRoute: typeof OrdersIndexRouteImport
+    '/golden-sufi-center': {
+      id: '/golden-sufi-center'
+      path: '/golden-sufi-center'
+      fullPath: '/golden-sufi-center'
+      preLoaderRoute: typeof GoldenSufiCenterRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/masters/': {
-      id: '/masters/'
-      path: '/masters'
-      fullPath: '/masters/'
-      preLoaderRoute: typeof MastersIndexRouteImport
+    '/khwajagan': {
+      id: '/khwajagan'
+      path: '/khwajagan'
+      fullPath: '/khwajagan'
+      preLoaderRoute: typeof KhwajaganRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/library': {
+      id: '/library'
+      path: '/library'
+      fullPath: '/library'
+      preLoaderRoute: typeof LibraryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lineages': {
+      id: '/lineages'
+      path: '/lineages'
+      fullPath: '/lineages'
+      preLoaderRoute: typeof LineagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/map': {
+      id: '/map'
+      path: '/map'
+      fullPath: '/map'
+      preLoaderRoute: typeof MapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nursafardiyya': {
+      id: '/nursafardiyya'
+      path: '/nursafardiyya'
+      fullPath: '/nursafardiyya'
+      preLoaderRoute: typeof NursafardiyyaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/robots.txt': {
+      id: '/robots.txt'
+      path: '/robots.txt'
+      fullPath: '/robots.txt'
+      preLoaderRoute: typeof RobotsDottxtRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/silsila': {
+      id: '/silsila'
+      path: '/silsila'
+      fullPath: '/silsila'
+      preLoaderRoute: typeof SilsilaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sites': {
+      id: '/sites'
+      path: '/sites'
+      fullPath: '/sites'
+      preLoaderRoute: typeof SitesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/studies': {
+      id: '/studies'
+      path: '/studies'
+      fullPath: '/studies'
+      preLoaderRoute: typeof StudiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/timeline': {
+      id: '/timeline'
+      path: '/timeline'
+      fullPath: '/timeline'
+      preLoaderRoute: typeof TimelineRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/$locale/': {
@@ -547,46 +597,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocaleIndexRouteImport
       parentRoute: typeof LocaleRoute
     }
-    '/translations/$slug': {
-      id: '/translations/$slug'
-      path: '/translations/$slug'
-      fullPath: '/translations/$slug'
-      preLoaderRoute: typeof TranslationsSlugRouteImport
+    '/$locale/$': {
+      id: '/$locale/$'
+      path: '/$'
+      fullPath: '/$locale/$'
+      preLoaderRoute: typeof LocaleSplatRouteImport
+      parentRoute: typeof LocaleRoute
+    }
+    '/journal/': {
+      id: '/journal/'
+      path: '/journal'
+      fullPath: '/journal/'
+      preLoaderRoute: typeof JournalIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/study/$slug': {
-      id: '/study/$slug'
-      path: '/study/$slug'
-      fullPath: '/study/$slug'
-      preLoaderRoute: typeof StudySlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sites/$slug': {
-      id: '/sites/$slug'
-      path: '/$slug'
-      fullPath: '/sites/$slug'
-      preLoaderRoute: typeof SitesSlugRouteImport
-      parentRoute: typeof SitesRoute
-    }
-    '/orders/$slug': {
-      id: '/orders/$slug'
-      path: '/orders/$slug'
-      fullPath: '/orders/$slug'
-      preLoaderRoute: typeof OrdersSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/masters/$slug': {
-      id: '/masters/$slug'
-      path: '/masters/$slug'
-      fullPath: '/masters/$slug'
-      preLoaderRoute: typeof MastersSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/lineage/naqshbandiyya': {
-      id: '/lineage/naqshbandiyya'
-      path: '/lineage/naqshbandiyya'
-      fullPath: '/lineage/naqshbandiyya'
-      preLoaderRoute: typeof LineageNaqshbandiyyaRouteImport
+    '/journal/$slug': {
+      id: '/journal/$slug'
+      path: '/journal/$slug'
+      fullPath: '/journal/$slug'
+      preLoaderRoute: typeof JournalSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/library/idries-shah': {
@@ -596,12 +625,103 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LibraryIdriesShahRouteImport
       parentRoute: typeof LibraryRoute
     }
-    '/$locale/$': {
-      id: '/$locale/$'
-      path: '/$'
-      fullPath: '/$locale/$'
-      preLoaderRoute: typeof LocaleSplatRouteImport
-      parentRoute: typeof LocaleRoute
+    '/lineage/naqshbandiyya': {
+      id: '/lineage/naqshbandiyya'
+      path: '/lineage/naqshbandiyya'
+      fullPath: '/lineage/naqshbandiyya'
+      preLoaderRoute: typeof LineageNaqshbandiyyaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/masters/': {
+      id: '/masters/'
+      path: '/masters'
+      fullPath: '/masters/'
+      preLoaderRoute: typeof MastersIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/masters/$slug': {
+      id: '/masters/$slug'
+      path: '/masters/$slug'
+      fullPath: '/masters/$slug'
+      preLoaderRoute: typeof MastersSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/orders/': {
+      id: '/orders/'
+      path: '/orders'
+      fullPath: '/orders/'
+      preLoaderRoute: typeof OrdersIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/orders/$slug': {
+      id: '/orders/$slug'
+      path: '/orders/$slug'
+      fullPath: '/orders/$slug'
+      preLoaderRoute: typeof OrdersSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sciences/': {
+      id: '/sciences/'
+      path: '/sciences'
+      fullPath: '/sciences/'
+      preLoaderRoute: typeof SciencesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sites/': {
+      id: '/sites/'
+      path: '/'
+      fullPath: '/sites/'
+      preLoaderRoute: typeof SitesIndexRouteImport
+      parentRoute: typeof SitesRoute
+    }
+    '/sites/$slug': {
+      id: '/sites/$slug'
+      path: '/$slug'
+      fullPath: '/sites/$slug'
+      preLoaderRoute: typeof SitesSlugRouteImport
+      parentRoute: typeof SitesRoute
+    }
+    '/study/$slug': {
+      id: '/study/$slug'
+      path: '/study/$slug'
+      fullPath: '/study/$slug'
+      preLoaderRoute: typeof StudySlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translations/': {
+      id: '/translations/'
+      path: '/translations'
+      fullPath: '/translations/'
+      preLoaderRoute: typeof TranslationsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translations/$slug': {
+      id: '/translations/$slug'
+      path: '/translations/$slug'
+      fullPath: '/translations/$slug'
+      preLoaderRoute: typeof TranslationsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academy_/orientation/$slug': {
+      id: '/academy_/orientation/$slug'
+      path: '/academy/orientation/$slug'
+      fullPath: '/academy/orientation/$slug'
+      preLoaderRoute: typeof AcademyOrientationSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sciences/letters/': {
+      id: '/sciences/letters/'
+      path: '/sciences/letters'
+      fullPath: '/sciences/letters/'
+      preLoaderRoute: typeof SciencesLettersIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sciences/letters/$slug': {
+      id: '/sciences/letters/$slug'
+      path: '/sciences/letters/$slug'
+      fullPath: '/sciences/letters/$slug'
+      preLoaderRoute: typeof SciencesLettersSlugRouteImport
+      parentRoute: typeof rootRouteImport
     }
   }
 }
@@ -659,14 +779,20 @@ const rootRouteChildren: RootRouteChildren = {
   SitesRoute: SitesRouteWithChildren,
   StudiesRoute: StudiesRoute,
   TimelineRoute: TimelineRoute,
+  JournalSlugRoute: JournalSlugRoute,
   LineageNaqshbandiyyaRoute: LineageNaqshbandiyyaRoute,
   MastersSlugRoute: MastersSlugRoute,
   OrdersSlugRoute: OrdersSlugRoute,
   StudySlugRoute: StudySlugRoute,
   TranslationsSlugRoute: TranslationsSlugRoute,
+  JournalIndexRoute: JournalIndexRoute,
   MastersIndexRoute: MastersIndexRoute,
   OrdersIndexRoute: OrdersIndexRoute,
+  SciencesIndexRoute: SciencesIndexRoute,
   TranslationsIndexRoute: TranslationsIndexRoute,
+  AcademyOrientationSlugRoute: AcademyOrientationSlugRoute,
+  SciencesLettersSlugRoute: SciencesLettersSlugRoute,
+  SciencesLettersIndexRoute: SciencesLettersIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -1,5 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, BookOpenText, Lock, ShieldCheck } from "lucide-react";
+import { ArrowRight, BookOpenText, CheckCircle2, Lock, ShieldCheck } from "lucide-react";
+import { useProgress } from "../components/LessonCheck";
+import { lessonsFor } from "../data/turaniya-lessons";
 import silkRoadMap from "../assets/silk-road-map.jpg";
 import { Ornament, Panel, SectionHeader, FieldLabel } from "../components/ui-primitives";
 import {
@@ -7,7 +9,6 @@ import {
   doors,
   modernThemes,
   nameLessonParts,
-  orientation,
   tiers,
 } from "../data/turaniya";
 
@@ -36,6 +37,49 @@ const statusLabel = {
   "in-review": "In editorial review",
   planned: "In preparation",
 } as const;
+
+function OrientationList() {
+  const progress = useProgress();
+  const lessons = lessonsFor("orientation");
+  const completed = lessons.filter((lesson) => progress[`orientation/${lesson.slug}`]).length;
+  return (
+    <>
+      <ol className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+        {lessons.map((lesson) => {
+          const done = progress[`orientation/${lesson.slug}`];
+          return (
+            <li key={lesson.slug}>
+              <Link
+                to="/academy/orientation/$slug"
+                params={{ slug: lesson.slug }}
+                className="group flex h-full flex-col border border-gold/25 bg-card p-5 transition-colors hover:border-gold"
+              >
+                <div className="flex items-center justify-between">
+                  <span className="font-serif text-3xl text-gold">
+                    {String(lesson.number).padStart(2, "0")}
+                  </span>
+                  {done && <CheckCircle2 className="h-5 w-5 text-lapis-deep" aria-label="Completed" />}
+                </div>
+                <h3 className="mt-2 font-serif text-2xl leading-tight text-lapis-deep group-hover:text-ruby">
+                  {lesson.title}
+                </h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-stone">{lesson.question}</p>
+                <span className="mt-4 text-xs uppercase tracking-[0.18em] text-stone">
+                  {lesson.minutes} min · Begin
+                </span>
+              </Link>
+            </li>
+          );
+        })}
+      </ol>
+      <p className="mt-6 text-sm text-stone">
+        {completed > 0
+          ? `${completed} of ${lessons.length} lessons complete in this browser.`
+          : "Drafts for editor review. Progress is saved in your browser; no account is needed."}
+      </p>
+    </>
+  );
+}
 
 function TuraniyaPage() {
   return (
@@ -80,18 +124,7 @@ function TuraniyaPage() {
           title="Orientation: The Way In"
           intro="Four short free lessons, about fifteen minutes each, open the school. They need no account. At the end you choose one of three doors, and you may open more than one."
         />
-        <ol className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-          {orientation.map((lesson, i) => (
-            <li key={lesson.title} className="border border-gold/25 bg-card p-5">
-              <span className="font-serif text-3xl text-gold">{String(i + 1).padStart(2, "0")}</span>
-              <h3 className="mt-2 font-serif text-2xl leading-tight text-lapis-deep">
-                {lesson.title}
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-stone">{lesson.text}</p>
-            </li>
-          ))}
-        </ol>
-        <p className="mt-6 text-sm text-stone">The orientation lessons are in preparation.</p>
+        <OrientationList />
       </section>
 
       <section id="doors" className="scroll-mt-28 border-y border-gold/25 bg-parchment py-20">
