@@ -88,7 +88,7 @@ export const lessons: Lesson[] = [
         heading: "Why Turaniya teaches texts, not initiation",
         paragraphs: [
           "Turaniya is a school of history and texts. It reads what the masters wrote and what was written about them, and it explains their terms and their world. Its courses do not give a pledge, a chain or spiritual authorization, and no page can replace a living teacher. That is why the school has a further door: students who complete the Studies level may ask to continue in personal study with its teacher, privately.",
-          "Within that limit, the school does offer one kind of practice: verses of the Qurʾān and supplications of the Prophet, given with their sources, that any Muslim may recite. Practices that belong to a particular order are described as the sources describe them.",
+          "Within that limit, the school offers practice too: verses of the Qurʾān and supplications of the Prophet, given with their sources, and the school's own daily vird, given in full as an optional practice for anyone who wants to deepen their devotion before meeting the Sheikh. Practices of other orders are described as the sources describe them.",
         ],
       },
       {
@@ -414,7 +414,7 @@ export const lessons: Lesson[] = [
       {
         heading: "The Academy's boundaries",
         paragraphs: [
-          "Turaniya teaches texts and history. Its courses give no initiation or authorization, and no medical, psychological or legal rulings. Recitations from the Qurʾān and the prophetic supplications are offered with their sources. Practices that belong to particular orders are described, not taught. The letter sciences are studied as a historical tradition; the making of talismans and squares is never taught.",
+          "Turaniya teaches texts and history. Its courses give no initiation or authorization, and no medical, psychological or legal rulings. Recitations from the Qurʾān and the prophetic supplications are offered with their sources. The school's own vird is given in full as an optional daily practice; practices of other orders are described, not taught. The letter sciences are studied as a historical tradition; the making of talismans and squares is never taught.",
           "These limits are a form of adab too: the pages do not pretend to give what only a living teacher can give. That is why the school's last gate leads, for those who ask and are ready, to personal study rather than to another course.",
         ],
       },

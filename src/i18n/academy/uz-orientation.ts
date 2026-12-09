@@ -35,7 +35,7 @@ export const uzOrientation: Record<string, LessonText> = {
         heading: "Nega Turaniya bay’at emas, matn o‘rgatadi",
         paragraphs: [
           "Turaniya — tarix va matnlar maktabi. U ustozlar yozgan va ular haqida yozilgan narsalarni o‘qiydi, ularning atamalari va olamini tushuntiradi. Uning kurslari bay’at, silsila yoki ma’naviy ijozat bermaydi va hech bir sahifa tirik ustozning o‘rnini bosa olmaydi. Shuning uchun maktabda yana bir eshik bor: Tahsil bosqichini yakunlagan o‘quvchilar uning ustozi bilan xususiy tarzda shaxsiy tahsilni davom ettirishni so‘rashlari mumkin.",
-          "Shu chegara ichida maktab bir xil amalni taklif qiladi: har qanday musulmon o‘qishi mumkin bo‘lgan, manbasi ko‘rsatilgan Qur’on oyatlari va Payg‘ambar duolari. Muayyan tariqatga xos amallar esa manbalar qanday tasvirlasa, shunday bayon qilinadi.",
+          "Shu chegara ichida maktab amal ham taklif qiladi: manbasi ko‘rsatilgan Qur’on oyatlari va Payg‘ambar duolari hamda maktabning o‘z kundalik virdi — Shayx bilan uchrashishdan oldin ibodatini chuqurlashtirmoqchi bo‘lgan har kim uchun to‘liq, ixtiyoriy amal sifatida. Boshqa tariqatlarning amallari manbalar qanday tasvirlasa, shunday bayon qilinadi.",
         ],
       },
       {
@@ -323,7 +323,7 @@ export const uzOrientation: Record<string, LessonText> = {
       {
         heading: "Akademiyaning chegaralari",
         paragraphs: [
-          "Turaniya matnlar va tarixni o‘rgatadi. Uning kurslari bay’at yoki ijozat, tibbiy, psixologik yoki huquqiy hukm bermaydi. Qur’ondan tilovatlar va Payg‘ambar duolari manbalari bilan taklif qilinadi. Muayyan tariqatlarga xos amallar o‘rgatilmaydi, tasvirlanadi. Harflar ilmi tarixiy an’ana sifatida o‘rganiladi; tilsim va vafq yasash hech qachon o‘rgatilmaydi.",
+          "Turaniya matnlar va tarixni o‘rgatadi. Uning kurslari bay’at yoki ijozat, tibbiy, psixologik yoki huquqiy hukm bermaydi. Qur’ondan tilovatlar va Payg‘ambar duolari manbalari bilan taklif qilinadi. Maktabning o‘z virdi ixtiyoriy kundalik amal sifatida to‘liq beriladi; boshqa tariqatlarning amallari o‘rgatilmaydi, tasvirlanadi. Harflar ilmi tarixiy an’ana sifatida o‘rganiladi; tilsim va vafq yasash hech qachon o‘rgatilmaydi.",
           "Bu chegaralar ham odobning bir shaklidir: sahifalar faqat tirik ustoz bera oladigan narsani beryapman deb da’vo qilmaydi. Shuning uchun maktabning so‘nggi darvozasi so‘ragan va tayyor bo‘lganlarni yana bir kursga emas, shaxsiy tahsilga olib boradi.",
         ],
       },

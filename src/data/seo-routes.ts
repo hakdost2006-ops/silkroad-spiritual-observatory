@@ -17,6 +17,7 @@ const staticEnglishPaths = [
   "/",
   "/about",
   "/academy",
+  "/academy/vird",
   "/golden-sufi-center",
   "/journal",
   "/library",

@@ -263,6 +263,17 @@ export function TuraniyaPage({ locale }: { locale: Locale }) {
             ))}
           </div>
           <HojaCourse locale={locale} />
+          <div className="mt-6 border border-gold/40 bg-card p-6">
+            <FieldLabel>{ui.virdLabel}</FieldLabel>
+            <h3 className="font-serif text-3xl text-lapis-deep">{ui.virdTitle}</h3>
+            <p className="mt-3 max-w-3xl text-stone">{ui.virdText}</p>
+            <AcademyLink
+              href={localeHref("/academy/vird", locale)}
+              className="mt-4 inline-flex items-center gap-2 text-lapis-deep hover:text-ruby"
+            >
+              {ui.virdOpen} <ArrowRight className="h-4 w-4" />
+            </AcademyLink>
+          </div>
           <p className="mt-8 max-w-3xl text-sm leading-relaxed text-stone">{ui.namesNote}</p>
         </div>
       </section>
