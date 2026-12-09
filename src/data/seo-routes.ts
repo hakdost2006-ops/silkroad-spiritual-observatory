@@ -18,6 +18,7 @@ const staticEnglishPaths = [
   "/about",
   "/academy",
   "/academy/vird",
+  "/academy/nafas",
   "/golden-sufi-center",
   "/journal",
   "/library",

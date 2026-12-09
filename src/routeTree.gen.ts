@@ -28,6 +28,7 @@ import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as LocaleIndexRouteImport } from './routes/$locale.index'
 import { Route as LocaleSplatRouteImport } from './routes/$locale.$'
 import { Route as LocaleAcademyRouteImport } from './routes/$locale.academy'
+import { Route as AcademyNafasRouteImport } from './routes/academy_.nafas'
 import { Route as AcademyVirdRouteImport } from './routes/academy_.vird'
 import { Route as JournalIndexRouteImport } from './routes/journal.index'
 import { Route as JournalSlugRouteImport } from './routes/journal.$slug'
@@ -43,6 +44,7 @@ import { Route as SitesSlugRouteImport } from './routes/sites.$slug'
 import { Route as StudySlugRouteImport } from './routes/study.$slug'
 import { Route as TranslationsIndexRouteImport } from './routes/translations.index'
 import { Route as TranslationsSlugRouteImport } from './routes/translations.$slug'
+import { Route as LocaleAcademyNafasRouteImport } from './routes/$locale.academy_.nafas'
 import { Route as LocaleAcademyVirdRouteImport } from './routes/$locale.academy_.vird'
 import { Route as AcademyCourseSlugRouteImport } from './routes/academy_.$course.$slug'
 import { Route as AcademyParsaSlugRouteImport } from './routes/academy_.parsa.$slug'
@@ -146,6 +148,11 @@ const LocaleAcademyRoute = LocaleAcademyRouteImport.update({
   path: '/academy',
   getParentRoute: () => LocaleRoute,
 } as any)
+const AcademyNafasRoute = AcademyNafasRouteImport.update({
+  id: '/academy_/nafas',
+  path: '/academy/nafas',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AcademyVirdRoute = AcademyVirdRouteImport.update({
   id: '/academy_/vird',
   path: '/academy/vird',
@@ -221,6 +228,11 @@ const TranslationsSlugRoute = TranslationsSlugRouteImport.update({
   path: '/translations/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LocaleAcademyNafasRoute = LocaleAcademyNafasRouteImport.update({
+  id: '/academy_/nafas',
+  path: '/academy/nafas',
+  getParentRoute: () => LocaleRoute,
+} as any)
 const LocaleAcademyVirdRoute = LocaleAcademyVirdRouteImport.update({
   id: '/academy_/vird',
   path: '/academy/vird',
@@ -276,6 +288,7 @@ export interface FileRoutesByFullPath {
   '/timeline': typeof TimelineRoute
   '/$locale/$': typeof LocaleSplatRoute
   '/$locale/academy': typeof LocaleAcademyRoute
+  '/academy/nafas': typeof AcademyNafasRoute
   '/academy/vird': typeof AcademyVirdRoute
   '/journal/$slug': typeof JournalSlugRoute
   '/library/idries-shah': typeof LibraryIdriesShahRoute
@@ -292,6 +305,7 @@ export interface FileRoutesByFullPath {
   '/sciences/': typeof SciencesIndexRoute
   '/sites/': typeof SitesIndexRoute
   '/translations/': typeof TranslationsIndexRoute
+  '/$locale/academy/nafas': typeof LocaleAcademyNafasRoute
   '/$locale/academy/vird': typeof LocaleAcademyVirdRoute
   '/academy/$course/$slug': typeof AcademyCourseSlugRoute
   '/academy/parsa/$slug': typeof AcademyParsaSlugRoute
@@ -317,6 +331,7 @@ export interface FileRoutesByTo {
   '/timeline': typeof TimelineRoute
   '/$locale/$': typeof LocaleSplatRoute
   '/$locale/academy': typeof LocaleAcademyRoute
+  '/academy/nafas': typeof AcademyNafasRoute
   '/academy/vird': typeof AcademyVirdRoute
   '/journal/$slug': typeof JournalSlugRoute
   '/library/idries-shah': typeof LibraryIdriesShahRoute
@@ -333,6 +348,7 @@ export interface FileRoutesByTo {
   '/sciences': typeof SciencesIndexRoute
   '/sites': typeof SitesIndexRoute
   '/translations': typeof TranslationsIndexRoute
+  '/$locale/academy/nafas': typeof LocaleAcademyNafasRoute
   '/$locale/academy/vird': typeof LocaleAcademyVirdRoute
   '/academy/$course/$slug': typeof AcademyCourseSlugRoute
   '/academy/parsa/$slug': typeof AcademyParsaSlugRoute
@@ -361,6 +377,7 @@ export interface FileRoutesById {
   '/timeline': typeof TimelineRoute
   '/$locale/$': typeof LocaleSplatRoute
   '/$locale/academy': typeof LocaleAcademyRoute
+  '/academy_/nafas': typeof AcademyNafasRoute
   '/academy_/vird': typeof AcademyVirdRoute
   '/journal/$slug': typeof JournalSlugRoute
   '/library/idries-shah': typeof LibraryIdriesShahRoute
@@ -377,6 +394,7 @@ export interface FileRoutesById {
   '/sciences/': typeof SciencesIndexRoute
   '/sites/': typeof SitesIndexRoute
   '/translations/': typeof TranslationsIndexRoute
+  '/$locale/academy_/nafas': typeof LocaleAcademyNafasRoute
   '/$locale/academy_/vird': typeof LocaleAcademyVirdRoute
   '/academy_/$course/$slug': typeof AcademyCourseSlugRoute
   '/academy_/parsa/$slug': typeof AcademyParsaSlugRoute
@@ -406,6 +424,7 @@ export interface FileRouteTypes {
     | '/timeline'
     | '/$locale/$'
     | '/$locale/academy'
+    | '/academy/nafas'
     | '/academy/vird'
     | '/journal/$slug'
     | '/library/idries-shah'
@@ -422,6 +441,7 @@ export interface FileRouteTypes {
     | '/sciences/'
     | '/sites/'
     | '/translations/'
+    | '/$locale/academy/nafas'
     | '/$locale/academy/vird'
     | '/academy/$course/$slug'
     | '/academy/parsa/$slug'
@@ -447,6 +467,7 @@ export interface FileRouteTypes {
     | '/timeline'
     | '/$locale/$'
     | '/$locale/academy'
+    | '/academy/nafas'
     | '/academy/vird'
     | '/journal/$slug'
     | '/library/idries-shah'
@@ -463,6 +484,7 @@ export interface FileRouteTypes {
     | '/sciences'
     | '/sites'
     | '/translations'
+    | '/$locale/academy/nafas'
     | '/$locale/academy/vird'
     | '/academy/$course/$slug'
     | '/academy/parsa/$slug'
@@ -490,6 +512,7 @@ export interface FileRouteTypes {
     | '/timeline'
     | '/$locale/$'
     | '/$locale/academy'
+    | '/academy_/nafas'
     | '/academy_/vird'
     | '/journal/$slug'
     | '/library/idries-shah'
@@ -506,6 +529,7 @@ export interface FileRouteTypes {
     | '/sciences/'
     | '/sites/'
     | '/translations/'
+    | '/$locale/academy_/nafas'
     | '/$locale/academy_/vird'
     | '/academy_/$course/$slug'
     | '/academy_/parsa/$slug'
@@ -532,6 +556,7 @@ export interface RootRouteChildren {
   SitesRoute: typeof SitesRouteWithChildren
   StudiesRoute: typeof StudiesRoute
   TimelineRoute: typeof TimelineRoute
+  AcademyNafasRoute: typeof AcademyNafasRoute
   AcademyVirdRoute: typeof AcademyVirdRoute
   JournalSlugRoute: typeof JournalSlugRoute
   LineageNaqshbandiyyaRoute: typeof LineageNaqshbandiyyaRoute
@@ -685,6 +710,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocaleAcademyRouteImport
       parentRoute: typeof LocaleRoute
     }
+    '/academy_/nafas': {
+      id: '/academy_/nafas'
+      path: '/academy/nafas'
+      fullPath: '/academy/nafas'
+      preLoaderRoute: typeof AcademyNafasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/academy_/vird': {
       id: '/academy_/vird'
       path: '/academy/vird'
@@ -790,6 +822,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslationsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$locale/academy_/nafas': {
+      id: '/$locale/academy_/nafas'
+      path: '/academy/nafas'
+      fullPath: '/$locale/academy/nafas'
+      preLoaderRoute: typeof LocaleAcademyNafasRouteImport
+      parentRoute: typeof LocaleRoute
+    }
     '/$locale/academy_/vird': {
       id: '/$locale/academy_/vird'
       path: '/academy/vird'
@@ -846,6 +885,7 @@ interface LocaleRouteChildren {
   LocaleSplatRoute: typeof LocaleSplatRoute
   LocaleAcademyRoute: typeof LocaleAcademyRoute
   LocaleIndexRoute: typeof LocaleIndexRoute
+  LocaleAcademyNafasRoute: typeof LocaleAcademyNafasRoute
   LocaleAcademyVirdRoute: typeof LocaleAcademyVirdRoute
   LocaleAcademyCourseSlugRoute: typeof LocaleAcademyCourseSlugRoute
   LocaleAcademyParsaSlugRoute: typeof LocaleAcademyParsaSlugRoute
@@ -855,6 +895,7 @@ const LocaleRouteChildren: LocaleRouteChildren = {
   LocaleSplatRoute: LocaleSplatRoute,
   LocaleAcademyRoute: LocaleAcademyRoute,
   LocaleIndexRoute: LocaleIndexRoute,
+  LocaleAcademyNafasRoute: LocaleAcademyNafasRoute,
   LocaleAcademyVirdRoute: LocaleAcademyVirdRoute,
   LocaleAcademyCourseSlugRoute: LocaleAcademyCourseSlugRoute,
   LocaleAcademyParsaSlugRoute: LocaleAcademyParsaSlugRoute,
@@ -903,6 +944,7 @@ const rootRouteChildren: RootRouteChildren = {
   SitesRoute: SitesRouteWithChildren,
   StudiesRoute: StudiesRoute,
   TimelineRoute: TimelineRoute,
+  AcademyNafasRoute: AcademyNafasRoute,
   AcademyVirdRoute: AcademyVirdRoute,
   JournalSlugRoute: JournalSlugRoute,
   LineageNaqshbandiyyaRoute: LineageNaqshbandiyyaRoute,

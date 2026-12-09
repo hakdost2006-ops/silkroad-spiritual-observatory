@@ -7,6 +7,10 @@ export const academyUi = {
     virdTitle: 'The Turaniya Vird',
     virdText: "The school's daily litany in full, honouring Yasawi, Naqshband and Ahrar: Qurʾanic recitations, salawat, supplications and the counted dhikr, with a counter. Optional, for anyone who wants to deepen their practice.",
     virdOpen: 'Open the vird',
+    nafasLabel: 'Free class · all doors',
+    nafasTitle: 'Nafas: the foundations of breath',
+    nafasText: 'Hūsh dar dam and twelve gentle breath exercises from the Yasawī (Nursafardiyya) and Naqshbandī schools of Central Asia, with a breathing pacer. No breath holds; open to anyone.',
+    nafasOpen: 'Open the breath class',
     brand: "Turaniya",
     metaTitle: "Turaniya — the Sufi Atlas Academy",
     metaDescription:
@@ -60,7 +64,7 @@ export const academyUi = {
     isNot: [
       "Turaniya is a school of texts. It is not a tariqa, and its courses give no initiation or spiritual authorization.",
       "Behind the school is a living practice, not only an archive. Students who complete the Studies level may ask to continue in personal study with the editor, who was formed in the Naqshbandi and Yasawi traditions of Central Asia. This is offered privately, at the teacher's discretion, and is not a pledge to any order.",
-      "The school gives its own daily vird in full, with its counted dhikr, as an optional practice for anyone who wants to deepen their devotion before meeting the Sheikh. Beyond the vird and the Qurʾanic and prophetic recitations in the lessons, practices of other orders are described as the sources describe them; breathwork, retreat and healing belong to study with a teacher.",
+      "The school gives its own daily vird in full, with its counted dhikr, as an optional practice for anyone who wants to deepen their devotion before meeting the Sheikh. Beyond the vird and the Qurʾanic and prophetic recitations in the lessons, practices of other orders are described as the sources describe them; the foundations of breath are taught openly in the Nafas class, while breath holds, retreat and healing belong to study with a teacher.",
       "It gives no medical, psychological or religious rulings.",
       "Course materials are AI-assisted and reviewed by the editors before they open. Each lesson shows its review status and the pages it draws on.",
     ],
@@ -98,6 +102,10 @@ export const academyUi = {
     virdTitle: 'Turaniya virdi',
     virdText: 'Maktabning kundalik virdi to‘liq holda, Yassaviy, Naqshband va Ahrorni ulug‘lab: Qur’on tilovatlari, salovot, duolar va sanoqli zikr, sanagich bilan. Ixtiyoriy — amaliyotini chuqurlashtirmoqchi bo‘lgan har kim uchun.',
     virdOpen: 'Virdni ochish',
+    nafasLabel: 'Bepul dars · barcha eshiklar uchun',
+    nafasTitle: 'Nafas: nafas amaliyoti asoslari',
+    nafasText: 'Hush dar dam va Markaziy Osiyoning yassaviya (Nursafardiyya) va naqshbandiya maktablaridan o‘n ikki yumshoq nafas mashqi, nafas sanagichi bilan. Nafasni ushlab turishsiz; hamma uchun ochiq.',
+    nafasOpen: 'Nafas darsini ochish',
     brand: "Turaniya",
     metaTitle: "Turaniya — Sufi Atlas akademiyasi",
     metaDescription:
@@ -151,7 +159,7 @@ export const academyUi = {
     isNot: [
       "Turaniya — matnlar maktabi. U tariqat emas, kurslari hech qanday bay’at yoki ma’naviy ijozat bermaydi.",
       "Maktab ortida faqat arxiv emas, tirik amaliyot turadi. Tahsil bosqichini yakunlagan o‘quvchilar Markaziy Osiyoning naqshbandiy va yassaviy an’analarida tarbiya topgan muharrir bilan shaxsiy tahsilni davom ettirishni so‘rashlari mumkin. Bu xususiy tarzda, ustozning ixtiyori bilan taklif qilinadi va biror tariqatga bay’at hisoblanmaydi.",
-      "Maktab o‘zining kundalik virdini sanoqli zikri bilan birga to‘liq beradi — Shayx bilan uchrashishdan oldin ibodatini chuqurlashtirmoqchi bo‘lgan har kim uchun ixtiyoriy amal sifatida. Vird va darslardagi Qur’on va Payg‘ambar tilovatlaridan tashqari, boshqa tariqatlarning amallari manbalar qanday tasvirlasa, shunday bayon qilinadi; nafas mashqlari, xilvat va shifo ustoz huzuridagi tahsilga tegishli.",
+      "Maktab o‘zining kundalik virdini sanoqli zikri bilan birga to‘liq beradi — Shayx bilan uchrashishdan oldin ibodatini chuqurlashtirmoqchi bo‘lgan har kim uchun ixtiyoriy amal sifatida. Vird va darslardagi Qur’on va Payg‘ambar tilovatlaridan tashqari, boshqa tariqatlarning amallari manbalar qanday tasvirlasa, shunday bayon qilinadi; nafas asoslari «Nafas» darsida ochiq o‘rgatiladi, nafasni ushlab turish, xilvat va shifo esa ustoz huzuridagi tahsilga tegishli.",
       "U tibbiy, psixologik yoki diniy hukm chiqarmaydi.",
       "Kurs materiallari sun’iy intellekt yordamida tayyorlanadi va ochilishidan oldin muharrirlar tomonidan ko‘rib chiqiladi. Har bir darsda uning ko‘rik holati va tayangan sahifalari ko‘rsatiladi.",
     ],
@@ -187,6 +195,10 @@ export const academyUi = {
     virdTitle: 'Вирд Турании',
     virdText: 'Ежедневный вирд школы полностью, в честь Ясави, Накшбанда и Ахрара: чтения из Корана, салават, мольбы и зикр со счётом, со счётчиком. Необязательно — для всех, кто хочет углубить практику.',
     virdOpen: 'Открыть вирд',
+    nafasLabel: 'Бесплатное занятие · для всех дверей',
+    nafasTitle: 'Нафас: основы дыхания',
+    nafasText: 'Хуш дар дам и двенадцать мягких дыхательных упражнений ясавийской (Нурсафардийя) и накшбандийской школ Центральной Азии, с задатчиком ритма. Без задержек дыхания; открыто каждому.',
+    nafasOpen: 'Открыть занятие по дыханию',
     brand: "Турания",
     metaTitle: "Турания — академия Суфийского атласа",
     metaDescription:
@@ -240,7 +252,7 @@ export const academyUi = {
     isNot: [
       "Турания — школа текстов. Это не тарикат, и её курсы не дают ни посвящения, ни духовного разрешения.",
       "За школой стоит живая практика, а не только архив. Ученики, завершившие ступень углублённого изучения, могут попросить продолжить личные занятия с редактором, получившим воспитание в накшбандийской и ясавийской традициях Центральной Азии. Это предлагается частным образом, по усмотрению учителя, и не является присягой какому-либо ордену.",
-      "Школа даёт свой ежедневный вирд полностью, вместе с зикром со счётом, как необязательную практику для каждого, кто хочет углубить поклонение до встречи с Шейхом. Помимо вирда и чтений из Корана и мольб Пророка в уроках, практики других орденов описываются так, как их описывают источники; дыхательные практики, уединение и целительство относятся к занятиям с учителем.",
+      "Школа даёт свой ежедневный вирд полностью, вместе с зикром со счётом, как необязательную практику для каждого, кто хочет углубить поклонение до встречи с Шейхом. Помимо вирда и чтений из Корана и мольб Пророка в уроках, практики других орденов описываются так, как их описывают источники; основы дыхания открыто даются в занятии «Нафас», а задержки дыхания, уединение и целительство относятся к занятиям с учителем.",
       "Школа не выносит медицинских, психологических или религиозных суждений.",
       "Материалы курсов готовятся с помощью ИИ и проверяются редакторами перед открытием. В каждом уроке указаны статус проверки и страницы, на которые он опирается.",
     ],
