@@ -76,6 +76,14 @@ function About() {
           today. It is not affiliated with any Sufi order, and listing a present-day community does
           not mean the Atlas endorses its teaching.
         </p>
+        <p className="mt-4 text-lg leading-relaxed text-stone">
+          Companion site:{" "}
+          <a href="https://abodeofasma.com" className="text-lapis-deep underline decoration-gold/50 hover:text-ruby">
+            Abode of Asma
+          </a>
+          , founded by the editor, offers the ninety-nine Divine Names with recitation and reflection.
+          Turaniya's door of the Most Beautiful Names links to it for each Name.
+        </p>
       </section>
 
       <section id="ai" className="scroll-mt-28 bg-parchment py-16">

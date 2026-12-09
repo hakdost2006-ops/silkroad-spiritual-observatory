@@ -241,6 +241,14 @@ function TuraniyaPage() {
                   </p>
                 )}
                 {door.id === "names" && (
+                  <a
+                    href="https://abodeofasma.com"
+                    className="mt-6 inline-flex items-center gap-2 text-lapis-deep hover:text-ruby"
+                  >
+                    Hear and reflect on each Name at Abode of Asma <ArrowRight className="h-4 w-4" />
+                  </a>
+                )}
+                {door.id === "names" && (
                   <div className="mt-6 text-sm text-stone">
                     <FieldLabel>Every Name lesson</FieldLabel>
                     <ol className="list-decimal space-y-0.5 pl-5">
