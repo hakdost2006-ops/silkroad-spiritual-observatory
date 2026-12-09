@@ -20,7 +20,9 @@ export function isLocalizedPath(path: string): boolean {
   return (
     localizedPaths.some((candidate) => candidate === path) ||
     path === "/academy" ||
-    path.startsWith("/academy/")
+    path.startsWith("/academy/") ||
+    path === "/editions" ||
+    path.startsWith("/editions/")
   );
 }
 

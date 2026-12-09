@@ -9,6 +9,7 @@ import { lessons as orientationLessons } from "./turaniya-lessons";
 import { lettersLessons } from "./letters-course";
 import { hojaLessons } from "./hoja-course";
 import { parsaLessons } from "./parsa-lessons";
+import { libraryWorks } from "./atlas-library";
 
 export const siteOrigin = "https://sufiatlas.com";
 export const defaultSocialImage = `${siteOrigin}/og/sufi-atlas.jpg`;
@@ -19,6 +20,7 @@ const staticEnglishPaths = [
   "/academy",
   "/academy/vird",
   "/academy/nafas",
+  "/editions",
   "/golden-sufi-center",
   "/journal",
   "/library",
@@ -49,6 +51,7 @@ const dynamicEnglishPaths = [
     (lesson) => `/academy/${lesson.course}/${lesson.slug}`,
   ),
   ...parsaLessons.map((lesson) => `/academy/parsa/${lesson.slug}`),
+  ...libraryWorks.map((work) => `/editions/${work.slug}`),
 ];
 
 export const indexableEnglishPaths = Array.from(

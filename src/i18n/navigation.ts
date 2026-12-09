@@ -15,7 +15,7 @@ export type NavigationGroup = {
 const hrefs = {
   traditions: ["/orders", "/masters", "/lineages"],
   atlas: ["/map", "/timeline"],
-  library: ["/library", "/studies", "/translations"],
+  library: ["/library", "/studies", "/translations", "/editions"],
   living: ["/nursafardiyya"],
 } as const;
 
@@ -67,6 +67,7 @@ export const navigationCopy: Record<
         label: "Library",
         items: [
           { label: "Journal", description: "New research every week", href: "/journal" },
+          { label: "The Atlas Library", description: "Our translations of the primary texts", href: hrefs.library[3] },
           {
             label: "Catalogue",
             description: "Texts, manuscripts, and scholarship",
@@ -152,6 +153,7 @@ export const navigationCopy: Record<
         label: "Kutubxona",
         items: [
           { label: "Jurnal", description: "Har hafta yangi tadqiqot", href: "/journal" },
+          { label: "Atlas kutubxonasi", description: "Asl matnlarning bizdagi tarjimalari", href: hrefs.library[3] },
           {
             label: "Katalog",
             description: "Matnlar, qo‘lyozmalar va tadqiqotlar",
@@ -229,6 +231,7 @@ export const navigationCopy: Record<
         label: "Библиотека",
         items: [
           { label: "Журнал", description: "Новые исследования каждую неделю", href: "/journal" },
+          { label: "Библиотека Атласа", description: "Наши переводы первоисточников", href: hrefs.library[3] },
           {
             label: "Каталог",
             description: "Тексты, рукописи и исследования",

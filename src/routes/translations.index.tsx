@@ -39,7 +39,10 @@ function TranslationLibraryPage() {
       />
 
       <section className="mx-auto max-w-7xl px-5 lg:px-8 py-16">
-        <SectionHeader eyebrow="Atlas editions" title="Four foundational texts" />
+        <SectionHeader eyebrow="Atlas editions" title="Foundational texts" />
+        <a href="/editions" className="mt-4 inline-flex items-center gap-2 border border-gold px-4 py-2 text-lapis-deep hover:bg-parchment">
+          Open the Atlas Library: all nine works, with contents and samples <ArrowRight className="h-4 w-4" />
+        </a>
         <div className="mt-10 grid gap-5 md:grid-cols-2">
           {atlasEditions.map((edition) => (
             <article key={edition.original} className="flex flex-col border border-gold/25 bg-card p-6">
@@ -62,7 +65,7 @@ function TranslationLibraryPage() {
           ))}
         </div>
         <p className="mt-6 max-w-3xl text-xs leading-relaxed text-stone/80">
-          All four are AI-assisted research translations by Munir Samarkandi and the Navoi Society,
+          All are AI-assisted research translations by Munir Samarkandi and the Navoi Society,
           checked by the editor. See <a href="/about#ai" className="underline decoration-gold/50">how AI is used</a>.
         </p>
       </section>
