@@ -1,7 +1,7 @@
 import {
   chrome,
   localeHref,
-  localizedPaths,
+  isLocalizedPath,
   resolveLocale,
   type Locale,
   type TranslatedLocale,
@@ -82,7 +82,7 @@ export function localizedHead(locale: TranslatedLocale, path: string) {
 
 export function siteLinks(pathname: string) {
   const { locale, path } = resolveLocale(pathname);
-  const hasTranslations = localizedPaths.some((candidate) => candidate === path);
+  const hasTranslations = isLocalizedPath(path);
   const alternates: Locale[] = hasTranslations ? ["en", "uz", "ru"] : ["en"];
 
   return [

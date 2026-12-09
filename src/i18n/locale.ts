@@ -15,6 +15,15 @@ export const localizedPaths = [
   "/orders/yasaviyya",
 ] as const;
 
+// Pages that exist in Uzbek and Russian: the fixed list plus the whole Turaniya academy.
+export function isLocalizedPath(path: string): boolean {
+  return (
+    localizedPaths.some((candidate) => candidate === path) ||
+    path === "/academy" ||
+    path.startsWith("/academy/")
+  );
+}
+
 export function resolveLocale(pathname: string): { locale: Locale; path: string } {
   const match = pathname.match(/^\/(uz|ru)(\/.*)?$/);
   return match
@@ -27,7 +36,7 @@ export function localeHref(path: string, locale: Locale): string {
   if (target.origin !== "https://sufiatlas.com") return path;
   const normalized = target.pathname.replace(/\/$/, "") || "/";
   const suffix = target.search + target.hash;
-  if (locale === "en" || !localizedPaths.some((candidate) => candidate === normalized))
+  if (locale === "en" || !isLocalizedPath(normalized))
     return normalized + suffix;
   return `/${locale}${normalized === "/" ? "" : normalized}${suffix}`;
 }

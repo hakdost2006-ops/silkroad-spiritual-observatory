@@ -4,7 +4,11 @@ import { translationProjects } from "./translations";
 import { sites } from "./sites";
 import { letterLessons } from "./letters";
 import { publishedArticles } from "./journal";
-import { localeHref, localizedPaths, type Locale } from "../i18n/locale";
+import { localeHref, isLocalizedPath as isTranslatedPath, type Locale } from "../i18n/locale";
+import { lessons as orientationLessons } from "./turaniya-lessons";
+import { lettersLessons } from "./letters-course";
+import { hojaLessons } from "./hoja-course";
+import { parsaLessons } from "./parsa-lessons";
 
 export const siteOrigin = "https://sufiatlas.com";
 export const defaultSocialImage = `${siteOrigin}/og/sufi-atlas.jpg`;
@@ -39,14 +43,18 @@ const dynamicEnglishPaths = [
   ...translationProjects.map((project) => `/translations/${project.slug}`),
   ...letterLessons.map((lesson) => `/sciences/letters/${lesson.slug}`),
   ...publishedArticles.map((article) => `/journal/${article.slug}`),
+  ...[...orientationLessons, ...lettersLessons, ...hojaLessons].map(
+    (lesson) => `/academy/${lesson.course}/${lesson.slug}`,
+  ),
+  ...parsaLessons.map((lesson) => `/academy/parsa/${lesson.slug}`),
 ];
 
 export const indexableEnglishPaths = Array.from(
   new Set<string>([...staticEnglishPaths, ...dynamicEnglishPaths]),
 ).sort();
 
-export function isLocalizedPath(path: string): path is (typeof localizedPaths)[number] {
-  return localizedPaths.some((candidate) => candidate === path);
+export function isLocalizedPath(path: string): boolean {
+  return isTranslatedPath(path);
 }
 
 export function canonicalUrl(path: string, locale: Locale = "en") {

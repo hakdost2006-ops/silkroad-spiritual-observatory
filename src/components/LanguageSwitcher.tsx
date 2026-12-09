@@ -2,14 +2,14 @@ import {
   chrome,
   localeHref,
   localeNames,
-  localizedPaths,
+  isLocalizedPath,
   useLocale,
   type Locale,
 } from "../i18n/locale";
 
 export function LanguageSwitcher() {
   const { locale, path } = useLocale();
-  const available = localizedPaths.some((candidate) => candidate === path);
+  const available = isLocalizedPath(path);
   return (
     <label
       title={

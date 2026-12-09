@@ -27,6 +27,7 @@ import { Route as StudiesRouteImport } from './routes/studies'
 import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as LocaleIndexRouteImport } from './routes/$locale.index'
 import { Route as LocaleSplatRouteImport } from './routes/$locale.$'
+import { Route as LocaleAcademyRouteImport } from './routes/$locale.academy'
 import { Route as JournalIndexRouteImport } from './routes/journal.index'
 import { Route as JournalSlugRouteImport } from './routes/journal.$slug'
 import { Route as LibraryIdriesShahRouteImport } from './routes/library.idries-shah'
@@ -45,6 +46,8 @@ import { Route as AcademyCourseSlugRouteImport } from './routes/academy_.$course
 import { Route as AcademyParsaSlugRouteImport } from './routes/academy_.parsa.$slug'
 import { Route as SciencesLettersIndexRouteImport } from './routes/sciences.letters.index'
 import { Route as SciencesLettersSlugRouteImport } from './routes/sciences.letters.$slug'
+import { Route as LocaleAcademyCourseSlugRouteImport } from './routes/$locale.academy_.$course.$slug'
+import { Route as LocaleAcademyParsaSlugRouteImport } from './routes/$locale.academy_.parsa.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -134,6 +137,11 @@ const LocaleIndexRoute = LocaleIndexRouteImport.update({
 const LocaleSplatRoute = LocaleSplatRouteImport.update({
   id: '/$',
   path: '/$',
+  getParentRoute: () => LocaleRoute,
+} as any)
+const LocaleAcademyRoute = LocaleAcademyRouteImport.update({
+  id: '/academy',
+  path: '/academy',
   getParentRoute: () => LocaleRoute,
 } as any)
 const JournalIndexRoute = JournalIndexRouteImport.update({
@@ -226,6 +234,16 @@ const SciencesLettersSlugRoute = SciencesLettersSlugRouteImport.update({
   path: '/sciences/letters/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LocaleAcademyCourseSlugRoute = LocaleAcademyCourseSlugRouteImport.update({
+  id: '/academy_/$course/$slug',
+  path: '/academy/$course/$slug',
+  getParentRoute: () => LocaleRoute,
+} as any)
+const LocaleAcademyParsaSlugRoute = LocaleAcademyParsaSlugRouteImport.update({
+  id: '/academy_/parsa/$slug',
+  path: '/academy/parsa/$slug',
+  getParentRoute: () => LocaleRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -245,6 +263,7 @@ export interface FileRoutesByFullPath {
   '/studies': typeof StudiesRoute
   '/timeline': typeof TimelineRoute
   '/$locale/$': typeof LocaleSplatRoute
+  '/$locale/academy': typeof LocaleAcademyRoute
   '/journal/$slug': typeof JournalSlugRoute
   '/library/idries-shah': typeof LibraryIdriesShahRoute
   '/lineage/naqshbandiyya': typeof LineageNaqshbandiyyaRoute
@@ -264,6 +283,8 @@ export interface FileRoutesByFullPath {
   '/academy/parsa/$slug': typeof AcademyParsaSlugRoute
   '/sciences/letters/$slug': typeof SciencesLettersSlugRoute
   '/sciences/letters/': typeof SciencesLettersIndexRoute
+  '/$locale/academy/$course/$slug': typeof LocaleAcademyCourseSlugRoute
+  '/$locale/academy/parsa/$slug': typeof LocaleAcademyParsaSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -281,6 +302,7 @@ export interface FileRoutesByTo {
   '/studies': typeof StudiesRoute
   '/timeline': typeof TimelineRoute
   '/$locale/$': typeof LocaleSplatRoute
+  '/$locale/academy': typeof LocaleAcademyRoute
   '/journal/$slug': typeof JournalSlugRoute
   '/library/idries-shah': typeof LibraryIdriesShahRoute
   '/lineage/naqshbandiyya': typeof LineageNaqshbandiyyaRoute
@@ -300,6 +322,8 @@ export interface FileRoutesByTo {
   '/academy/parsa/$slug': typeof AcademyParsaSlugRoute
   '/sciences/letters/$slug': typeof SciencesLettersSlugRoute
   '/sciences/letters': typeof SciencesLettersIndexRoute
+  '/$locale/academy/$course/$slug': typeof LocaleAcademyCourseSlugRoute
+  '/$locale/academy/parsa/$slug': typeof LocaleAcademyParsaSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -320,6 +344,7 @@ export interface FileRoutesById {
   '/studies': typeof StudiesRoute
   '/timeline': typeof TimelineRoute
   '/$locale/$': typeof LocaleSplatRoute
+  '/$locale/academy': typeof LocaleAcademyRoute
   '/journal/$slug': typeof JournalSlugRoute
   '/library/idries-shah': typeof LibraryIdriesShahRoute
   '/lineage/naqshbandiyya': typeof LineageNaqshbandiyyaRoute
@@ -339,6 +364,8 @@ export interface FileRoutesById {
   '/academy_/parsa/$slug': typeof AcademyParsaSlugRoute
   '/sciences/letters/$slug': typeof SciencesLettersSlugRoute
   '/sciences/letters/': typeof SciencesLettersIndexRoute
+  '/$locale/academy_/$course/$slug': typeof LocaleAcademyCourseSlugRoute
+  '/$locale/academy_/parsa/$slug': typeof LocaleAcademyParsaSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -360,6 +387,7 @@ export interface FileRouteTypes {
     | '/studies'
     | '/timeline'
     | '/$locale/$'
+    | '/$locale/academy'
     | '/journal/$slug'
     | '/library/idries-shah'
     | '/lineage/naqshbandiyya'
@@ -379,6 +407,8 @@ export interface FileRouteTypes {
     | '/academy/parsa/$slug'
     | '/sciences/letters/$slug'
     | '/sciences/letters/'
+    | '/$locale/academy/$course/$slug'
+    | '/$locale/academy/parsa/$slug'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -396,6 +426,7 @@ export interface FileRouteTypes {
     | '/studies'
     | '/timeline'
     | '/$locale/$'
+    | '/$locale/academy'
     | '/journal/$slug'
     | '/library/idries-shah'
     | '/lineage/naqshbandiyya'
@@ -415,6 +446,8 @@ export interface FileRouteTypes {
     | '/academy/parsa/$slug'
     | '/sciences/letters/$slug'
     | '/sciences/letters'
+    | '/$locale/academy/$course/$slug'
+    | '/$locale/academy/parsa/$slug'
   id:
     | '__root__'
     | '/'
@@ -434,6 +467,7 @@ export interface FileRouteTypes {
     | '/studies'
     | '/timeline'
     | '/$locale/$'
+    | '/$locale/academy'
     | '/journal/$slug'
     | '/library/idries-shah'
     | '/lineage/naqshbandiyya'
@@ -453,6 +487,8 @@ export interface FileRouteTypes {
     | '/academy_/parsa/$slug'
     | '/sciences/letters/$slug'
     | '/sciences/letters/'
+    | '/$locale/academy_/$course/$slug'
+    | '/$locale/academy_/parsa/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -617,6 +653,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocaleSplatRouteImport
       parentRoute: typeof LocaleRoute
     }
+    '/$locale/academy': {
+      id: '/$locale/academy'
+      path: '/academy'
+      fullPath: '/$locale/academy'
+      preLoaderRoute: typeof LocaleAcademyRouteImport
+      parentRoute: typeof LocaleRoute
+    }
     '/journal/': {
       id: '/journal/'
       path: '/journal'
@@ -743,17 +786,37 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SciencesLettersSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$locale/academy_/$course/$slug': {
+      id: '/$locale/academy_/$course/$slug'
+      path: '/academy/$course/$slug'
+      fullPath: '/$locale/academy/$course/$slug'
+      preLoaderRoute: typeof LocaleAcademyCourseSlugRouteImport
+      parentRoute: typeof LocaleRoute
+    }
+    '/$locale/academy_/parsa/$slug': {
+      id: '/$locale/academy_/parsa/$slug'
+      path: '/academy/parsa/$slug'
+      fullPath: '/$locale/academy/parsa/$slug'
+      preLoaderRoute: typeof LocaleAcademyParsaSlugRouteImport
+      parentRoute: typeof LocaleRoute
+    }
   }
 }
 
 interface LocaleRouteChildren {
   LocaleSplatRoute: typeof LocaleSplatRoute
+  LocaleAcademyRoute: typeof LocaleAcademyRoute
   LocaleIndexRoute: typeof LocaleIndexRoute
+  LocaleAcademyCourseSlugRoute: typeof LocaleAcademyCourseSlugRoute
+  LocaleAcademyParsaSlugRoute: typeof LocaleAcademyParsaSlugRoute
 }
 
 const LocaleRouteChildren: LocaleRouteChildren = {
   LocaleSplatRoute: LocaleSplatRoute,
+  LocaleAcademyRoute: LocaleAcademyRoute,
   LocaleIndexRoute: LocaleIndexRoute,
+  LocaleAcademyCourseSlugRoute: LocaleAcademyCourseSlugRoute,
+  LocaleAcademyParsaSlugRoute: LocaleAcademyParsaSlugRoute,
 }
 
 const LocaleRouteWithChildren =

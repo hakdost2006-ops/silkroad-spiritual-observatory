@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { CheckCircle2, XCircle } from "lucide-react";
 import type { CheckQuestion } from "../data/turaniya-lessons";
+import { academyUi } from "../i18n/academy-ui";
+import type { Locale } from "../i18n/locale";
 
 const STORAGE_KEY = "turaniya-progress";
 
@@ -29,7 +31,16 @@ export function useProgress() {
   return progress;
 }
 
-export function LessonCheck({ id, questions }: { id: string; questions: CheckQuestion[] }) {
+export function LessonCheck({
+  id,
+  questions,
+  locale = "en",
+}: {
+  id: string;
+  questions: CheckQuestion[];
+  locale?: Locale;
+}) {
+  const ui = academyUi[locale];
   const [chosen, setChosen] = useState<(number | null)[]>(questions.map(() => null));
   const [done, setDone] = useState(false);
 
@@ -87,7 +98,7 @@ export function LessonCheck({ id, questions }: { id: string; questions: CheckQue
                 ) : (
                   <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-ruby" />
                 )}
-                <span>{correct ? question.explanation : "Not quite. Look again at the reading above and try another answer."}</span>
+                <span>{correct ? question.explanation : ui.notQuite}</span>
               </p>
             )}
           </fieldset>
@@ -97,8 +108,8 @@ export function LessonCheck({ id, questions }: { id: string; questions: CheckQue
         className={`border-l-2 pl-4 text-sm ${done ? "border-lapis-deep text-lapis-deep" : "border-gold/50 text-stone"}`}
       >
         {done
-          ? "Lesson complete. Your progress is saved in this browser."
-          : "Answer every question correctly to complete the lesson."}
+          ? ui.lessonComplete
+          : ui.answerAll}
       </div>
     </div>
   );
