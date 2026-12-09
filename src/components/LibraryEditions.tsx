@@ -44,7 +44,7 @@ export function LibraryIndex({ locale }: { locale: Locale }) {
                 {work.author} · {work.dates}
               </p>
               <p className="mt-4 flex-1 text-sm leading-relaxed text-stone">{work.why[locale]}</p>
-              <div className="mt-5 flex items-center justify-between gap-3">
+              <div className="mt-5 flex flex-col items-start gap-3">
                 <StatusBadge work={work} locale={locale} />
                 <span className="inline-flex items-center gap-1 text-sm text-lapis-deep group-hover:text-ruby">
                   {ui.open} <ArrowRight className="h-4 w-4" />
