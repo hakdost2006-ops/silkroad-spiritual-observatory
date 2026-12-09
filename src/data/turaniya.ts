@@ -18,7 +18,7 @@ export const tiers = [
     name: "Foundations",
     access: "Free and open to all",
     description:
-      "The orientation and the first course in each of the three doors: Parsa's Decisive Discourse, the Threshold and first two Paths of the Divine Names, and the twenty-eight Arabic letters.",
+      "The orientation and the first course in each door: Parsa's Decisive Discourse, the first Paths of the Divine Names, the twenty-eight Arabic letters, and Ibn Sina and Sufi Healing.",
     gate: "Complete the foundation course in two different doors and pass every lesson check.",
   },
   {
@@ -147,6 +147,31 @@ export const doors: Door[] = [
     ],
     advanced:
       "Full seminars on Ibn Turka's 34 chapters and on Laṭāʾif al-ishārāt; Manbaʿ uṣūl al-ḥikma as a text; manuscript skills.",
+  },
+  {
+    id: "healing",
+    letter: "D",
+    name: "Healing of Body and Soul",
+    suits: "Ibn Sina, the old medicine of Bukhara, and Sufi teaching on healing",
+    foundation: {
+      title: "Ibn Sina and Sufi Healing",
+      units: [
+        "Ibn Sina of Bukhara: life and world",
+        "Temperament and the four humours",
+        "The soul and its powers",
+        "Ibn Sina and the Sufis",
+        "Remedies and the materia medica",
+        "The Qurʾān as healing, and prophetic medicine",
+        "Sufi healing in Central Asia",
+        "Old medicine, modern medicine",
+      ],
+    },
+    studies: [
+      "Close reading of the Canon of Medicine, Book II",
+      "The Sufi Medicine of the Nursafardiyya",
+      "Ibn Sina's mystical writings: the stations of the knowers, the Treatise on Love",
+    ],
+    advanced: "Manuscript seminars on medical and Sufi healing texts from the Tashkent collections.",
   },
 ];
 

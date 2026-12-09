@@ -122,7 +122,7 @@ function TuraniyaPage() {
         <SectionHeader
           eyebrow="Where to begin"
           title="Orientation: The Way In"
-          intro="Four short free lessons, about fifteen minutes each, open the school. They need no account. At the end you choose one of three doors, and you may open more than one."
+          intro="Four short free lessons, about fifteen minutes each, open the school. They need no account. At the end you choose one of four doors, and you may open more than one."
         />
         <OrientationList />
       </section>
@@ -130,11 +130,11 @@ function TuraniyaPage() {
       <section id="doors" className="scroll-mt-28 border-y border-gold/25 bg-parchment py-20">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <SectionHeader
-            eyebrow="Three doors"
-            title="Masters, Names and Letters"
+            eyebrow="Four doors"
+            title="Masters, Names, Letters and Healing"
             intro="Each door has a free foundation course, deeper study with a learner account, and an Advanced School. You can be advanced in one door and a beginner in another."
           />
-          <div className="mt-12 grid gap-5 lg:grid-cols-3">
+          <div className="mt-12 grid gap-5 md:grid-cols-2">
             {doors.map((door) => (
               <Panel key={door.id} className="flex flex-col">
                 <div className="flex items-baseline gap-3">
@@ -174,6 +174,12 @@ function TuraniyaPage() {
                   <Link to="/sciences/letters" className="mt-6 inline-flex items-center gap-2 text-lapis-deep hover:text-ruby">
                     Open the letter pages already live <ArrowRight className="h-4 w-4" />
                   </Link>
+                )}
+                {door.id === "healing" && (
+                  <p className="mt-6 text-xs leading-relaxed text-stone">
+                    Taught as history of medicine. No lesson gives diagnosis, dosage or treatment
+                    advice.
+                  </p>
                 )}
                 {door.id === "names" && (
                   <div className="mt-6 text-sm text-stone">
