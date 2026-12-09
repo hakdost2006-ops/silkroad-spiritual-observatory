@@ -157,9 +157,9 @@ function TuraniyaPage() {
           </div>
           <p className="mt-8 max-w-3xl text-sm leading-relaxed text-stone">
             The twelve Paths of the Names are an editorial arrangement of the familiar list of
-            ninety-nine, not a claim that the Names were revealed in groups. Practices are shown with
-            their source: Qurʾanic and prophetic texts are quoted; later devotional and lettrist
-            practice is described as history, never prescribed.
+            ninety-nine, not a claim that the Names were revealed in groups. Each Name lesson gives a
+            Qurʾanic verse or prophetic supplication for recitation, with its source; later devotional
+            and lettrist practice is described as history, never prescribed.
           </p>
         </div>
       </section>
@@ -273,7 +273,7 @@ function TuraniyaPage() {
         </div>
         <ul className="mt-6 space-y-3 leading-relaxed text-stone">
           <li>It is a school of history and texts. It is not a tariqa, and it gives no initiation, spiritual authorization or personal guidance.</li>
-          <li>It describes practices as the sources describe them. It does not teach dhikr, breathwork, retreat or healing as exercises.</li>
+          <li>Apart from Qurʾanic verses and prophetic supplications offered for recitation with their sources, it describes practices as the sources describe them. It does not teach order-specific dhikr, breathwork, retreat or healing as exercises.</li>
           <li>It gives no medical, psychological or religious rulings.</li>
           <li>Course materials are AI-assisted and reviewed by the editors before they open. Each lesson shows its review status and the pages it draws on.</li>
         </ul>

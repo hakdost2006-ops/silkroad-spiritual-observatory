@@ -157,7 +157,7 @@ export const nameLessonParts = [
   "The Central Asian voice",
   "The life gate",
   "Character: reflecting the Name in conduct",
-  "Remembrance, described with its source",
+  "Remembrance: a Qurʾanic or prophetic recitation",
 ];
 
 export const courseOne = {
