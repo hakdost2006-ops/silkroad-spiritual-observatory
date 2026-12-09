@@ -1,4 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { NewsletterBox } from "../components/NewsletterBox";
 import { ArrowLeft } from "lucide-react";
 import { publishedArticles } from "../data/journal";
 import { formatJournalDate } from "./journal.index";
@@ -80,6 +81,9 @@ function JournalArticlePage() {
               ))}
             </ul>
           </div>
+        </div>
+        <div className="mt-10">
+          <NewsletterBox locale="en" />
         </div>
         <p className="mt-10 text-sm text-stone">
           Found an error? <a href="/about#corrections" className="underline decoration-gold/50">Send a correction</a>.

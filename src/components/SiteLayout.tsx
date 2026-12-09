@@ -1,4 +1,5 @@
 import { useState, type ReactNode } from "react";
+import { NewsletterBox } from "./NewsletterBox";
 import { ChevronDown, Menu, Search, X } from "lucide-react";
 import { chrome, localeHref, useLocale, type Locale } from "../i18n/locale";
 import { navigationCopy, type NavigationGroup } from "../i18n/navigation";
@@ -201,6 +202,9 @@ export function SiteLayout({ children }: { children: ReactNode }) {
 
       <footer className="mt-24 border-t border-gold/30 bg-lapis-deep text-ivory">
         <div className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
+          <div className="mb-12">
+            <NewsletterBox locale={locale} tone="dark" />
+          </div>
           <div className="grid gap-10 border-b border-ivory/10 pb-12 md:grid-cols-[1.4fr_repeat(3,1fr)] xl:grid-cols-[1.5fr_repeat(5,1fr)]">
             <div>
               <div className="flex items-center gap-3">
