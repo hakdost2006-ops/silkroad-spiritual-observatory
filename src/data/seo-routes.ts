@@ -10,6 +10,7 @@ import { lettersLessons } from "./letters-course";
 import { hojaLessons } from "./hoja-course";
 import { parsaLessons } from "./parsa-lessons";
 import { libraryWorks } from "./atlas-library";
+import { nasoyimSaints } from "./nasoyim-saints";
 
 export const siteOrigin = "https://sufiatlas.com";
 export const defaultSocialImage = `${siteOrigin}/og/sufi-atlas.jpg`;
@@ -28,6 +29,7 @@ const staticEnglishPaths = [
   "/lineage/naqshbandiyya",
   "/map",
   "/masters",
+  "/saints",
   "/nursafardiyya",
   "/orders",
   "/lineages",
@@ -52,6 +54,7 @@ const dynamicEnglishPaths = [
   ),
   ...parsaLessons.map((lesson) => `/academy/parsa/${lesson.slug}`),
   ...libraryWorks.map((work) => `/editions/${work.slug}`),
+  ...nasoyimSaints.map((saint) => `/saints/${saint.slug}`),
 ];
 
 export const indexableEnglishPaths = Array.from(

@@ -50,6 +50,11 @@ export const navigationCopy: Record<
             description: "Chains of transmission, with the certainty of each link",
             href: hrefs.traditions[2],
           },
+          {
+            label: "Saints of the Nasoyim",
+            description: "Navoi's friends of God, with the evidence for each claim",
+            href: "/saints",
+          },
         ],
       },
       {
