@@ -4,6 +4,7 @@ import { useProgress } from "../components/LessonCheck";
 import { lessonsFor } from "../data/turaniya-lessons";
 import { parsaLessons } from "../data/parsa-lessons";
 import { lettersCourse } from "../data/letters-course";
+import { hojaLessons } from "../data/hoja-course";
 import turaniyaHeader from "../assets/turaniya-academy-header.webp";
 import { Ornament, Panel, SectionHeader, FieldLabel } from "../components/ui-primitives";
 import {
@@ -105,6 +106,43 @@ function ModuleLessons({ module }: { module: number }) {
         </li>
       ))}
     </ol>
+  );
+}
+
+function HojaCourse() {
+  const progress = useProgress();
+  return (
+    <div className="mt-10 border border-gold/40 bg-card p-6">
+      <div className="flex flex-wrap items-baseline justify-between gap-3">
+        <div>
+          <FieldLabel>Free companion course · all doors</FieldLabel>
+          <h3 className="font-serif text-3xl text-lapis-deep">The Hoja's Mirror</h3>
+        </div>
+        <p className="text-sm text-stone">Six lessons · about 75 minutes</p>
+      </div>
+      <p className="mt-3 max-w-3xl text-stone">
+        The true masters always had a sense of humour. Six tales of Nasreddin Hoja and the Uzbek
+        Afandi, from the oldest English translation, read beside the teachings of Parsa, Hamadani
+        and al-Hujwiri.
+      </p>
+      <ol className="mt-5 grid gap-x-8 gap-y-2 text-sm sm:grid-cols-2">
+        {hojaLessons.map((lesson) => (
+          <li key={lesson.slug} className="flex items-center gap-2">
+            <span className="w-5 text-gold">{lesson.number}.</span>
+            <Link
+              to="/academy/$course/$slug"
+              params={{ course: "hoja", slug: lesson.slug }}
+              className="text-lapis-deep underline decoration-gold/40 hover:text-ruby"
+            >
+              {lesson.title}
+            </Link>
+            {progress[`hoja/${lesson.slug}`] && (
+              <CheckCircle2 className="h-4 w-4 text-lapis-deep" aria-label="Completed" />
+            )}
+          </li>
+        ))}
+      </ol>
+    </div>
   );
 }
 
@@ -259,6 +297,7 @@ function TuraniyaPage() {
               </Panel>
             ))}
           </div>
+          <HojaCourse />
           <p className="mt-8 max-w-3xl text-sm leading-relaxed text-stone">
             The twelve Paths of the Names are an editorial arrangement of the familiar list of
             ninety-nine, not a claim that the Names were revealed in groups. Each Name lesson gives a

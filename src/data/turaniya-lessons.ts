@@ -11,7 +11,7 @@ export type CheckQuestion = {
 };
 
 export type Lesson = {
-  course: "orientation" | "letters";
+  course: "orientation" | "letters" | "hoja";
   slug: string;
   number: number;
   title: string;
@@ -33,6 +33,12 @@ export const courses = {
     short: "Orientation",
     description:
       "Four short lessons that open the school: what Sufism is, where it lived in Central Asia, how to read its sources, and how to study them with courtesy.",
+  },
+  hoja: {
+    title: "The Hoja's Mirror",
+    short: "The Hoja's Mirror",
+    description:
+      "A free companion course: six tales of Nasreddin Hoja and Afandi, read beside the teachings of the masters. The true masters always had a sense of humour.",
   },
   letters: {
     title: "The Twenty-Eight Letters",

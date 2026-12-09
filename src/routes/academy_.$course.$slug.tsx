@@ -4,8 +4,9 @@ import { FieldLabel, PageHeader } from "../components/ui-primitives";
 import { LessonCheck } from "../components/LessonCheck";
 import { courses, lessons as orientationAll, type Lesson } from "../data/turaniya-lessons";
 import { lettersLessons } from "../data/letters-course";
+import { hojaLessons } from "../data/hoja-course";
 
-const allLessons: Lesson[] = [...orientationAll, ...lettersLessons];
+const allLessons: Lesson[] = [...orientationAll, ...lettersLessons, ...hojaLessons];
 const lessonsOf = (course: string) =>
   allLessons.filter((entry) => entry.course === course).sort((a, b) => a.number - b.number);
 
@@ -140,7 +141,7 @@ function LessonPage() {
               <ArrowLeft className="h-4 w-4" /> {previous.title}
             </Link>
           ) : (
-            <a href={lesson.course === "letters" ? "/academy#doors" : "/academy#begin"} className="inline-flex items-center gap-2 text-lapis-deep hover:text-ruby">
+            <a href={lesson.course === "orientation" ? "/academy#begin" : "/academy#doors"} className="inline-flex items-center gap-2 text-lapis-deep hover:text-ruby">
               <ArrowLeft className="h-4 w-4" /> Turaniya
             </a>
           )}
@@ -154,7 +155,7 @@ function LessonPage() {
             </Link>
           ) : (
             <a href="/academy#doors" className="inline-flex items-center gap-2 text-lapis-deep hover:text-ruby">
-              {lesson.course === "letters" ? "The full course" : "Choose your door"} <ArrowRight className="h-4 w-4" />
+              {lesson.course === "orientation" ? "Choose your door" : "Back to Turaniya"} <ArrowRight className="h-4 w-4" />
             </a>
           )}
         </nav>
