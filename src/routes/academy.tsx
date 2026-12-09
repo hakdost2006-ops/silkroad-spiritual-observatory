@@ -4,7 +4,7 @@ import { useProgress } from "../components/LessonCheck";
 import { lessonsFor } from "../data/turaniya-lessons";
 import { parsaLessons } from "../data/parsa-lessons";
 import { lettersCourse } from "../data/letters-course";
-import silkRoadMap from "../assets/silk-road-map.jpg";
+import turaniyaHeader from "../assets/turaniya-academy-header.webp";
 import { Ornament, Panel, SectionHeader, FieldLabel } from "../components/ui-primitives";
 import {
   courseOne,
@@ -111,24 +111,22 @@ function ModuleLessons({ module }: { module: number }) {
 function TuraniyaPage() {
   return (
     <div>
-      <section className="relative overflow-hidden border-b border-gold/30 bg-lapis-deep text-ivory">
+      <section aria-label="Turaniya Academy" className="border-b border-gold/35 bg-[#123430] text-ivory">
+        <h1 className="sr-only">Turaniya Academy</h1>
         <img
-          src={silkRoadMap}
-          alt=""
-          className="absolute inset-0 h-full w-full object-cover opacity-20"
+          src={turaniyaHeader}
+          alt="Turaniya Academy header plate: a ribbed Timurid dome above the Names al-Jāmiʿ and an-Nūr; the Khwājagān, Kubrawiyya, Naqshbandiyya and Yasaviyya with their regions around a 4×4 abjad square with the constant 3,323; the Names al-Qayyūm and al-Ḥakīm; and the Qurʾānic opening letters"
+          className="mx-auto block h-auto w-full max-w-[1600px]"
+          loading="eager"
+          fetchPriority="high"
         />
-        <div className="absolute inset-0 bg-star-tile opacity-[0.08]" aria-hidden />
-        <div className="relative mx-auto max-w-7xl px-5 py-20 lg:px-8 md:py-28">
-          <div className="text-[11px] uppercase tracking-[0.3em] text-gold">
-            The Sufi Atlas Academy
-          </div>
-          <h1 className="mt-4 font-serif text-6xl leading-none md:text-7xl">Turaniya</h1>
-          <p className="mt-6 max-w-2xl text-xl leading-relaxed text-ivory/80">
+        <div className="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-10 lg:flex-row lg:items-center lg:justify-between lg:px-8">
+          <p className="max-w-2xl text-lg leading-relaxed text-ivory/80">
             Learn the masters and schools of Central Asian Sufism from their own texts, at your own
             pace. Turaniya takes its name from Turan, the old name for the lands beyond the Oxus
             where these masters lived and taught.
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="flex flex-wrap gap-3">
             <a
               href="#begin"
               className="inline-flex items-center gap-2 bg-gold px-5 py-3 text-lapis-deep transition-colors hover:bg-gold-soft"
