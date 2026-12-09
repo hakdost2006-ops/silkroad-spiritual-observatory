@@ -280,7 +280,7 @@ export const virdSections: VirdSection[] = [
     id: "closing",
     title: { en: "10. Closing prayers", uz: "10. Duolar bilan yopish", ru: "10. Заключительные мольбы" },
     lines: [
-      { tr: "", mean: { en: "My God, You are our Goal, and Your good pleasure is what we long for.", uz: "Ilohim, Sen bizning Maqsudimizsan, Roziliging esa orzu-matlubimizdir.", ru: "Боже мой, Ты — наша Цель, и Твоё благоволение — то, чего мы жаждем." } },
+      { ar: "إِلٰهِي أَنْتَ مَقْصُودِي وَرِضَاكَ مَطْلُوبِي", tr: "Ilāhī anta maqṣūdī wa-riḍāka maṭlūbī", mean: { en: "My God, You are our Goal, and Your good pleasure is what we long for.", uz: "Ilohim, Sen bizning Maqsudimizsan, Roziliging esa orzu-matlubimizdir.", ru: "Боже мой, Ты — наша Цель, и Твоё благоволение — то, чего мы жаждем." } },
       { tr: "Yā Raḥmān, yā Raḥīm", mean: { en: "O All-Merciful, O Ever-Merciful, pardon us and do not part us from Your mercy.", uz: "Yā Raḥmān, Yā Raḥīm, bizni avf et va rahmingdan ayirma.", ru: "О Милостивый, о Милосердный, прости нас и не лишай нас Твоей милости." } },
       { tr: "", mean: { en: "O God, make us walk in the way of Your Prophet Muhammad ﷺ.", uz: "Allohim, bizni Payg‘ambaring Muhammad ﷺ yo‘lidan yuruvchi qilgin.", ru: "О Боже, сделай нас идущими путём Твоего Пророка Мухаммада ﷺ." } },
       { tr: "", mean: { en: "Fill our hearts with guidance, our bodies with health, and our provision with blessing.", uz: "Qalbimizni hidoyat, tanamizni sihat, rizqimizni baraka bilan to‘ldirgin.", ru: "Наполни наши сердца руководством, тела — здоровьем, удел — благодатью." } },
@@ -336,3 +336,61 @@ export const virdRoots: { heading: T; paragraphs: T[]; shared: T[]; source: T } 
     ru: "Evrâd-ı Rifâiyye: Ahmed er-Rifâî Hazretleri’nin Evrâdı, составитель Şeyh Hâfız İsmail Rüşdü, подготовила Gülser Keçeci (Стамбул: Buhara Yayınları, 2011), по арабско-турецкой рукописи; полуденный вирд — с. 41–56.",
   },
 };
+
+// Part two: the Naqshbandi daily wird of the beginner (mubtadiʾ), after the form published by
+// naqshbandi.org (The Daily Awrad, Haqqani line of Grandshaykh ʿAbdullāh ad-Daghestānī).
+// Counts follow that text; the dedication names the school's masters (teacher-name add-on).
+export const naqshbandiIntro: { heading: T; paragraphs: T[]; source: T } = {
+  heading: { en: "Part two: the Naqshbandi daily wird", uz: "Ikkinchi qism: naqshbandiya kundalik virdi", ru: "Часть вторая: ежедневный накшбандийский вирд" },
+  paragraphs: [
+    {
+      en: "The second foundation of the school is the Naqshbandi way. Below is the daily wird of the beginner (mubtadiʾ) as it is kept today in the Naqshbandi line of Grandshaykh ʿAbdullāh ad-Daghestānī, recited once in every twenty-four hours. It is optional, like everything on this page.",
+      uz: "Maktabning ikkinchi asosi — naqshbandiya yo‘li. Quyida boshlovchining (mubtadi’) kundalik virdi — u bugun Shayx Abdulloh ad-Dog‘istoniy naqshbandiy silsilasida qanday tutilsa, shunday — har yigirma to‘rt soatda bir marta o‘qiladi. Bu sahifadagi hamma narsa kabi, u ham ixtiyoriy.",
+      ru: "Вторая основа школы — накшбандийский путь. Ниже — ежедневный вирд начинающего (мубтади), как его хранят сегодня в накшбандийской линии Великого шейха Абдуллаха ад-Дагестани; он читается раз в сутки. Как и всё на этой странице, он необязателен.",
+    },
+    {
+      en: "The two Fātiḥas frame it: the first with the intention of sharing in the blessings that came with it when it was revealed in Mecca, the last with the intention of sharing in the graces that came with it when it was revealed again in Medina. In the dedication (ihdāʾ), the school names its own masters where the published form names the shaykhs of that line. Those who keep the wird steadily may, with a teacher, raise the counts: the dhikr “Allāh” to 2,500 and then 5,000, by tongue and by heart, and the salawat to 300 and then 1,000 a day.",
+      uz: "Uni ikki Fotiha o‘rab turadi: birinchisi — Makkada nozil bo‘lganida u bilan kelgan barakalarga sherik bo‘lish niyatida, oxirgisi — Madinada qayta nozil bo‘lganida kelgan fayzlarga sherik bo‘lish niyatida. Bag‘ishlovda (ihdo) maktab, nashr etilgan shaklda o‘sha silsila shayxlari atalgan joyda, o‘z ustozlarini ataydi. Virdni barqaror tutganlar ustoz bilan sanoqni oshirishi mumkin: «Alloh» zikri 2 500 va keyin 5 000 ga, til va qalb bilan; salovot esa kuniga 300 va keyin 1 000 ga.",
+      ru: "Его обрамляют две «Фатихи»: первая — с намерением разделить благодать, сошедшую с ней при ниспослании в Мекке, последняя — с намерением разделить милости, сошедшие при её повторном ниспослании в Медине. В посвящении (ихда) школа называет своих мастеров там, где опубликованная форма называет шейхов той линии. Те, кто держит вирд постоянно, могут с учителем увеличить счёт: зикр «Аллах» — до 2500, затем до 5000, языком и сердцем; салават — до 300, затем до 1000 в день.",
+    },
+  ],
+  source: {
+    en: "After “The Daily Awrad (Spiritual Practices)”, naqshbandi.org (2023).",
+    uz: "«The Daily Awrad (Spiritual Practices)», naqshbandi.org (2023) asosida.",
+    ru: "По «The Daily Awrad (Spiritual Practices)», naqshbandi.org (2023).",
+  },
+};
+
+export const naqshbandiWird: VirdLine[] = [
+  { ar: "أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ", tr: "Ashhadu an lā ilāha illā Llāh, wa-ashhadu anna Muḥammadan ʿabduhu wa-rasūluh", count: 3, mean: { en: "The testimony of faith.", uz: "Shahodat kalimasi.", ru: "Свидетельство веры." } },
+  { ar: "أَسْتَغْفِرُ اللهَ", tr: "Astaghfiru-Llāh", count: 25, mean: { en: "I ask God's forgiveness.", uz: "Allohdan mag‘firat so‘rayman.", ru: "Прошу прощения у Бога." } },
+  { tr: "Sūrat al-Fātiḥa", mean: { en: "Once, with the intention of sharing in the blessings of its revelation in Mecca.", uz: "Bir marta, Makkadagi nuzuli barakalariga sherik bo‘lish niyatida.", ru: "Один раз, с намерением разделить благодать её ниспослания в Мекке." } },
+  {
+    ar: "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِۦ ۚ وَقَالُوا۟ سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ",
+    tr: "Āmana r-rasūlu (al-Baqara 2:285)",
+    mean: { en: "Once: the Messenger and the believers believe in God, His angels, His books and His messengers.", uz: "Bir marta: Rasul va mo‘minlar Allohga, farishtalariga, kitoblariga va rasullariga iymon keltirdilar.", ru: "Один раз: Посланник и верующие уверовали в Бога, Его ангелов, Его книги и Его посланников." },
+  },
+  {
+    ar: "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ ۝ وَوَضَعْنَا عَنكَ وِزْرَكَ ۝ ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ ۝ وَرَفَعْنَا لَكَ ذِكْرَكَ ۝ فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ۝ فَإِذَا فَرَغْتَ فَٱنصَبْ ۝ وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+    tr: "Sūrat al-Inshirāḥ (94)",
+    count: 7,
+    mean: { en: "“Did We not expand your breast?… With hardship comes ease.”", uz: "«Ko‘ksingizni kengaytirmadikmi?… Albatta, qiyinchilik bilan birga yengillik bor.»", ru: "«Разве Мы не раскрыли тебе грудь?… Воистину, за тяготой — облегчение»." },
+  },
+  { tr: "Sūrat al-Ikhlāṣ (112)", count: 11, mean: { en: "As in Part one.", uz: "Birinchi qismdagidek.", ru: "Как в первой части." } },
+  { tr: "Sūrat al-Falaq (113) · Sūrat al-Nās (114)", mean: { en: "Once each.", uz: "Bir martadan.", ru: "По одному разу." } },
+  { ar: "لَا إِلٰهَ إِلَّا اللهُ", tr: "Lā ilāha illā Llāh — the last time adding: Muḥammadun Rasūlu-Llāh", count: 10, mean: { en: "There is no god but God; the tenth time closed with “Muhammad is the messenger of God”.", uz: "Allohdan o‘zga iloh yo‘q; o‘ninchisi «Muhammad Allohning rasuli» bilan yakunlanadi.", ru: "Нет бога, кроме Бога; в десятый раз — с добавлением «Мухаммад — посланник Божий»." } },
+  { ar: "اللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ وَسَلِّمْ", tr: "Allāhumma ṣalli ʿalā Muḥammadin wa-ʿalā āli Muḥammadin wa-sallim", count: 10, mean: { en: "O God, bless Muhammad and the family of Muhammad, and grant them peace.", uz: "Ey Alloh, Muhammadga va Muhammad oilasiga salovot va salom yo‘lla.", ru: "О Боже, благослови Мухаммада и семью Мухаммада и приветствуй их." } },
+  {
+    tr: "Ilā sharafi n-Nabī ṣallā Llāhu ʿalayhi wa-sallam wa-ālihi wa-ṣaḥbihi l-kirām, wa-ilā arwāḥi ikhwānihi mina l-anbiyāʾi wa-l-mursalīn, wa-ilā arwāḥi l-aʾimmati l-arbaʿa, wa-ilā arwāḥi mashāyikhinā fi ṭ-ṭarīqati n-Naqshbandiyyati l-ʿāliyya, khāṣṣatan ilā rūḥi imāmi ṭ-ṭarīqa Khwāja Bahāʾ ad-Dīn Naqshband Muḥammad al-Uwaysī al-Bukhārī, wa-ilā rūḥi Khwāja Aḥmad al-Yasawī wa-Khwāja ʿUbaydullāh Aḥrār — al-Fātiḥa",
+    mean: {
+      en: "The dedication (ihdāʾ): to the honour of the Prophet, his family and companions; to his brothers among the prophets and messengers; to the four imams; to the masters of the Naqshbandi way, above all Khwaja Baha al-Din Naqshband; and to Khwaja Ahmad Yasawi and Khwaja ʿUbaydullah Ahrar — then al-Fātiḥa.",
+      uz: "Bag‘ishlov (ihdo): Payg‘ambar, uning ahli va sahobalari sharafiga; payg‘ambar va rasul birodarlari ruhlariga; to‘rt imom ruhlariga; naqshbandiya yo‘li mashoyixlari, ayniqsa Xoja Bahouddin Naqshband ruhiga; hamda Xoja Ahmad Yassaviy va Xoja Ubaydulloh Ahror ruhlariga — so‘ng Fotiha.",
+      ru: "Посвящение (ихда): чести Пророка, его семьи и сподвижников; душам его братьев из пророков и посланников; душам четырёх имамов; душам мастеров накшбандийского пути, особенно Ходжи Баха ад-Дина Накшбанда; и душам Ходжи Ахмада Ясави и Ходжи Убайдуллаха Ахрара — затем «аль-Фатиха».",
+    },
+  },
+  { tr: "Sūrat al-Fātiḥa", mean: { en: "Once, with the intention of sharing in the graces of its second revelation in Medina.", uz: "Bir marta, Madinadagi ikkinchi nuzuli fayzlariga sherik bo‘lish niyatida.", ru: "Один раз, с намерением разделить милости её второго ниспослания в Медине." } },
+  { ar: "اللهُ اللهُ", tr: "Allāh, Allāh", count: 1500, mean: { en: "The dhikr of the Name of the Essence.", uz: "Zot ismi zikri.", ru: "Зикр Имени Сущности." } },
+  { ar: "اللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ وَسَلِّمْ", tr: "Ṣalawāt", count: 100, mean: { en: "Blessings on the Prophet: 100 a day, 300 on Mondays, Thursdays and Fridays.", uz: "Payg‘ambarga salovot: kuniga 100, dushanba, payshanba va juma kunlari 300.", ru: "Благословения Пророку: 100 в день, 300 по понедельникам, четвергам и пятницам." } },
+  { tr: "Juzʾ of the Qurʾān — or Sūrat al-Ikhlāṣ ×100", mean: { en: "One thirtieth of the Qurʾān, or al-Ikhlāṣ a hundred times in its place.", uz: "Qur’onning bir pora (o‘ttizdan biri), yoki uning o‘rniga Ixlos yuz marta.", ru: "Одна тридцатая часть Корана или вместо неё «аль-Ихлас» сто раз." } },
+  { tr: "Dalāʾil al-Khayrāt — or salawat ×100", mean: { en: "One section of al-Jazūlī's Dalāʾil al-Khayrāt, or a hundred salawat in its place.", uz: "Al-Jazuliyning «Dalo’il al-xayrot»idan bir bo‘lim, yoki uning o‘rniga yuz salovot.", ru: "Один раздел «Даляиль аль-хайрат» аль-Джазули или вместо него сто салаватов." } },
+];

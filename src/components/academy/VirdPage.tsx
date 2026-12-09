@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { RotateCcw } from "lucide-react";
 import { FieldLabel, PageHeader } from "../ui-primitives";
-import { virdCounsel, virdRoots, virdSections, type VirdLine } from "../../data/turaniya-vird";
+import { naqshbandiIntro, naqshbandiWird, virdCounsel, virdRoots, virdSections, type VirdLine } from "../../data/turaniya-vird";
 import { academyUi } from "../../i18n/academy-ui";
 import { chrome, localeHref, type Locale } from "../../i18n/locale";
 
@@ -184,6 +184,9 @@ export function VirdPage({ locale }: { locale: Locale }) {
               {s.title[locale].replace(/^\d+\.\s*/, "")}
             </a>
           ))}
+          <a href="#naqshbandi" className="border border-gold px-3 py-1 text-lapis-deep hover:bg-parchment">
+            {naqshbandiIntro.heading[locale].split(": ")[1] ?? naqshbandiIntro.heading[locale]}
+          </a>
         </nav>
 
         {virdSections.map((section) => (
@@ -210,6 +213,21 @@ export function VirdPage({ locale }: { locale: Locale }) {
             {section.note && <p className="mt-3 text-sm italic text-stone">{section.note[locale]}</p>}
           </section>
         ))}
+
+        <section id="naqshbandi" className="mt-20 scroll-mt-28 border-t-2 border-gold pt-10">
+          <h2 className="font-serif text-4xl text-lapis-deep">{naqshbandiIntro.heading[locale]}</h2>
+          {naqshbandiIntro.paragraphs.map((p) => (
+            <p key={p.en.slice(0, 30)} className="mt-4 leading-relaxed text-stone">
+              {p[locale]}
+            </p>
+          ))}
+          <div className="mt-6 border-y border-gold/25">
+            {naqshbandiWird.map((line, i) => (
+              <Line key={`naqsh-${i}`} id={`naqsh-${i}`} line={line} locale={locale} />
+            ))}
+          </div>
+          <p className="mt-3 text-xs text-stone">{naqshbandiIntro.source[locale]}</p>
+        </section>
 
         <section className="mt-14 border-t border-gold/30 pt-8">
           <FieldLabel>{ui.counselTitle}</FieldLabel>
