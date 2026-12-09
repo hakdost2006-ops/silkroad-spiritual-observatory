@@ -2,6 +2,7 @@ import { createFileRoute, notFound } from "@tanstack/react-router";
 import { LessonView } from "../components/academy/LessonViews";
 import { englishLessonsOf, localizeLesson } from "../i18n/academy-lessons";
 import { academyHead } from "../i18n/academy-head";
+import { academyUi } from "../i18n/academy-ui";
 import type { TranslatedLocale } from "../i18n/locale";
 
 export const Route = createFileRoute("/$locale/academy_/$course/$slug")({
@@ -14,7 +15,7 @@ export const Route = createFileRoute("/$locale/academy_/$course/$slug")({
     if (!loaderData) return {};
     const locale = params.locale as TranslatedLocale;
     const { lesson } = localizeLesson(loaderData.lesson, locale);
-    return academyHead(locale, `/academy/${lesson.course}/${lesson.slug}`, `${lesson.title} — Turaniya — Sufi Atlas`, lesson.question);
+    return academyHead(locale, `/academy/${lesson.course}/${lesson.slug}`, `${lesson.title} — ${academyUi[locale].brand} — Sufi Atlas`, lesson.question);
   },
   component: LocalizedLesson,
 });

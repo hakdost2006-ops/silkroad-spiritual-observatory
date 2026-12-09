@@ -20,7 +20,7 @@ export const Route = createFileRoute("/$locale/academy_/parsa/$slug")({
     return academyHead(
       locale,
       `/academy/parsa/${lesson.slug}`,
-      `${lesson.title} — ${parsaCourseName[locale]} — Turaniya`,
+      `${lesson.title} — ${parsaCourseName[locale]} — ${ui.brand}`,
       `${ui.module(lesson.module)} · ${ui.lessonOf(lesson.number, 4)} · ${ui.printedPagesLong(lesson.pages)}`,
     );
   },

@@ -40,7 +40,7 @@ export function LessonView({ english, locale }: { english: Lesson; locale: Local
   return (
     <div>
       <PageHeader
-        eyebrow={`Turaniya · ${course.short} · ${ui.lessonOf(lesson.number, total)}`}
+        eyebrow={`${ui.brand} · ${course.short} · ${ui.lessonOf(lesson.number, total)}`}
         title={lesson.title}
         intro={lesson.question}
       />
@@ -180,7 +180,7 @@ export function ParsaLessonView({ english, locale }: { english: ReadingLesson; l
   return (
     <div>
       <PageHeader
-        eyebrow={`Turaniya · ${parsaCourseName[locale]} · ${ui.module(lesson.module)} · ${ui.lessonOf(lesson.number, moduleLessons.length)}`}
+        eyebrow={`${ui.brand} · ${parsaCourseName[locale]} · ${ui.module(lesson.module)} · ${ui.lessonOf(lesson.number, moduleLessons.length)}`}
         title={lesson.title}
         intro={module ? `${module.title}. ${ui.printedPagesLong(lesson.pages)}` : ui.printedPagesLong(lesson.pages)}
       />

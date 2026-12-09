@@ -3,6 +3,7 @@ import type { Locale } from "./locale";
 // Interface strings for the Turaniya academy page and lesson pages.
 export const academyUi = {
   en: {
+    brand: "Turaniya",
     metaTitle: "Turaniya — the Sufi Atlas Academy",
     metaDescription:
       "Self-paced courses on the masters and schools of Central Asian Sufism, built on their own texts. Begin with Muhammad Parsa's Decisive Discourse.",
@@ -89,6 +90,7 @@ export const academyUi = {
     completed: "Completed",
   },
   uz: {
+    brand: "Turaniya",
     metaTitle: "Turaniya — Sufi Atlas akademiyasi",
     metaDescription:
       "Markaziy Osiyo tasavvufi ustozlari va maktablari haqida, ularning o‘z matnlariga tayangan, o‘z sur’atingizda o‘tiladigan kurslar. Muhammad Porsoning «Fasl ul-xitob» kitobidan boshlang.",
@@ -173,6 +175,7 @@ export const academyUi = {
     completed: "Yakunlangan",
   },
   ru: {
+    brand: "Турания",
     metaTitle: "Турания — академия Суфийского атласа",
     metaDescription:
       "Курсы для самостоятельного изучения мастеров и школ суфизма Центральной Азии по их собственным текстам. Начните с «Решающего слова» Мухаммада Парсы.",
