@@ -3,6 +3,7 @@ import { ArrowRight, BookOpenText, CheckCircle2, Lock, ShieldCheck } from "lucid
 import { useProgress } from "../components/LessonCheck";
 import { lessonsFor } from "../data/turaniya-lessons";
 import { parsaLessons } from "../data/parsa-lessons";
+import { lettersCourse } from "../data/letters-course";
 import silkRoadMap from "../assets/silk-road-map.jpg";
 import { Ornament, Panel, SectionHeader, FieldLabel } from "../components/ui-primitives";
 import {
@@ -51,8 +52,8 @@ function OrientationList() {
           return (
             <li key={lesson.slug}>
               <Link
-                to="/academy/orientation/$slug"
-                params={{ slug: lesson.slug }}
+                to="/academy/$course/$slug"
+                params={{ course: "orientation", slug: lesson.slug }}
                 className="group flex h-full flex-col border border-gold/25 bg-card p-5 transition-colors hover:border-gold"
               >
                 <div className="flex items-center justify-between">
@@ -171,13 +172,41 @@ function TuraniyaPage() {
                 <div className="mt-6">
                   <FieldLabel>I · Foundation course</FieldLabel>
                   <p className="font-serif text-xl text-lapis-deep">{door.foundation.title}</p>
-                  <ol className="mt-2 space-y-1 text-sm text-stone">
-                    {door.foundation.units.map((unit, i) => (
-                      <li key={unit}>
-                        <span className="text-gold">{i + 1}.</span> {unit}
-                      </li>
-                    ))}
-                  </ol>
+                  {door.id === "letters" ? (
+                    <ol className="mt-2 space-y-1 text-sm">
+                      {lettersCourse.map((unit) => (
+                        <li key={unit.href}>
+                          <span className="text-gold">{unit.number}.</span>{" "}
+                          <a href={unit.href} className="text-lapis-deep underline decoration-gold/40 hover:text-ruby">
+                            {unit.title}
+                          </a>
+                        </li>
+                      ))}
+                    </ol>
+                  ) : door.id === "masters" ? (
+                    <ol className="mt-2 space-y-1 text-sm text-stone">
+                      {door.foundation.units.map((unit, i) => (
+                        <li key={unit}>
+                          <span className="text-gold">{i + 1}.</span>{" "}
+                          {i === 0 ? (
+                            <Link to="/academy/parsa/$slug" params={{ slug: "who-is-speaking" }} className="text-lapis-deep underline decoration-gold/40 hover:text-ruby">
+                              {unit}
+                            </Link>
+                          ) : (
+                            unit
+                          )}
+                        </li>
+                      ))}
+                    </ol>
+                  ) : (
+                    <ol className="mt-2 space-y-1 text-sm text-stone">
+                      {door.foundation.units.map((unit, i) => (
+                        <li key={unit}>
+                          <span className="text-gold">{i + 1}.</span> {unit}
+                        </li>
+                      ))}
+                    </ol>
+                  )}
                 </div>
                 <div className="mt-6 border-t border-gold/25 pt-4">
                   <FieldLabel>II · Studies</FieldLabel>

@@ -2,13 +2,16 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Clock } from "lucide-react";
 import { FieldLabel, PageHeader } from "../components/ui-primitives";
 import { LessonCheck } from "../components/LessonCheck";
-import { courses, lessonsFor } from "../data/turaniya-lessons";
+import { courses, lessons as orientationAll, type Lesson } from "../data/turaniya-lessons";
+import { lettersLessons } from "../data/letters-course";
 
-const orientationLessons = lessonsFor("orientation");
+const allLessons: Lesson[] = [...orientationAll, ...lettersLessons];
+const lessonsOf = (course: string) =>
+  allLessons.filter((entry) => entry.course === course).sort((a, b) => a.number - b.number);
 
-export const Route = createFileRoute("/academy_/orientation/$slug")({
+export const Route = createFileRoute("/academy_/$course/$slug")({
   loader: ({ params }) => {
-    const lesson = orientationLessons.find((entry) => entry.slug === params.slug);
+    const lesson = lessonsOf(params.course).find((entry) => entry.slug === params.slug);
     if (!lesson) throw notFound();
     return { lesson };
   },
@@ -32,14 +35,15 @@ const statusText = {
 function LessonPage() {
   const { lesson } = Route.useLoaderData();
   const course = courses[lesson.course];
-  const index = orientationLessons.findIndex((entry) => entry.slug === lesson.slug);
-  const previous = orientationLessons[index - 1];
-  const next = orientationLessons[index + 1];
+  const courseLessons = lessonsOf(lesson.course);
+  const index = courseLessons.findIndex((entry) => entry.slug === lesson.slug);
+  const previous = courseLessons[index - 1];
+  const next = courseLessons[index + 1];
 
   return (
     <div>
       <PageHeader
-        eyebrow={`Turaniya · ${course.short} · Lesson ${lesson.number} of ${orientationLessons.length}`}
+        eyebrow={`Turaniya · ${course.short} · Lesson ${lesson.number}${lesson.course === "letters" ? " of 8" : ` of ${courseLessons.length}`}`}
         title={lesson.title}
         intro={lesson.question}
       />
@@ -129,28 +133,28 @@ function LessonPage() {
         <nav className="mt-12 flex flex-wrap justify-between gap-4 border-t border-gold/30 pt-8 text-sm">
           {previous ? (
             <Link
-              to="/academy/orientation/$slug"
-              params={{ slug: previous.slug }}
+              to="/academy/$course/$slug"
+              params={{ course: lesson.course, slug: previous.slug }}
               className="inline-flex items-center gap-2 text-lapis-deep hover:text-ruby"
             >
               <ArrowLeft className="h-4 w-4" /> {previous.title}
             </Link>
           ) : (
-            <a href="/academy#begin" className="inline-flex items-center gap-2 text-lapis-deep hover:text-ruby">
+            <a href={lesson.course === "letters" ? "/academy#doors" : "/academy#begin"} className="inline-flex items-center gap-2 text-lapis-deep hover:text-ruby">
               <ArrowLeft className="h-4 w-4" /> Turaniya
             </a>
           )}
           {next ? (
             <Link
-              to="/academy/orientation/$slug"
-              params={{ slug: next.slug }}
+              to="/academy/$course/$slug"
+              params={{ course: lesson.course, slug: next.slug }}
               className="inline-flex items-center gap-2 text-lapis-deep hover:text-ruby"
             >
               {next.title} <ArrowRight className="h-4 w-4" />
             </Link>
           ) : (
             <a href="/academy#doors" className="inline-flex items-center gap-2 text-lapis-deep hover:text-ruby">
-              Choose your door <ArrowRight className="h-4 w-4" />
+              {lesson.course === "letters" ? "The full course" : "Choose your door"} <ArrowRight className="h-4 w-4" />
             </a>
           )}
         </nav>

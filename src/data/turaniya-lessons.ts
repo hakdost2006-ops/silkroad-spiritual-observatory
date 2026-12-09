@@ -11,7 +11,7 @@ export type CheckQuestion = {
 };
 
 export type Lesson = {
-  course: "orientation";
+  course: "orientation" | "letters";
   slug: string;
   number: number;
   title: string;
@@ -33,6 +33,12 @@ export const courses = {
     short: "Orientation",
     description:
       "Four short lessons that open the school: what Sufism is, where it lived in Central Asia, how to read its sources, and how to study them with courtesy.",
+  },
+  letters: {
+    title: "The Twenty-Eight Letters",
+    short: "The Arabic Letters",
+    description:
+      "The foundation course of Door C: the sounds, shapes and numbers of the Arabic alphabet, the letters that open Qurʾanic chapters, and the history of the lettrists.",
   },
 } as const;
 
