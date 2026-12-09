@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { RotateCcw } from "lucide-react";
 import { FieldLabel, PageHeader } from "../ui-primitives";
-import { virdCounsel, virdSections, type VirdLine } from "../../data/turaniya-vird";
+import { virdCounsel, virdRoots, virdSections, type VirdLine } from "../../data/turaniya-vird";
 import { academyUi } from "../../i18n/academy-ui";
 import { chrome, localeHref, type Locale } from "../../i18n/locale";
 
@@ -28,6 +28,7 @@ export const virdUi = {
     done: "Complete",
     meaning: "Meaning",
     masterPage: "About this master",
+    sharedLabel: "Shared with the Rifāʿī vird",
     back: "Back to Turaniya",
   },
   uz: {
@@ -52,6 +53,7 @@ export const virdUi = {
     done: "Tugadi",
     meaning: "Ma’nosi",
     masterPage: "Bu ustoz haqida",
+    sharedLabel: "Rifoiya virdi bilan umumiy qismlar",
     back: "Turaniyaga qaytish",
   },
   ru: {
@@ -76,6 +78,7 @@ export const virdUi = {
     done: "Завершено",
     meaning: "Смысл",
     masterPage: "Об этом мастере",
+    sharedLabel: "Общее с рифаитским вирдом",
     back: "Вернуться в Туранию",
   },
 } satisfies Record<Locale, unknown>;
@@ -157,6 +160,22 @@ export function VirdPage({ locale }: { locale: Locale }) {
               {p}
             </p>
           ))}
+        </section>
+
+        <section className="mt-10 border-l-2 border-gold bg-parchment p-6">
+          <h2 className="font-serif text-2xl text-lapis-deep">{virdRoots.heading[locale]}</h2>
+          {virdRoots.paragraphs.map((p) => (
+            <p key={p.en.slice(0, 30)} className="mt-3 leading-relaxed text-stone">
+              {p[locale]}
+            </p>
+          ))}
+          <FieldLabel>{ui.sharedLabel}</FieldLabel>
+          <ul className="mt-1 list-disc space-y-1 pl-5 text-sm text-stone">
+            {virdRoots.shared.map((item) => (
+              <li key={item.en}>{item[locale]}</li>
+            ))}
+          </ul>
+          <p className="mt-4 text-xs leading-relaxed text-stone">{virdRoots.source[locale]}</p>
         </section>
 
         <nav className="mt-10 flex flex-wrap gap-2 text-sm">

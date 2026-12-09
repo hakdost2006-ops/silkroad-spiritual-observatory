@@ -1,5 +1,7 @@
 // The Turaniya Vird: the school's daily litany, given freely by the editor (December 2026).
-// Order and counts follow the editor's text. Arabic of Qurʾanic passages is the standard text.
+// Order and counts follow the editor's text. The prophets' tahlil is completed from the
+// Rifāʿī noon vird (Evrâd-ı Rifâiyye, ed. Şeyh Hâfız İsmail Rüşdü, Buhara Yayınları 2011, pp. 48–49, 97),
+// the editor's foundation, with Shīth kept from the editor's own text. Arabic of Qurʾanic passages is the standard text.
 import type { Locale } from "../i18n/locale";
 
 type T = Record<Locale, string>;
@@ -135,9 +137,15 @@ export const virdSections: VirdSection[] = [
       ru: "Каждая строка утверждает, что Бог Един и что каждый пророк — Его посланник.",
     },
     lines: [
-      { ar: "لَا إِلٰهَ إِلَّا اللهُ آدَمُ صَفِيُّ اللهِ", tr: "Lā ilāha illā Allāh, Ādam Ṣafiyyu-Llāh", mean: { en: "Adam, the chosen of God", uz: "Odam — Allohning tanlagani", ru: "Адам — избранник Божий" } },
-      { ar: "لَا إِلٰهَ إِلَّا اللهُ شِيثٌ نَبِيُّ اللهِ", tr: "Lā ilāha illā Allāh, Shīth Nabiyyu-Llāh", mean: { en: "Seth, the prophet of God", uz: "Shis — Allohning nabiysi", ru: "Шис — пророк Божий" } },
-      { tr: "…" },
+      { ar: "لَا إِلٰهَ إِلَّا اللهُ آدَمُ صَفِيُّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ", tr: "Lā ilāha illā Allāh, Ādamu Ṣafiyyu-Llāh, ṣallā Llāhu ʿalayhi wa-sallam", mean: { en: "Adam, the chosen of God", uz: "Odam — Allohning tanlagani", ru: "Адам — избранник Божий" } },
+      { ar: "لَا إِلٰهَ إِلَّا اللهُ شِيثٌ نَبِيُّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ", tr: "Lā ilāha illā Allāh, Shīthun Nabiyyu-Llāh, ṣallā Llāhu ʿalayhi wa-sallam", mean: { en: "Seth, the prophet of God", uz: "Shis — Allohning nabiysi", ru: "Шис — пророк Божий" } },
+      { ar: "لَا إِلٰهَ إِلَّا اللهُ نُوحٌ نَجِيُّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ", tr: "Lā ilāha illā Allāh, Nūḥun Najiyyu-Llāh, ṣallā Llāhu ʿalayhi wa-sallam", mean: { en: "Noah, whom God saved", uz: "Nuh — Alloh najot bergan zot", ru: "Нух — спасённый Богом" } },
+      { ar: "لَا إِلٰهَ إِلَّا اللهُ إِبْرَاهِيمُ خَلِيلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ", tr: "Lā ilāha illā Allāh, Ibrāhīmu Khalīlu-Llāh, ṣallā Llāhu ʿalayhi wa-sallam", mean: { en: "Abraham, the intimate friend of God", uz: "Ibrohim — Allohning do‘sti", ru: "Ибрахим — друг Божий" } },
+      { ar: "لَا إِلٰهَ إِلَّا اللهُ إِسْمَاعِيلُ ذَبِيحُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ", tr: "Lā ilāha illā Allāh, Ismāʿīlu Dhabīḥu-Llāh, ṣallā Llāhu ʿalayhi wa-sallam", mean: { en: "Ishmael, the offered one of God", uz: "Ismoil — Allohning zabihi", ru: "Исмаил — жертва Божья" } },
+      { ar: "لَا إِلٰهَ إِلَّا اللهُ يُوسُفُ صَدِيقُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ", tr: "Lā ilāha illā Allāh, Yūsufu Ṣadīqu-Llāh, ṣallā Llāhu ʿalayhi wa-sallam", mean: { en: "Joseph, the faithful friend of God", uz: "Yusuf — Allohga sodiq zot", ru: "Юсуф — верный друг Божий" } },
+      { ar: "لَا إِلٰهَ إِلَّا اللهُ دَاوُدُ خَلِيفَةُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ", tr: "Lā ilāha illā Allāh, Dāwūdu Khalīfatu-Llāh, ṣallā Llāhu ʿalayhi wa-sallam", mean: { en: "David, the vicegerent of God", uz: "Dovud — Allohning xalifasi", ru: "Дауд — наместник Божий" } },
+      { ar: "لَا إِلٰهَ إِلَّا اللهُ مُوسَى كَلِيمُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ", tr: "Lā ilāha illā Allāh, Mūsā Kalīmu-Llāh, ṣallā Llāhu ʿalayhi wa-sallam", mean: { en: "Moses, to whom God spoke", uz: "Muso — Alloh bilan so‘zlashgan zot", ru: "Муса — собеседник Божий" } },
+      { ar: "لَا إِلٰهَ إِلَّا اللهُ عِيسَى رُوحُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ", tr: "Lā ilāha illā Allāh, ʿĪsā Rūḥu-Llāh, ṣallā Llāhu ʿalayhi wa-sallam", mean: { en: "Jesus, the spirit from God", uz: "Iso — Allohning ruhi", ru: "Иса — дух Божий" } },
       {
         ar: "لَا إِلٰهَ إِلَّا اللهُ مُحَمَّدٌ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
         tr: "Lā ilāha illā Allāh, Muḥammadun Rasūlu-Llāh ṣallā Llāhu ʿalayhi wa-sallam",
@@ -299,3 +307,32 @@ export const virdCounsel: T[] = [
     ru: "В конце прочтите «аль-Фатиху» и посвятите её награду Пророку ﷺ, друзьям Божьим и своей цепи мастеров.",
   },
 ];
+
+// The vird's roots: shown on the page under "Where this vird comes from".
+export const virdRoots: { heading: T; paragraphs: T[]; shared: T[]; source: T } = {
+  heading: { en: "Where this vird comes from", uz: "Bu vird qayerdan kelgan", ru: "Откуда этот вирд" },
+  paragraphs: [
+    {
+      en: "The foundation of this vird is the litany of the Rifāʿī path, the way of Sayyid Aḥmad ar-Rifāʿī (d. 1182) of the Baṭāʾiḥ marshes of Iraq. Its noon vird, recited also in the gathering (muqābala), already joins the Qurʾanic opening, the long blessings on the Prophet, the remembrance of the prophets by their titles and the calls Yā Muṣṭafā, minka l-madad and Yā Rabbī anta Llāh.",
+      uz: "Bu virdning asosi — Iroqning Batoih botqoqliklaridan chiqqan Sayyid Ahmad ar-Rifoiy (vaf. 1182) yo‘li, rifoiya avrodi. Uning peshin virdi — u majlisda (muqobala) ham o‘qiladi — Qur’on ochilishini, Payg‘ambarga uzun salovotlarni, payg‘ambarlarni unvonlari bilan zikr qilishni hamda «Yā Muṣṭafā», «minka l-madad» va «Yā Rabbī anta Llāh» murojaatlarini allaqachon birlashtiradi.",
+      ru: "Основа этого вирда — литания рифаитского пути, пути Сейида Ахмада ар-Рифаи (ум. 1182) из болот Батаих в Ираке. Его полуденный вирд, читаемый и в собрании (мукабала), уже соединяет кораническое начало, долгие благословения Пророку, поминание пророков по их титулам и обращения «Йа Мустафа», «минка ль-мадад» и «Йа Рабби анта Ллах».",
+    },
+    {
+      en: "Much of such a litany is universal: Qurʾān, blessings and the affirmation of unity belong to every Muslim. What changes from house to house is the name of the teacher. Where the Rifāʿī text asks leave of its founder (Destūr yā Sayyidī … Aḥmad ibn ar-Rifāʿī) and calls on him by name, the Turaniya vird names the masters of Central Asia: Yasawi, Naqshband and Ahrar. The Rifāʿī prayer of dedication itself already counts Naqshband among the great founders.",
+      uz: "Bunday avrodning ko‘p qismi umumiy: Qur’on, salovot va tavhid har bir musulmonniki. Xonadondan xonadonga o‘zgaradigan narsa — ustozning ismi. Rifoiy matni o‘z piridan izn so‘ragan (Destūr yā Sayyidī … Aḥmad ibn ar-Rifāʿī) va uni ismi bilan chaqirgan joyda Turaniya virdi Markaziy Osiyo ustozlarini — Yassaviy, Naqshband va Ahrorni ataydi. Rifoiylarning bag‘ishlov duosining o‘zi ham Naqshbandni ulug‘ pirlar qatorida sanaydi.",
+      ru: "Многое в такой литании всеобще: Коран, благословения и утверждение единства принадлежат каждому мусульманину. От дома к дому меняется имя учителя. Там, где рифаитский текст просит дозволения у основателя (Destūr yā Sayyidī … Aḥmad ibn ar-Rifāʿī) и взывает к нему по имени, вирд Турании называет мастеров Центральной Азии: Ясави, Накшбанда и Ахрара. Сама рифаитская молитва посвящения уже числит Накшбанда среди великих основателей.",
+    },
+  ],
+  shared: [
+    { en: "The Qurʾanic opening: al-Fātiḥa, al-Ikhlāṣ, al-Falaq, al-Nās, al-Baqara 2:1–5, 2:163 and Āyat al-Kursī", uz: "Qur’on ochilishi: Fotiha, Ixlos, Falaq, Nos, Baqara 2:1–5, 2:163 va Oyat al-Kursiy", ru: "Кораническое начало: «аль-Фатиха», «аль-Ихлас», «аль-Фалак», «ан-Нас», «аль-Бакара» 2:1–5, 2:163 и аят аль-Курси" },
+    { en: "The remembrance of the prophets by their titles, from Adam to Muhammad", uz: "Payg‘ambarlarni Odamdan Muhammadgacha unvonlari bilan zikr qilish", ru: "Поминание пророков по их титулам, от Адама до Мухаммада" },
+    { en: "Yā Muṣṭafā shayʾan li-Llāh, Yā Mutajallī irḥam dhullī", uz: "Yā Muṣṭafā shayʾan li-Llāh, Yā Mutajallī irḥam dhullī", ru: "Yā Muṣṭafā shayʾan li-Llāh, Yā Mutajallī irḥam dhullī" },
+    { en: "The calls for help and intercession, and Yā Rabbī anta Llāh, yassir lanā l-ʿilm", uz: "Madad va shafoat so‘rash hamda Yā Rabbī anta Llāh, yassir lanā l-ʿilm", ru: "Призывы о помощи и заступничестве и Yā Rabbī anta Llāh, yassir lanā l-ʿilm" },
+    { en: "Yā Ḥannān yā Mannān, tawaffanā ʿala l-īmān — the root of the supplications for a good end", uz: "Yā Ḥannān yā Mannān, tawaffanā ʿala l-īmān — yaxshi xotima duolarining ildizi", ru: "Yā Ḥannān yā Mannān, tawaffanā ʿala l-īmān — корень мольб о благом конце" },
+  ],
+  source: {
+    en: "Evrâd-ı Rifâiyye: Ahmed er-Rifâî Hazretleri’nin Evrâdı, compiled by Şeyh Hâfız İsmail Rüşdü, ed. Gülser Keçeci (Istanbul: Buhara Yayınları, 2011), from an Arabic–Turkish manuscript; the noon vird is on pp. 41–56.",
+    uz: "Evrâd-ı Rifâiyye: Ahmed er-Rifâî Hazretleri’nin Evrâdı, to‘plovchi Şeyh Hâfız İsmail Rüşdü, nashrga tayyorlovchi Gülser Keçeci (Istanbul: Buhara Yayınları, 2011), arabcha-turkcha qo‘lyozma asosida; peshin virdi 41–56-sahifalarda.",
+    ru: "Evrâd-ı Rifâiyye: Ahmed er-Rifâî Hazretleri’nin Evrâdı, составитель Şeyh Hâfız İsmail Rüşdü, подготовила Gülser Keçeci (Стамбул: Buhara Yayınları, 2011), по арабско-турецкой рукописи; полуденный вирд — с. 41–56.",
+  },
+};
