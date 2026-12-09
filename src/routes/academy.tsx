@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, BookOpenText, CheckCircle2, Lock, ShieldCheck } from "lucide-react";
 import { useProgress } from "../components/LessonCheck";
 import { lessonsFor } from "../data/turaniya-lessons";
+import { parsaLessons } from "../data/parsa-lessons";
 import silkRoadMap from "../assets/silk-road-map.jpg";
 import { Ornament, Panel, SectionHeader, FieldLabel } from "../components/ui-primitives";
 import {
@@ -34,7 +35,7 @@ export const Route = createFileRoute("/academy")({
 
 const statusLabel = {
   "editor-reviewed": "Open",
-  "in-review": "In editorial review",
+  "in-review": "Open as draft",
   planned: "In preparation",
 } as const;
 
@@ -78,6 +79,31 @@ function OrientationList() {
           : "Drafts for editor review. Progress is saved in your browser; no account is needed."}
       </p>
     </>
+  );
+}
+
+function ModuleLessons({ module }: { module: number }) {
+  const progress = useProgress();
+  const lessons = parsaLessons.filter((lesson) => lesson.module === module);
+  if (!lessons.length) return null;
+  return (
+    <ol className="mt-4 space-y-1.5 border-t border-gold/20 pt-3 text-sm">
+      {lessons.map((lesson) => (
+        <li key={lesson.slug} className="flex items-center gap-2">
+          <span className="w-5 text-gold">{lesson.number}.</span>
+          <Link
+            to="/academy/parsa/$slug"
+            params={{ slug: lesson.slug }}
+            className="text-lapis-deep underline decoration-gold/40 hover:text-ruby"
+          >
+            {lesson.title}
+          </Link>
+          {progress[`parsa/${lesson.slug}`] && (
+            <CheckCircle2 className="h-4 w-4 text-lapis-deep" aria-label="Completed" />
+          )}
+        </li>
+      ))}
+    </ol>
   );
 }
 
@@ -275,6 +301,7 @@ function TuraniyaPage() {
                     </h3>
                     <p className="mt-1 text-sm leading-relaxed text-stone">{module.question}</p>
                     <p className="mt-2 text-xs text-stone/70">Printed pages {module.pages}</p>
+                    <ModuleLessons module={module.number} />
                   </div>
                   <span
                     className={`justify-self-start whitespace-nowrap border px-2.5 py-1 text-[10px] uppercase tracking-[0.18em] ${module.status === "editor-reviewed" ? "border-lapis-deep bg-lapis-deep text-ivory" : "border-gold/40 text-stone"}`}

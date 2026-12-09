@@ -42,6 +42,7 @@ import { Route as StudySlugRouteImport } from './routes/study.$slug'
 import { Route as TranslationsIndexRouteImport } from './routes/translations.index'
 import { Route as TranslationsSlugRouteImport } from './routes/translations.$slug'
 import { Route as AcademyOrientationSlugRouteImport } from './routes/academy_.orientation.$slug'
+import { Route as AcademyParsaSlugRouteImport } from './routes/academy_.parsa.$slug'
 import { Route as SciencesLettersIndexRouteImport } from './routes/sciences.letters.index'
 import { Route as SciencesLettersSlugRouteImport } from './routes/sciences.letters.$slug'
 
@@ -210,6 +211,11 @@ const AcademyOrientationSlugRoute = AcademyOrientationSlugRouteImport.update({
   path: '/academy/orientation/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AcademyParsaSlugRoute = AcademyParsaSlugRouteImport.update({
+  id: '/academy_/parsa/$slug',
+  path: '/academy/parsa/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SciencesLettersIndexRoute = SciencesLettersIndexRouteImport.update({
   id: '/sciences/letters/',
   path: '/sciences/letters/',
@@ -255,6 +261,7 @@ export interface FileRoutesByFullPath {
   '/sites/': typeof SitesIndexRoute
   '/translations/': typeof TranslationsIndexRoute
   '/academy/orientation/$slug': typeof AcademyOrientationSlugRoute
+  '/academy/parsa/$slug': typeof AcademyParsaSlugRoute
   '/sciences/letters/$slug': typeof SciencesLettersSlugRoute
   '/sciences/letters/': typeof SciencesLettersIndexRoute
 }
@@ -290,6 +297,7 @@ export interface FileRoutesByTo {
   '/sites': typeof SitesIndexRoute
   '/translations': typeof TranslationsIndexRoute
   '/academy/orientation/$slug': typeof AcademyOrientationSlugRoute
+  '/academy/parsa/$slug': typeof AcademyParsaSlugRoute
   '/sciences/letters/$slug': typeof SciencesLettersSlugRoute
   '/sciences/letters': typeof SciencesLettersIndexRoute
 }
@@ -328,6 +336,7 @@ export interface FileRoutesById {
   '/sites/': typeof SitesIndexRoute
   '/translations/': typeof TranslationsIndexRoute
   '/academy_/orientation/$slug': typeof AcademyOrientationSlugRoute
+  '/academy_/parsa/$slug': typeof AcademyParsaSlugRoute
   '/sciences/letters/$slug': typeof SciencesLettersSlugRoute
   '/sciences/letters/': typeof SciencesLettersIndexRoute
 }
@@ -367,6 +376,7 @@ export interface FileRouteTypes {
     | '/sites/'
     | '/translations/'
     | '/academy/orientation/$slug'
+    | '/academy/parsa/$slug'
     | '/sciences/letters/$slug'
     | '/sciences/letters/'
   fileRoutesByTo: FileRoutesByTo
@@ -402,6 +412,7 @@ export interface FileRouteTypes {
     | '/sites'
     | '/translations'
     | '/academy/orientation/$slug'
+    | '/academy/parsa/$slug'
     | '/sciences/letters/$slug'
     | '/sciences/letters'
   id:
@@ -439,6 +450,7 @@ export interface FileRouteTypes {
     | '/sites/'
     | '/translations/'
     | '/academy_/orientation/$slug'
+    | '/academy_/parsa/$slug'
     | '/sciences/letters/$slug'
     | '/sciences/letters/'
   fileRoutesById: FileRoutesById
@@ -472,6 +484,7 @@ export interface RootRouteChildren {
   SciencesIndexRoute: typeof SciencesIndexRoute
   TranslationsIndexRoute: typeof TranslationsIndexRoute
   AcademyOrientationSlugRoute: typeof AcademyOrientationSlugRoute
+  AcademyParsaSlugRoute: typeof AcademyParsaSlugRoute
   SciencesLettersSlugRoute: typeof SciencesLettersSlugRoute
   SciencesLettersIndexRoute: typeof SciencesLettersIndexRoute
 }
@@ -709,6 +722,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AcademyOrientationSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/academy_/parsa/$slug': {
+      id: '/academy_/parsa/$slug'
+      path: '/academy/parsa/$slug'
+      fullPath: '/academy/parsa/$slug'
+      preLoaderRoute: typeof AcademyParsaSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sciences/letters/': {
       id: '/sciences/letters/'
       path: '/sciences/letters'
@@ -791,6 +811,7 @@ const rootRouteChildren: RootRouteChildren = {
   SciencesIndexRoute: SciencesIndexRoute,
   TranslationsIndexRoute: TranslationsIndexRoute,
   AcademyOrientationSlugRoute: AcademyOrientationSlugRoute,
+  AcademyParsaSlugRoute: AcademyParsaSlugRoute,
   SciencesLettersSlugRoute: SciencesLettersSlugRoute,
   SciencesLettersIndexRoute: SciencesLettersIndexRoute,
 }
