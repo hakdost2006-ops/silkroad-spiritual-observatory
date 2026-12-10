@@ -2,6 +2,7 @@ import type { Locale } from "./locale";
 import { courses as enCourses, lessons as orientation, type Lesson } from "../data/turaniya-lessons";
 import { lettersLessons } from "../data/letters-course";
 import { hojaLessons } from "../data/hoja-course";
+import { foundationLessons } from "../data/foundation-course";
 import { parsaLessons, type ReadingLesson } from "../data/parsa-lessons";
 import type { LessonText, ParsaText } from "./academy/types";
 import { uzLessons, uzParsa } from "./academy/uz";
@@ -10,7 +11,7 @@ import { ruLessons, ruParsa } from "./academy/ru";
 const lessonText: Record<Exclude<Locale, "en">, Record<string, LessonText>> = { uz: uzLessons, ru: ruLessons };
 const parsaText: Record<Exclude<Locale, "en">, Record<string, ParsaText>> = { uz: uzParsa, ru: ruParsa };
 
-export const allLessons: Lesson[] = [...orientation, ...lettersLessons, ...hojaLessons];
+export const allLessons: Lesson[] = [...orientation, ...foundationLessons, ...lettersLessons, ...hojaLessons];
 
 export const englishLessonsOf = (course: string) =>
   allLessons.filter((entry) => entry.course === course).sort((a, b) => a.number - b.number);
@@ -45,11 +46,13 @@ export const courseNames: Record<Locale, Record<CourseKey, { title: string; shor
   en: enCourses,
   uz: {
     orientation: { title: "Kirish: Darvozadan ichkariga", short: "Kirish" },
+    foundation: { title: "Tasavvuf nima: Markaziy Osiyo yo‘li", short: "Tasavvuf nima" },
     hoja: { title: "Xo‘janing ko‘zgusi", short: "Xo‘janing ko‘zgusi" },
     letters: { title: "Yigirma sakkiz harf", short: "Arab harflari" },
   },
   ru: {
     orientation: { title: "Вводный курс: Путь внутрь", short: "Вводный курс" },
+    foundation: { title: "Что такое суфизм: среднеазиатский путь", short: "Что такое суфизм" },
     hoja: { title: "Зеркало Ходжи", short: "Зеркало Ходжи" },
     letters: { title: "Двадцать восемь букв", short: "Арабские буквы" },
   },

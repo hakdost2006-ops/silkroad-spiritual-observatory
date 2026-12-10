@@ -11,7 +11,7 @@ export type CheckQuestion = {
 };
 
 export type Lesson = {
-  course: "orientation" | "letters" | "hoja";
+  course: "orientation" | "letters" | "hoja" | "foundation";
   slug: string;
   number: number;
   title: string;
@@ -33,6 +33,12 @@ export const courses = {
     short: "Orientation",
     description:
       "Four short lessons that open the school: what Sufism is, where it lived in Central Asia, how to read its sources, and how to study them with courtesy.",
+  },
+  foundation: {
+    title: "What Sufism Is: The Central Asian Way",
+    short: "What Sufism Is",
+    description:
+      "Course 2, the foundation of the school: what Sufism is, read through the words of Central Asian masters, and how it lived in this region from the conversion of the Turks to today.",
   },
   hoja: {
     title: "The Hoja's Mirror",

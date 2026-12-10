@@ -83,6 +83,39 @@ function ModuleLessons({ module, locale }: { module: number; locale: Locale }) {
   );
 }
 
+function FoundationCourse({ locale }: { locale: Locale }) {
+  const ui = academyUi[locale];
+  const progress = useProgress();
+  return (
+    <div className="mt-10 border border-gold bg-card p-6">
+      <div className="flex flex-wrap items-baseline justify-between gap-3">
+        <div>
+          <FieldLabel>{ui.foundationLabel}</FieldLabel>
+          <h3 className="font-serif text-3xl text-lapis-deep">{ui.foundationTitle}</h3>
+        </div>
+        <p className="text-sm text-stone">{ui.foundationMeta}</p>
+      </div>
+      <p className="mt-3 max-w-3xl text-stone">{ui.foundationText}</p>
+      <ol className="mt-5 grid gap-x-8 gap-y-2 text-sm sm:grid-cols-2">
+        {localizedLessonsOf("foundation", locale).map((lesson) => (
+          <li key={lesson.slug} className="flex items-center gap-2">
+            <span className="w-5 text-gold">{lesson.number}.</span>
+            <AcademyLink
+              href={localeHref(`/academy/foundation/${lesson.slug}`, locale)}
+              className="text-lapis-deep underline decoration-gold/40 hover:text-ruby"
+            >
+              {lesson.title}
+            </AcademyLink>
+            {progress[`foundation/${lesson.slug}`] && (
+              <CheckCircle2 className="h-4 w-4 text-lapis-deep" aria-label={ui.completed} />
+            )}
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
 function HojaCourse({ locale }: { locale: Locale }) {
   const ui = academyUi[locale];
   const progress = useProgress();
@@ -155,6 +188,7 @@ export function TuraniyaPage({ locale }: { locale: Locale }) {
       <section id="begin" className="mx-auto max-w-7xl scroll-mt-28 px-5 py-20 lg:px-8">
         <SectionHeader eyebrow={ui.whereToBegin} title={ui.orientationTitle} intro={ui.orientationIntro} />
         <OrientationList locale={locale} />
+        <FoundationCourse locale={locale} />
       </section>
 
       <section id="doors" className="scroll-mt-28 border-y border-gold/25 bg-parchment py-20">

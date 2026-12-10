@@ -44,6 +44,11 @@ export const academyUi = {
     everyNameLesson: "Every Name lesson",
     namesNote:
       "The twelve Paths of the Names are an editorial arrangement of the familiar list of ninety-nine, not a claim that the Names were revealed in groups. Each Name lesson gives a Qurʾanic verse or prophetic supplication for recitation, with its source; later devotional and lettrist practice is described as history, never prescribed.",
+    foundationLabel: "Course 2 · free · all doors",
+    foundationTitle: "What Sufism Is: The Central Asian Way",
+    foundationMeta: "Part I: six lessons · about 2 hours · Part II in preparation",
+    foundationText:
+      "The foundation of the school. Part I explains what Sufism is through the words of Central Asian masters: the name and the reality, the first masters of Khurasan and Bukhara, the map of the inner person, law and path, how a path works, and remembrance. Part II, on how Sufism lived in Central Asia from the conversion of the Turks to today, follows as its sources are translated.",
     hojaLabel: "Free companion course · all doors",
     hojaTitle: "The Hoja's Mirror",
     hojaMeta: "Six lessons · about 75 minutes",
@@ -139,6 +144,11 @@ export const academyUi = {
     everyNameLesson: "Har bir Ism darsi",
     namesNote:
       "Ismlarning o‘n ikki yo‘li — to‘qson to‘qqiz Ismning mashhur ro‘yxatini tahririy tartibga solish, Ismlar guruh-guruh nozil bo‘lgan degan da’vo emas. Har bir Ism darsida tilovat uchun Qur’on oyati yoki Payg‘ambar duosi manbasi bilan beriladi; keyingi davrlardagi zikr va harflar ilmiga oid amallar tarix sifatida bayon qilinadi, buyurilmaydi.",
+    foundationLabel: "2-kurs · bepul · barcha eshiklar uchun",
+    foundationTitle: "Tasavvuf nima: Markaziy Osiyo yo‘li",
+    foundationMeta: "I qism: olti dars · taxminan 2 soat · II qism tayyorlanmoqda",
+    foundationText:
+      "Maktabning poydevori. I qism tasavvuf nima ekanini Markaziy Osiyo ustozlarining so‘zlari orqali tushuntiradi: nom va haqiqat, Xuroson va Buxoroning ilk ustozlari, ichki insonning xaritasi, shariat va tariqat, yo‘l qanday ishlaydi va zikr. II qism — tasavvufning Markaziy Osiyoda turkiylarning islomni qabul qilishidan bugungacha qanday yashagani haqida — manbalari tarjima qilingach qo‘shiladi.",
     hojaLabel: "Bepul hamroh kurs · barcha eshiklar uchun",
     hojaTitle: "Xo‘janing ko‘zgusi",
     hojaMeta: "Olti dars · 75 daqiqacha",
@@ -232,6 +242,11 @@ export const academyUi = {
     everyNameLesson: "Каждый урок об Имени",
     namesNote:
       "Двенадцать путей Имён — это редакционное упорядочивание привычного списка девяноста девяти Имён, а не утверждение, что Имена были ниспосланы группами. В каждом уроке об Имени даётся аят Корана или мольба Пророка для чтения с указанием источника; более поздние практики поминания и науки о буквах описываются как история, а не предписываются.",
+    foundationLabel: "Курс 2 · бесплатно · для всех дверей",
+    foundationTitle: "Что такое суфизм: среднеазиатский путь",
+    foundationMeta: "Часть I: шесть уроков · около 2 часов · Часть II готовится",
+    foundationText:
+      "Основа школы. Часть I объясняет, что такое суфизм, словами среднеазиатских мастеров: имя и реальность, первые мастера Хорасана и Бухары, карта внутреннего человека, закон и путь, как устроен путь, поминание. Часть II — о том, как суфизм жил в Центральной Азии от обращения тюрков до наших дней, — появится по мере перевода источников.",
     hojaLabel: "Бесплатный сопутствующий курс · для всех дверей",
     hojaTitle: "Зеркало Ходжи",
     hojaMeta: "Шесть уроков · около 75 минут",

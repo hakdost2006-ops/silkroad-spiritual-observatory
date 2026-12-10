@@ -8,6 +8,7 @@ import { localeHref, isLocalizedPath as isTranslatedPath, type Locale } from "..
 import { lessons as orientationLessons } from "./turaniya-lessons";
 import { lettersLessons } from "./letters-course";
 import { hojaLessons } from "./hoja-course";
+import { foundationLessons } from "./foundation-course";
 import { parsaLessons } from "./parsa-lessons";
 import { libraryWorks } from "./atlas-library";
 import { nasoyimSaints } from "./nasoyim-saints";
@@ -49,7 +50,7 @@ const dynamicEnglishPaths = [
   ...translationProjects.map((project) => `/translations/${project.slug}`),
   ...letterLessons.map((lesson) => `/sciences/letters/${lesson.slug}`),
   ...publishedArticles.map((article) => `/journal/${article.slug}`),
-  ...[...orientationLessons, ...lettersLessons, ...hojaLessons].map(
+  ...[...orientationLessons, ...foundationLessons, ...lettersLessons, ...hojaLessons].map(
     (lesson) => `/academy/${lesson.course}/${lesson.slug}`,
   ),
   ...parsaLessons.map((lesson) => `/academy/parsa/${lesson.slug}`),
