@@ -58,7 +58,7 @@ export const uzFoundation: Record<string, LessonText> = {
     ],
     evidence: {
       kind: "Asl matnlar va filologiya",
-      text: "Jabroil hadisi Imom Muslimning «Sahih»ida. Bushanjiyning so‘zini Hujviriy keltiradi (Nikolson tarjimasi, 1911). Kalobodiy so‘zlarini Atlas «at-Ta’arruf»ning arabcha matnidan tarjima qilgan (muqaddima va 1-bob); Suhravardiyning Xuroson haqidagi izohi uning «Avorif ul-ma’orif» asarida. «Suf»dan kelib chiqish — tarixchilarning ko‘pchilik fikri; boshqalari an’anaviy izohlar. Hamadoniyning uch martabasi «Rutbat ul-hayot»ning Atlas qoralama tarjimasidan, 1–5 va 11-boblar.",
+      text: "Jabroil hadisi Imom Muslimning «Sahih»ida. Bushanjiyning so‘zini Hujviriy keltiradi (Nikolson tarjimasi, 1911, 44-bet). Kalobodiy so‘zlarini Atlas «at-Ta’arruf»ning arabcha matnidan tarjima qilgan (muqaddima va 1-bob); Suhravardiyning Xuroson haqidagi izohi uning «Avorif ul-ma’orif» asarida. «Suf»dan kelib chiqish — tarixchilarning ko‘pchilik fikri; boshqalari an’anaviy izohlar. Hamadoniyning uch martabasi «Rutbat ul-hayot»ning Atlas qoralama tarjimasidan, 1–5 va 11-boblar.",
     },
     today:
       "Hamadoniyning savolini har qanday hayotga berish mumkin: men nimada orom topaman? Bir kun davomida charchaganda fikringiz qayerga borib qo‘nishini kuzating: ekran, ovqat, tashvish, biror inson, ibodat. Shulardan uchtasini hukm chiqarmasdan yozib qo‘ying. Bu yo‘lning birinchi kuzatuvi.",
@@ -96,7 +96,7 @@ export const uzFoundation: Record<string, LessonText> = {
       text: [
         "Ibrohim ibn Adham jun libos kiyib, eng muhtaram Imom Abu Hanifani ziyorat qilgani keldi. Imomning shogirdlari unga nafrat va kamsitish bilan qarashdi, toki Abu Hanifa: «Sayyidimiz Ibrohim ibn Adham keldi», — dedi. Shogirdlar: «Imom hazil qilmaydi: u bu sayyidlikka qanday erishdi?» — deyishdi. Abu Hanifa javob berdi: «Doimiy ibodat bilan.»",
       ],
-      source: HUJWIRI,
+      source: `${HUJWIRI} Bosma 46-bet.`,
       note: "Ibrohim ibn Adham taxtini tark etgan Balx shahzodasi sifatida eslanadi. Bu hikoyada o‘z davrining eng buyuk faqihi jun to‘ndagi zohidni ulug‘laydi.",
     },
     reading: [

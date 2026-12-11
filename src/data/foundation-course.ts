@@ -66,7 +66,7 @@ export const foundationLessons: Lesson[] = [
     ],
     evidence: {
       kind: "Primary texts and philology",
-      text: "The hadith of Gabriel is in the Ṣaḥīḥ of Muslim. Bushanji's saying is quoted by Hujwiri (Nicholson's translation, 1911). Kalabadhi's words are translated by the Atlas from the Arabic of al-Taʿarruf (prooemium and chapter 1); Suhrawardi's note on Khurasan is in his ʿAwarif al-maʿarif. The derivation from ṣūf is the majority view of historians; the others are traditional explanations. Hamadani's three ranks are from the Atlas draft translation of Rutbat al-hayat, chapters 1–5 and 11.",
+      text: "The hadith of Gabriel is in the Ṣaḥīḥ of Muslim. Bushanji's saying is quoted by Hujwiri (Nicholson's translation, 1911, p. 44). Kalabadhi's words are translated by the Atlas from the Arabic of al-Taʿarruf (prooemium and chapter 1); Suhrawardi's note on Khurasan is in his ʿAwarif al-maʿarif. The derivation from ṣūf is the majority view of historians; the others are traditional explanations. Hamadani's three ranks are from the Atlas draft translation of Rutbat al-hayat, chapters 1–5 and 11.",
     },
     today:
       "Hamadani's question can be asked of any life: what do I rest in? Notice, for one day, where your mind goes to settle when it is tired: a screen, food, worry, a person, prayer. Write down three of these resting places without judging them. This is the first observation of the path.",
@@ -123,7 +123,7 @@ export const foundationLessons: Lesson[] = [
       text: [
         "And Ibráhím the son of Adham came to visit the most venerable Imám Abú Ḥanífa, clad in a garment of wool. The latter's disciples looked at him with contempt and disparagement, until Abú Ḥanífa said: “Our lord Ibráhím b. Adham has come.” The disciples said: “The Imám utters no jests: how has he gained this lordship?” Abú Ḥanífa replied: “By continual devotion.”",
       ],
-      source: `${HUJWIRI}`,
+      source: `${HUJWIRI} Printed p. 46.`,
       note: "Ibrahim b. Adham was remembered as a prince of Balkh who left his throne. In this story the greatest jurist of his age honours the renunciant in his woollen cloak.",
     },
     reading: [
