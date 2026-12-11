@@ -27,6 +27,7 @@ export const uzFoundation: Record<string, LessonText> = {
         paragraphs: [
           "Arabcha «tasavvuf» so‘zi, so‘fiy esa «sufiy». Eng ehtimolli ildiz — «suf», ya’ni jun: ilk zohidlar faqirlik belgisi sifatida kiygan dag‘al jun to‘n. So‘fiylarning o‘zlari boshqa ildizlarni ham taklif qilgan: «safo» — poklik; «ahli suffa» — Madinadagi Payg‘ambar masjidi supasida yashagan kambag‘al sahobalar; «saff» — namozdagi birinchi saf. Xorazmlik olim Beruniy hatto yunoncha «sofiya» — donolikdan deb taxmin qilgan; tilshunoslar bu talqinni qabul qilmaydi.",
           "XI asrda G‘aznada yozgan Hujviriy Hirot yaqinidagi Bushanjlik ustoz Abul Hasan Bushanjiyning so‘zini keltiradi: «Bugun tasavvuf haqiqatsiz bir nomdir, ilgari esa u nomsiz bir haqiqat edi.» Haqiqat — qalbning Allohga yuzlanishi — musulmonlarning birinchi avlodidan bor edi. Nom esa VIII–IX asrlarda, bu ichki hayot tanilgan yo‘lga aylangach paydo bo‘ldi.",
+          "X asr oxirida yozgan buxorolik Kalobodiy o‘z qo‘llanmasining muqaddimasida xuddi shunday shikoyat qiladi: so‘fiylar yo‘li tanazzulga yuz tutdi, «toki ma’no ketib, nom qoldi; haqiqat g‘oyib bo‘lib, uning o‘rnini tashqi shakl egalladi». U mahalliy bir nomni ham qayd etadi. Ilk so‘fiylar vatanlarini tark etgani uchun «g‘ariblar», safarlari ko‘pligi uchun «sayyohlar» deb atalgan; «sahrolarda kezib, zarurat paytida g‘orlarga panoh topganlari uchun yurt ahlining ba’zilari ularni shikaftiya deb atagan, chunki ularning tilida shikaft — g‘or demakdir». Shikaft — forscha so‘z, keyingi muallif Suhravardiy esa bu nomni Xurosonga bog‘laydi: so‘fiylarning eng qadimgi nomlaridan biri bizning mintaqada paydo bo‘lgan.",
         ],
       },
       {
@@ -57,7 +58,7 @@ export const uzFoundation: Record<string, LessonText> = {
     ],
     evidence: {
       kind: "Asl matnlar va filologiya",
-      text: "Jabroil hadisi Imom Muslimning «Sahih»ida. Bushanjiyning so‘zini Hujviriy keltiradi (Nikolson tarjimasi, 1911). «Suf»dan kelib chiqish — tarixchilarning ko‘pchilik fikri; boshqalari an’anaviy izohlar. Hamadoniyning uch martabasi «Rutbat ul-hayot»ning Atlas qoralama tarjimasidan, 1–5 va 11-boblar.",
+      text: "Jabroil hadisi Imom Muslimning «Sahih»ida. Bushanjiyning so‘zini Hujviriy keltiradi (Nikolson tarjimasi, 1911). Kalobodiy so‘zlarini Atlas «at-Ta’arruf»ning arabcha matnidan tarjima qilgan (muqaddima va 1-bob); Suhravardiyning Xuroson haqidagi izohi uning «Avorif ul-ma’orif» asarida. «Suf»dan kelib chiqish — tarixchilarning ko‘pchilik fikri; boshqalari an’anaviy izohlar. Hamadoniyning uch martabasi «Rutbat ul-hayot»ning Atlas qoralama tarjimasidan, 1–5 va 11-boblar.",
     },
     today:
       "Hamadoniyning savolini har qanday hayotga berish mumkin: men nimada orom topaman? Bir kun davomida charchaganda fikringiz qayerga borib qo‘nishini kuzating: ekran, ovqat, tashvish, biror inson, ibodat. Shulardan uchtasini hukm chiqarmasdan yozib qo‘ying. Bu yo‘lning birinchi kuzatuvi.",

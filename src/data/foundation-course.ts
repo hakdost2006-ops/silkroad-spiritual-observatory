@@ -35,6 +35,7 @@ export const foundationLessons: Lesson[] = [
         paragraphs: [
           "The Arabic word for Sufism is taṣawwuf, and a Sufi is a ṣūfī. The most likely root is ṣūf, wool: the rough woollen cloak worn by early renunciants as a sign of poverty. Sufis themselves offered other roots: ṣafāʾ, purity; the ahl al-ṣuffa, the poor companions who lived on the bench of the Prophet's mosque in Medina; the ṣaff, the first rank of prayer. The scholar al-Biruni of Khwarazm even guessed at the Greek sophia, wisdom, a derivation linguists do not accept.",
           "Hujwiri, writing in Ghazni in the eleventh century, quotes a master of Bushanj near Herat, Abu l-Hasan Bushanji: “To-day Ṣúfiism is a name without a reality, but formerly it was a reality without a name.” The reality, an inward turning to God, was there from the first generation of Muslims. The name came in the eighth and ninth centuries, once that inner life had become a recognisable way.",
+          "Kalabadhi of Bukhara, writing in the late tenth century, makes the same complaint in the opening of his handbook: the Sufis' way declined “until the meaning went and the name remained; the reality vanished and the outward form took its place.” He also records a local name. Because the early Sufis left their homes they were called ‘strangers’; for their journeys, ‘wanderers’; “and because they roamed the wild places and took shelter in caves when they had to, some of the people of the land called them shikaftiyya, for in their language shikaft means a cave.” Shikaft is Persian, and a later author, Suhrawardi, places the name in Khurasan: one of the oldest words for the Sufis was coined in our region.",
         ],
       },
       {
@@ -65,7 +66,7 @@ export const foundationLessons: Lesson[] = [
     ],
     evidence: {
       kind: "Primary texts and philology",
-      text: "The hadith of Gabriel is in the Ṣaḥīḥ of Muslim. Bushanji's saying is quoted by Hujwiri (Nicholson's translation, 1911). The derivation from ṣūf is the majority view of historians; the others are traditional explanations. Hamadani's three ranks are from the Atlas draft translation of Rutbat al-hayat, chapters 1–5 and 11.",
+      text: "The hadith of Gabriel is in the Ṣaḥīḥ of Muslim. Bushanji's saying is quoted by Hujwiri (Nicholson's translation, 1911). Kalabadhi's words are translated by the Atlas from the Arabic of al-Taʿarruf (prooemium and chapter 1); Suhrawardi's note on Khurasan is in his ʿAwarif al-maʿarif. The derivation from ṣūf is the majority view of historians; the others are traditional explanations. Hamadani's three ranks are from the Atlas draft translation of Rutbat al-hayat, chapters 1–5 and 11.",
     },
     today:
       "Hamadani's question can be asked of any life: what do I rest in? Notice, for one day, where your mind goes to settle when it is tired: a screen, food, worry, a person, prayer. Write down three of these resting places without judging them. This is the first observation of the path.",
