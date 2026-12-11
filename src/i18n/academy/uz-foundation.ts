@@ -117,6 +117,7 @@ export const uzFoundation: Record<string, LessonText> = {
         heading: "Ustozlar va ilk kitoblar",
         paragraphs: [
           "IX asrga kelib zohidlik ta’limotga aylandi. Bag‘dodda Junayd (vaf. 910) hushyor yo‘lni o‘rgatgan: solik Allohda fano bo‘ladi va dunyoda Unga xizmat qilish uchun qaytadi. Amudaryo bo‘yidagi Termizda Hakim Termiziy (vaf. taxm. 910) avliyolar — Alloh do‘stlari va ichki inson haqidagi ilk nazariyalardan birini yozgan. Uning qabri hozir ham daryo bo‘yida turibdi, «Qudsiya» esa Termizdagi bir ruhiy voqeani qayd etadi: unda Termiziy o‘n ikki yildan so‘ng Buxoroda bo‘ladigan uchrashuvni oldindan aytgan.",
+          "Termiziy islomdagi ilk tarjimai hollardan birini ham qoldirgan — «Abu Abdullohning ishi boshlanishi». «Ishimning boshlanishi shu edi, — deb yozadi u, — Alloh, ismi muborak bo‘lsin, sakkiz yoshga yetganimdan boshlab menga shayximni yo‘liqtirdi. U meni ilm o‘rganishga undadi, o‘rgatdi va qiynalganda ham, oson paytda ham rag‘batlantirdi, toki bu menga odat bo‘lib, bolaligimda o‘yin o‘rnini egalladi.» Taxminan yigirma yetti yoshida u Makkaga yo‘l oldi: «Har kecha saharda Multazam yonida menga duo eshigi ochildi; qalbimga chin tavba va kichigu kattadan voz kechish tushdi. Haj qildim va qalbimni topib qaytdim.» Termizga qaytgach, deydi u, xilvatni sevib qoldi va shahar atrofidagi xarobalar va eski qabrlar orasida kezardi. Movarounnahrlik so‘fiy, ming yil avval, o‘z so‘zlari bilan.",
           "Keyin undan keyingi hamma uchun tasavvufni ta’riflab bergan qo‘llanmalar paydo bo‘ldi. Tuslik Abu Nasr Sarroj «Kitob ul-luma’»ni yozdi; buxorolik Abu Bakr Kalobodiy (vaf. taxm. 990) so‘fiylar sunniy musulmonlar ekanini ko‘rsatish uchun «at-Ta’arruf» — «Tanitish»ni yozdi; nishopurlik Qushayriy 1045-yilda o‘z «Risola»sini yozdi; g‘aznalik Hujviriy esa tasavvuf haqidagi forscha birinchi risola — «Kashf ul-mahjub»ni yozdi. To‘rt muallifning to‘rttasi ham Xuroson va Movarounnahrdan edi.",
         ],
       },
@@ -135,7 +136,7 @@ export const uzFoundation: Record<string, LessonText> = {
     ],
     evidence: {
       kind: "Manoqib va ilk qo‘llanmalar",
-      text: "Ilk zohidlarning sanalari keyingi tazkiralardan olingan va taxminiy. Ibrohim ibn Adham va Abu Hanifa haqidagi hikoya Hujviriydan (Nikolson tarjimasi). Qo‘llanmalar mualliflari va sanalari yaxshi aniqlangan. Termizdagi ruhiy voqea «Qudsiya»ning Atlas qoralama tarjimasidan, bosma 46-bet.",
+      text: "Ilk zohidlarning sanalari keyingi tazkiralardan olingan va taxminiy. Ibrohim ibn Adham va Abu Hanifa haqidagi hikoya Hujviriydan (Nikolson tarjimasi). Qo‘llanmalar mualliflari va sanalari yaxshi aniqlangan. Termizdagi ruhiy voqea «Qudsiya»ning Atlas qoralama tarjimasidan, bosma 46-bet. Termiziyning tarjimai holi — «Budvu sha’ni Abi Abdulloh» — Atlas tomonidan Usmon Yahyo nashr etgan «Xatm ul-avliyo» (Bayrut, 1965) ichidagi arabcha matndan tarjima qilingan, 1–2-bo‘limlar.",
     },
     today:
       "Ibrohim ibn Adham hikoyasi kimni va nega ulug‘lashimizni so‘raydi. Shogirdlar ko‘zida jun to‘n faqirlik edi; Abu Hanifa ko‘zida — ibodat. Shu hafta tashqi ko‘rinishiga qarab mensimaslikka moyil bo‘lgan bir kishini payqang va Abu Hanifa ko‘rgan narsani izlang.",

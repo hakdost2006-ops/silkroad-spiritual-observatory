@@ -144,6 +144,7 @@ export const foundationLessons: Lesson[] = [
         heading: "The masters and the first books",
         paragraphs: [
           "By the ninth century renunciation had become a teaching. In Baghdad, al-Junayd (d. 910) taught a sober path in which the seeker passes away in God and returns to serve Him in the world. In Termez on the Amu Darya, al-Hakim al-Tirmidhi (d. about 910) wrote one of the first theories of the friends of God, the awliyāʾ, and of the inner person. His tomb still stands by the river, and the Qudsiyya records a vision at Termez in which Tirmidhi foretold a meeting in Bukhara twelve years later.",
+          "Tirmidhi also left one of the first autobiographies in Islam, The Beginning of the Affair of Abu Abd Allah. “The beginning of my affair,” he writes, “was that God, blessed be His name, appointed for me my shaykh from the time I reached the age of eight. He set me to learning, taught me and urged me on, in ease and in hardship, until it became my habit and took the place of play in my boyhood.” At about twenty-seven he set out for Mecca: “the door of prayer was opened to me at the Multazam every night before dawn; a true repentance fell upon my heart, and a leaving of all things small and great. I made the pilgrimage, and I came back having found my heart.” Back in Termez, he says, he came to love solitude and would walk among the ruins and old tombs around the town. A Sufi of Transoxiana, in his own words, a thousand years ago.",
           "Then came the handbooks that defined Sufism for everyone after them. Abu Nasr al-Sarraj of Tus wrote the Book of Flashes; Abu Bakr al-Kalabadhi of Bukhara (d. about 990) wrote al-Taʿarruf, ‘Making Known’, to show that the Sufis were orthodox Muslims; al-Qushayri of Nishapur wrote his Epistle in 1045; and Hujwiri of Ghazni wrote the Kashf al-mahjub, the first treatise on Sufism in Persian. All four authors came from Khurasan and Transoxiana.",
         ],
       },
@@ -162,7 +163,7 @@ export const foundationLessons: Lesson[] = [
     ],
     evidence: {
       kind: "Hagiography and early manuals",
-      text: "Dates of the early renunciants come from later biographical collections and are approximate. The story of Ibrahim b. Adham and Abu Hanifa is quoted from Hujwiri (Nicholson's translation). The authors and dates of the manuals are well established. The vision at Tirmidhi's tomb is from the Atlas draft translation of the Qudsiyya, printed p. 46.",
+      text: "Dates of the early renunciants come from later biographical collections and are approximate. The story of Ibrahim b. Adham and Abu Hanifa is quoted from Hujwiri (Nicholson's translation). The authors and dates of the manuals are well established. The vision at Tirmidhi's tomb is from the Atlas draft translation of the Qudsiyya, printed p. 46. Tirmidhi's autobiography, Budūw shaʾn Abī ʿAbd Allāh, is translated by the Atlas from the Arabic printed in ʿUthman Yahya's edition of Khatm al-awliyāʾ (Beirut, 1965), sections 1–2.",
     },
     today:
       "Ibrahim b. Adham's story asks who we honour, and why. In the disciples' eyes the woollen cloak meant poverty; in Abu Hanifa's eyes it meant devotion. This week, notice one person you are inclined to dismiss by appearance, and look for what Abu Hanifa saw.",
