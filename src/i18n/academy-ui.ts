@@ -11,6 +11,10 @@ export const academyUi = {
     nafasTitle: 'Nafas: the foundations of breath',
     nafasText: 'Hūsh dar dam and twelve gentle breath exercises from the Yasawī (Nursafardiyya) and Naqshbandī schools of Central Asia, with a breathing pacer. No breath holds; open to anyone.',
     nafasOpen: 'Open the breath class',
+    womenLabel: 'Free lesson · all doors',
+    womenTitle: 'Women Who Carried the Light',
+    womenText: 'Great women of Islamic history, from Khadīja and Rābiʿa to the Great Lady of Bukhara, Gawhar Shād and the otin-oy, and Muslim women of our own time.',
+    womenOpen: 'Open the lesson',
     brand: "Turaniya",
     metaTitle: "Turaniya — the Sufi Atlas Academy",
     metaDescription:
@@ -111,6 +115,10 @@ export const academyUi = {
     nafasTitle: 'Nafas: nafas amaliyoti asoslari',
     nafasText: 'Hush dar dam va Markaziy Osiyoning yassaviya (Nursafardiyya) va naqshbandiya maktablaridan o‘n ikki yumshoq nafas mashqi, nafas sanagichi bilan. Nafasni ushlab turishsiz; hamma uchun ochiq.',
     nafasOpen: 'Nafas darsini ochish',
+    womenLabel: 'Bepul dars · barcha eshiklar uchun',
+    womenTitle: 'Nurni olib yurgan ayollar',
+    womenText: 'Islom tarixining buyuk ayollari: Xadicha va Robiadan Buxoroning Ulug‘ Xonimi, Gavharshodbegim va otinoyilargacha, hamda zamonamizning musulmon ayollari. Hozircha ingliz tilida.',
+    womenOpen: 'Darsni ochish',
     brand: "Turaniya",
     metaTitle: "Turaniya — Sufi Atlas akademiyasi",
     metaDescription:
@@ -209,6 +217,10 @@ export const academyUi = {
     nafasTitle: 'Нафас: основы дыхания',
     nafasText: 'Хуш дар дам и двенадцать мягких дыхательных упражнений ясавийской (Нурсафардийя) и накшбандийской школ Центральной Азии, с задатчиком ритма. Без задержек дыхания; открыто каждому.',
     nafasOpen: 'Открыть занятие по дыханию',
+    womenLabel: 'Бесплатный урок · для всех дверей',
+    womenTitle: 'Женщины, нёсшие свет',
+    womenText: 'Великие женщины исламской истории: от Хадиджи и Рабии до Великой госпожи Бухары, Гаухаршад и отинои, а также мусульманки нашего времени. Пока на английском языке.',
+    womenOpen: 'Открыть урок',
     brand: "Турания",
     metaTitle: "Турания — академия Суфийского атласа",
     metaDescription:

@@ -30,6 +30,7 @@ import { Route as LocaleSplatRouteImport } from './routes/$locale.$'
 import { Route as LocaleAcademyRouteImport } from './routes/$locale.academy'
 import { Route as AcademyNafasRouteImport } from './routes/academy_.nafas'
 import { Route as AcademyVirdRouteImport } from './routes/academy_.vird'
+import { Route as AcademyWomenRouteImport } from './routes/academy_.women'
 import { Route as EditionsIndexRouteImport } from './routes/editions.index'
 import { Route as EditionsSlugRouteImport } from './routes/editions.$slug'
 import { Route as JournalIndexRouteImport } from './routes/journal.index'
@@ -48,8 +49,11 @@ import { Route as SitesSlugRouteImport } from './routes/sites.$slug'
 import { Route as StudySlugRouteImport } from './routes/study.$slug'
 import { Route as TranslationsIndexRouteImport } from './routes/translations.index'
 import { Route as TranslationsSlugRouteImport } from './routes/translations.$slug'
+import { Route as WomenIndexRouteImport } from './routes/women.index'
+import { Route as WomenBibiSeshanbaRouteImport } from './routes/women.bibi-seshanba'
 import { Route as LocaleAcademyNafasRouteImport } from './routes/$locale.academy_.nafas'
 import { Route as LocaleAcademyVirdRouteImport } from './routes/$locale.academy_.vird'
+import { Route as LocaleAcademyWomenRouteImport } from './routes/$locale.academy_.women'
 import { Route as LocaleEditionsIndexRouteImport } from './routes/$locale.editions.index'
 import { Route as LocaleEditionsSlugRouteImport } from './routes/$locale.editions.$slug'
 import { Route as AcademyCourseSlugRouteImport } from './routes/academy_.$course.$slug'
@@ -164,6 +168,11 @@ const AcademyVirdRoute = AcademyVirdRouteImport.update({
   path: '/academy/vird',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AcademyWomenRoute = AcademyWomenRouteImport.update({
+  id: '/academy_/women',
+  path: '/academy/women',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const EditionsIndexRoute = EditionsIndexRouteImport.update({
   id: '/editions/',
   path: '/editions/',
@@ -254,6 +263,16 @@ const TranslationsSlugRoute = TranslationsSlugRouteImport.update({
   path: '/translations/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WomenIndexRoute = WomenIndexRouteImport.update({
+  id: '/women/',
+  path: '/women/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WomenBibiSeshanbaRoute = WomenBibiSeshanbaRouteImport.update({
+  id: '/women/bibi-seshanba',
+  path: '/women/bibi-seshanba',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LocaleAcademyNafasRoute = LocaleAcademyNafasRouteImport.update({
   id: '/academy_/nafas',
   path: '/academy/nafas',
@@ -262,6 +281,11 @@ const LocaleAcademyNafasRoute = LocaleAcademyNafasRouteImport.update({
 const LocaleAcademyVirdRoute = LocaleAcademyVirdRouteImport.update({
   id: '/academy_/vird',
   path: '/academy/vird',
+  getParentRoute: () => LocaleRoute,
+} as any)
+const LocaleAcademyWomenRoute = LocaleAcademyWomenRouteImport.update({
+  id: '/academy_/women',
+  path: '/academy/women',
   getParentRoute: () => LocaleRoute,
 } as any)
 const LocaleEditionsIndexRoute = LocaleEditionsIndexRouteImport.update({
@@ -326,6 +350,7 @@ export interface FileRoutesByFullPath {
   '/$locale/academy': typeof LocaleAcademyRoute
   '/academy/nafas': typeof AcademyNafasRoute
   '/academy/vird': typeof AcademyVirdRoute
+  '/academy/women': typeof AcademyWomenRoute
   '/editions/$slug': typeof EditionsSlugRoute
   '/journal/$slug': typeof JournalSlugRoute
   '/library/idries-shah': typeof LibraryIdriesShahRoute
@@ -336,6 +361,7 @@ export interface FileRoutesByFullPath {
   '/sites/$slug': typeof SitesSlugRoute
   '/study/$slug': typeof StudySlugRoute
   '/translations/$slug': typeof TranslationsSlugRoute
+  '/women/bibi-seshanba': typeof WomenBibiSeshanbaRoute
   '/$locale/': typeof LocaleIndexRoute
   '/editions/': typeof EditionsIndexRoute
   '/journal/': typeof JournalIndexRoute
@@ -345,8 +371,10 @@ export interface FileRoutesByFullPath {
   '/sciences/': typeof SciencesIndexRoute
   '/sites/': typeof SitesIndexRoute
   '/translations/': typeof TranslationsIndexRoute
+  '/women/': typeof WomenIndexRoute
   '/$locale/academy/nafas': typeof LocaleAcademyNafasRoute
   '/$locale/academy/vird': typeof LocaleAcademyVirdRoute
+  '/$locale/academy/women': typeof LocaleAcademyWomenRoute
   '/$locale/editions/$slug': typeof LocaleEditionsSlugRoute
   '/academy/$course/$slug': typeof AcademyCourseSlugRoute
   '/academy/parsa/$slug': typeof AcademyParsaSlugRoute
@@ -375,6 +403,7 @@ export interface FileRoutesByTo {
   '/$locale/academy': typeof LocaleAcademyRoute
   '/academy/nafas': typeof AcademyNafasRoute
   '/academy/vird': typeof AcademyVirdRoute
+  '/academy/women': typeof AcademyWomenRoute
   '/editions/$slug': typeof EditionsSlugRoute
   '/journal/$slug': typeof JournalSlugRoute
   '/library/idries-shah': typeof LibraryIdriesShahRoute
@@ -385,6 +414,7 @@ export interface FileRoutesByTo {
   '/sites/$slug': typeof SitesSlugRoute
   '/study/$slug': typeof StudySlugRoute
   '/translations/$slug': typeof TranslationsSlugRoute
+  '/women/bibi-seshanba': typeof WomenBibiSeshanbaRoute
   '/$locale': typeof LocaleIndexRoute
   '/editions': typeof EditionsIndexRoute
   '/journal': typeof JournalIndexRoute
@@ -394,8 +424,10 @@ export interface FileRoutesByTo {
   '/sciences': typeof SciencesIndexRoute
   '/sites': typeof SitesIndexRoute
   '/translations': typeof TranslationsIndexRoute
+  '/women': typeof WomenIndexRoute
   '/$locale/academy/nafas': typeof LocaleAcademyNafasRoute
   '/$locale/academy/vird': typeof LocaleAcademyVirdRoute
+  '/$locale/academy/women': typeof LocaleAcademyWomenRoute
   '/$locale/editions/$slug': typeof LocaleEditionsSlugRoute
   '/academy/$course/$slug': typeof AcademyCourseSlugRoute
   '/academy/parsa/$slug': typeof AcademyParsaSlugRoute
@@ -427,6 +459,7 @@ export interface FileRoutesById {
   '/$locale/academy': typeof LocaleAcademyRoute
   '/academy_/nafas': typeof AcademyNafasRoute
   '/academy_/vird': typeof AcademyVirdRoute
+  '/academy_/women': typeof AcademyWomenRoute
   '/editions/$slug': typeof EditionsSlugRoute
   '/journal/$slug': typeof JournalSlugRoute
   '/library/idries-shah': typeof LibraryIdriesShahRoute
@@ -437,6 +470,7 @@ export interface FileRoutesById {
   '/sites/$slug': typeof SitesSlugRoute
   '/study/$slug': typeof StudySlugRoute
   '/translations/$slug': typeof TranslationsSlugRoute
+  '/women/bibi-seshanba': typeof WomenBibiSeshanbaRoute
   '/$locale/': typeof LocaleIndexRoute
   '/editions/': typeof EditionsIndexRoute
   '/journal/': typeof JournalIndexRoute
@@ -446,8 +480,10 @@ export interface FileRoutesById {
   '/sciences/': typeof SciencesIndexRoute
   '/sites/': typeof SitesIndexRoute
   '/translations/': typeof TranslationsIndexRoute
+  '/women/': typeof WomenIndexRoute
   '/$locale/academy_/nafas': typeof LocaleAcademyNafasRoute
   '/$locale/academy_/vird': typeof LocaleAcademyVirdRoute
+  '/$locale/academy_/women': typeof LocaleAcademyWomenRoute
   '/$locale/editions/$slug': typeof LocaleEditionsSlugRoute
   '/academy_/$course/$slug': typeof AcademyCourseSlugRoute
   '/academy_/parsa/$slug': typeof AcademyParsaSlugRoute
@@ -480,6 +516,7 @@ export interface FileRouteTypes {
     | '/$locale/academy'
     | '/academy/nafas'
     | '/academy/vird'
+    | '/academy/women'
     | '/editions/$slug'
     | '/journal/$slug'
     | '/library/idries-shah'
@@ -490,6 +527,7 @@ export interface FileRouteTypes {
     | '/sites/$slug'
     | '/study/$slug'
     | '/translations/$slug'
+    | '/women/bibi-seshanba'
     | '/$locale/'
     | '/editions/'
     | '/journal/'
@@ -499,8 +537,10 @@ export interface FileRouteTypes {
     | '/sciences/'
     | '/sites/'
     | '/translations/'
+    | '/women/'
     | '/$locale/academy/nafas'
     | '/$locale/academy/vird'
+    | '/$locale/academy/women'
     | '/$locale/editions/$slug'
     | '/academy/$course/$slug'
     | '/academy/parsa/$slug'
@@ -529,6 +569,7 @@ export interface FileRouteTypes {
     | '/$locale/academy'
     | '/academy/nafas'
     | '/academy/vird'
+    | '/academy/women'
     | '/editions/$slug'
     | '/journal/$slug'
     | '/library/idries-shah'
@@ -539,6 +580,7 @@ export interface FileRouteTypes {
     | '/sites/$slug'
     | '/study/$slug'
     | '/translations/$slug'
+    | '/women/bibi-seshanba'
     | '/$locale'
     | '/editions'
     | '/journal'
@@ -548,8 +590,10 @@ export interface FileRouteTypes {
     | '/sciences'
     | '/sites'
     | '/translations'
+    | '/women'
     | '/$locale/academy/nafas'
     | '/$locale/academy/vird'
+    | '/$locale/academy/women'
     | '/$locale/editions/$slug'
     | '/academy/$course/$slug'
     | '/academy/parsa/$slug'
@@ -580,6 +624,7 @@ export interface FileRouteTypes {
     | '/$locale/academy'
     | '/academy_/nafas'
     | '/academy_/vird'
+    | '/academy_/women'
     | '/editions/$slug'
     | '/journal/$slug'
     | '/library/idries-shah'
@@ -590,6 +635,7 @@ export interface FileRouteTypes {
     | '/sites/$slug'
     | '/study/$slug'
     | '/translations/$slug'
+    | '/women/bibi-seshanba'
     | '/$locale/'
     | '/editions/'
     | '/journal/'
@@ -599,8 +645,10 @@ export interface FileRouteTypes {
     | '/sciences/'
     | '/sites/'
     | '/translations/'
+    | '/women/'
     | '/$locale/academy_/nafas'
     | '/$locale/academy_/vird'
+    | '/$locale/academy_/women'
     | '/$locale/editions/$slug'
     | '/academy_/$course/$slug'
     | '/academy_/parsa/$slug'
@@ -630,6 +678,7 @@ export interface RootRouteChildren {
   TimelineRoute: typeof TimelineRoute
   AcademyNafasRoute: typeof AcademyNafasRoute
   AcademyVirdRoute: typeof AcademyVirdRoute
+  AcademyWomenRoute: typeof AcademyWomenRoute
   EditionsSlugRoute: typeof EditionsSlugRoute
   JournalSlugRoute: typeof JournalSlugRoute
   LineageNaqshbandiyyaRoute: typeof LineageNaqshbandiyyaRoute
@@ -638,6 +687,7 @@ export interface RootRouteChildren {
   SaintsSlugRoute: typeof SaintsSlugRoute
   StudySlugRoute: typeof StudySlugRoute
   TranslationsSlugRoute: typeof TranslationsSlugRoute
+  WomenBibiSeshanbaRoute: typeof WomenBibiSeshanbaRoute
   EditionsIndexRoute: typeof EditionsIndexRoute
   JournalIndexRoute: typeof JournalIndexRoute
   MastersIndexRoute: typeof MastersIndexRoute
@@ -645,6 +695,7 @@ export interface RootRouteChildren {
   SaintsIndexRoute: typeof SaintsIndexRoute
   SciencesIndexRoute: typeof SciencesIndexRoute
   TranslationsIndexRoute: typeof TranslationsIndexRoute
+  WomenIndexRoute: typeof WomenIndexRoute
   AcademyCourseSlugRoute: typeof AcademyCourseSlugRoute
   AcademyParsaSlugRoute: typeof AcademyParsaSlugRoute
   SciencesLettersSlugRoute: typeof SciencesLettersSlugRoute
@@ -800,6 +851,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AcademyVirdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/academy_/women': {
+      id: '/academy_/women'
+      path: '/academy/women'
+      fullPath: '/academy/women'
+      preLoaderRoute: typeof AcademyWomenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/editions/': {
       id: '/editions/'
       path: '/editions'
@@ -926,6 +984,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslationsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/women/': {
+      id: '/women/'
+      path: '/women'
+      fullPath: '/women/'
+      preLoaderRoute: typeof WomenIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/women/bibi-seshanba': {
+      id: '/women/bibi-seshanba'
+      path: '/women/bibi-seshanba'
+      fullPath: '/women/bibi-seshanba'
+      preLoaderRoute: typeof WomenBibiSeshanbaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/$locale/academy_/nafas': {
       id: '/$locale/academy_/nafas'
       path: '/academy/nafas'
@@ -938,6 +1010,13 @@ declare module '@tanstack/react-router' {
       path: '/academy/vird'
       fullPath: '/$locale/academy/vird'
       preLoaderRoute: typeof LocaleAcademyVirdRouteImport
+      parentRoute: typeof LocaleRoute
+    }
+    '/$locale/academy_/women': {
+      id: '/$locale/academy_/women'
+      path: '/academy/women'
+      fullPath: '/$locale/academy/women'
+      preLoaderRoute: typeof LocaleAcademyWomenRouteImport
       parentRoute: typeof LocaleRoute
     }
     '/$locale/editions/': {
@@ -1005,6 +1084,7 @@ interface LocaleRouteChildren {
   LocaleIndexRoute: typeof LocaleIndexRoute
   LocaleAcademyNafasRoute: typeof LocaleAcademyNafasRoute
   LocaleAcademyVirdRoute: typeof LocaleAcademyVirdRoute
+  LocaleAcademyWomenRoute: typeof LocaleAcademyWomenRoute
   LocaleEditionsSlugRoute: typeof LocaleEditionsSlugRoute
   LocaleEditionsIndexRoute: typeof LocaleEditionsIndexRoute
   LocaleAcademyCourseSlugRoute: typeof LocaleAcademyCourseSlugRoute
@@ -1017,6 +1097,7 @@ const LocaleRouteChildren: LocaleRouteChildren = {
   LocaleIndexRoute: LocaleIndexRoute,
   LocaleAcademyNafasRoute: LocaleAcademyNafasRoute,
   LocaleAcademyVirdRoute: LocaleAcademyVirdRoute,
+  LocaleAcademyWomenRoute: LocaleAcademyWomenRoute,
   LocaleEditionsSlugRoute: LocaleEditionsSlugRoute,
   LocaleEditionsIndexRoute: LocaleEditionsIndexRoute,
   LocaleAcademyCourseSlugRoute: LocaleAcademyCourseSlugRoute,
@@ -1068,6 +1149,7 @@ const rootRouteChildren: RootRouteChildren = {
   TimelineRoute: TimelineRoute,
   AcademyNafasRoute: AcademyNafasRoute,
   AcademyVirdRoute: AcademyVirdRoute,
+  AcademyWomenRoute: AcademyWomenRoute,
   EditionsSlugRoute: EditionsSlugRoute,
   JournalSlugRoute: JournalSlugRoute,
   LineageNaqshbandiyyaRoute: LineageNaqshbandiyyaRoute,
@@ -1076,6 +1158,7 @@ const rootRouteChildren: RootRouteChildren = {
   SaintsSlugRoute: SaintsSlugRoute,
   StudySlugRoute: StudySlugRoute,
   TranslationsSlugRoute: TranslationsSlugRoute,
+  WomenBibiSeshanbaRoute: WomenBibiSeshanbaRoute,
   EditionsIndexRoute: EditionsIndexRoute,
   JournalIndexRoute: JournalIndexRoute,
   MastersIndexRoute: MastersIndexRoute,
@@ -1083,6 +1166,7 @@ const rootRouteChildren: RootRouteChildren = {
   SaintsIndexRoute: SaintsIndexRoute,
   SciencesIndexRoute: SciencesIndexRoute,
   TranslationsIndexRoute: TranslationsIndexRoute,
+  WomenIndexRoute: WomenIndexRoute,
   AcademyCourseSlugRoute: AcademyCourseSlugRoute,
   AcademyParsaSlugRoute: AcademyParsaSlugRoute,
   SciencesLettersSlugRoute: SciencesLettersSlugRoute,

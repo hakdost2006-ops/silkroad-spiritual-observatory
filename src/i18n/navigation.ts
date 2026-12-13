@@ -55,6 +55,11 @@ export const navigationCopy: Record<
             description: "Navoi's friends of God, with the evidence for each claim",
             href: "/saints",
           },
+          {
+            label: "Women of the Path",
+            description: "Women in Sufism, from Rābiʿa to the otin-oy",
+            href: "/women",
+          },
         ],
       },
       {
