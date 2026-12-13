@@ -330,6 +330,17 @@ export function TuraniyaPage({ locale }: { locale: Locale }) {
               {ui.womenOpen} <ArrowRight className="h-4 w-4" />
             </AcademyLink>
           </div>
+          <div className="mt-6 border border-gold/40 bg-card p-6">
+            <FieldLabel>{ui.wealthLabel}</FieldLabel>
+            <h3 className="font-serif text-3xl text-lapis-deep">{ui.wealthTitle}</h3>
+            <p className="mt-3 max-w-3xl text-stone">{ui.wealthText}</p>
+            <AcademyLink
+              href={localeHref("/academy/work-and-wealth", locale)}
+              className="mt-4 inline-flex items-center gap-2 text-lapis-deep hover:text-ruby"
+            >
+              {ui.wealthOpen} <ArrowRight className="h-4 w-4" />
+            </AcademyLink>
+          </div>
           <p className="mt-8 max-w-3xl text-sm leading-relaxed text-stone">{ui.namesNote}</p>
         </div>
       </section>

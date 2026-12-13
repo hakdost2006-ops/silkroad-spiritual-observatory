@@ -10,6 +10,7 @@ import { lettersLessons } from "./letters-course";
 import { hojaLessons } from "./hoja-course";
 import { foundationLessons } from "./foundation-course";
 import { parsaLessons } from "./parsa-lessons";
+import { workWealthLessons } from "./work-and-wealth";
 import { libraryWorks } from "./atlas-library";
 import { nasoyimSaints } from "./nasoyim-saints";
 
@@ -23,6 +24,7 @@ const staticEnglishPaths = [
   "/academy/vird",
   "/academy/nafas",
   "/academy/women",
+  "/academy/work-and-wealth",
   "/editions",
   "/golden-sufi-center",
   "/journal",
@@ -57,6 +59,7 @@ const dynamicEnglishPaths = [
     (lesson) => `/academy/${lesson.course}/${lesson.slug}`,
   ),
   ...parsaLessons.map((lesson) => `/academy/parsa/${lesson.slug}`),
+  ...workWealthLessons.map((lesson) => `/academy/work-and-wealth/${lesson.slug}`),
   ...libraryWorks.map((work) => `/editions/${work.slug}`),
   ...nasoyimSaints.map((saint) => `/saints/${saint.slug}`),
 ];
