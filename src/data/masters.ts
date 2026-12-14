@@ -153,7 +153,7 @@ export const masters: Master[] = [
     evidence:
       "His place in the four-successor list and the Mirʾāt al-qulūb tradition are well represented in later Yassavi sources. Dates, authorship layers, and tomb identification remain unresolved.",
     impact:
-      "A crucial early textual memory of the Yassaviya, carrying its teaching from oral companionship into a prose archive of the heart.",
+      "A crucial early textual memory of the Turkic shaykhs (later the Yassaviya), carrying its teaching from oral companionship into a prose archive of the heart.",
     sources:
       "Ahmet T. Karamustafa, survey of early Yassavi sources; Nadirhan Hasan, manuscript studies; TDV İslâm Ansiklopedisi, ‘Yeseviyye’.",
   },

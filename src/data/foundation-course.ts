@@ -151,7 +151,7 @@ export const foundationLessons: Lesson[] = [
       {
         heading: "From teachers to orders",
         paragraphs: [
-          "Until the twelfth century a Sufi had teachers, not an order. Then masters began to found lasting lines of transmission, each with its own name, rule and practice: the ṭarīqas. Yusuf Hamadani (d. 1140), who taught in Marv and Bukhara, stands at that turning point. From his disciples came the Khwajagan of Bukhara, later called the Naqshbandiyya, and the Yassaviya of Turkestan. A little later Najm al-Din Kubra founded the Kubrawiyya in Khwarazm. Part II of this course follows these three.",
+          "Until the twelfth century a Sufi had teachers, not an order. Then masters began to found lasting lines of transmission, each with its own name, rule and practice: the ṭarīqas. Yusuf Hamadani (d. 1140), who taught in Marv and Bukhara, stands at that turning point. From his disciples came the Khwajagan of Bukhara, later called the Naqshbandiyya, and the Turkic shaykhs of Turkestan, later called the Yassaviya. A little later Najm al-Din Kubra founded the Kubrawiyya in Khwarazm. Part II of this course follows these three.",
         ],
       },
     ],

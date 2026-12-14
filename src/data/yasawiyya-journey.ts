@@ -55,9 +55,10 @@ export const yasawiyyaJourney: YasawiyyaJourneyChapter[] = [
     register: "Historical record",
     title: "Where the steppe met the oasis",
     opening:
-      "The Yassaviya begins in a borderland: not at the edge of Islamic civilization, but at one of the places where its languages, peoples, and forms of life were being remade.",
+      "The story of the Turkic shaykhs, the circle later called the Yassaviya, begins in a borderland: not at the edge of Islamic civilization, but at one of the places where its languages, peoples, and forms of life were being remade.",
     paragraphs: [
       "Ahmad Yassavi is securely associated with Yasi, the city now called Turkistan, and with a Turkic devotional inheritance carried under his name. Sayram, Yasi, Otrar, and the roads toward Khwarazm formed a world of caravan towns, cultivated oases, mobile communities, scholars, craftsmen, and reciters. Yassavi's importance lies partly in this meeting of worlds. Religious formation could be heard in a Turkic poetic voice and remembered beyond the classroom.",
+      "A word on names: sources before the sixteenth century, Navoi among them, do not yet speak of a 'Yassaviya'. They call Yassavi's heirs the mashāʾikh-i turk, the Turkic shaykhs, and bind them together by descent from Yassavi and his first successors rather than by one chain of initiation. The Atlas follows them, keeping the name Yassaviya for the order as it was described from the sixteenth century on.",
       "The outline of his life is much thinner than the life preserved in devotion. His death is conventionally placed in 562/1166-67. Precise birth dates, childhood episodes, journeys, and the order of his teachers come chiefly from later sources. A responsible biography does not discard those accounts; it lets readers see what kind of witness each one is.",
     ],
     boundary:
@@ -198,7 +199,7 @@ export const yasawiyyaJourney: YasawiyyaJourneyChapter[] = [
     opening:
       "The later Yassaviya is easiest to misunderstand when it is imagined as a modern organization with one headquarters, one archive, and one uncontested chain.",
     paragraphs: [
-      "In the Timurid era, Yassavi shaykhs could bind entire mobile or settled communities through affiliation, sacred genealogy, patronage, recitation, and shrine networks. Family houses, travelling teachers, local lodges, poetic memory, and regional alliances could preserve the inheritance differently. The result was a social field rather than one permanent administrative machine.",
+      "In the Timurid era, the Turkic shaykhs of Yassavi's line could bind entire mobile or settled communities through affiliation, sacred genealogy, patronage, recitation, and shrine networks. Family houses, travelling teachers, local lodges, poetic memory, and regional alliances could preserve the inheritance differently. The result was a social field rather than one permanent administrative machine.",
       "This also clarifies the relationship with the Khwajagan and later Naqshbandiyya. The traditions interacted, competed, shared figures in retrospective lineage, and sometimes absorbed one another's memory. Later Naqshbandi narratives could subsume Yassavi figures; Yassavi communities could engage Naqshbandi teachers. Relation does not equal identity, and influence does not automatically establish institutional descent.",
     ],
     boundary:

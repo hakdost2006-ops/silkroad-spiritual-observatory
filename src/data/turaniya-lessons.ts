@@ -189,7 +189,7 @@ export const lessons: Lesson[] = [
       source:
         "Yusuf al-Hamadani, quoted by Muhammad Parsa, The Decisive Discourse (Faṣl al-khiṭāb), printed page 7, unit P007-R10A. Sufi Atlas research translation.",
       note:
-        "Hamadani is the right place to begin: two of the great Central Asian lines, the Khwajagan and the Yassaviya, trace themselves to him.",
+        "Hamadani is the right place to begin: two of the great Central Asian lines, the Khwajagan and the Turkic shaykhs of Yassavi (later the Yassaviya), trace themselves to him.",
     },
     reading: [
       {
