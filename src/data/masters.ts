@@ -551,7 +551,7 @@ export const masters: Master[] = [
   {
     slug: "sayf-al-din-bakharzi",
     name: "Sayf al-Dīn Bākharzī",
-    dates: "1190 – 1261 CE",
+    dates: "1190 – 1260/61 CE",
     region: "Bukhara",
     order: "kubrawiyya",
     teachers: ["najm-al-din-kubra"],

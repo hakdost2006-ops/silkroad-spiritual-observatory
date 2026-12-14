@@ -80,7 +80,7 @@ export const library: LibraryItem[] = [
     format: "PDF",
     topic: "Poetry",
     description:
-      "The wisdom-poems of Khwāja Aḥmad Yassavi, foundational monument of Turkic Sufi literature.",
+      "The wisdom-poems attributed to Khwāja Aḥmad Yassavi, foundational monument of Turkic Sufi literature (the surviving manuscripts are centuries later than Yassavi).",
     tags: ["hikma", "poetry", "turkic"],
     source: "Kazakh critical editions; UNESCO memory-of-the-world project.",
   },

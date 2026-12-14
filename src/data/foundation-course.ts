@@ -195,7 +195,7 @@ export const foundationLessons: Lesson[] = [
         prompt: "Who stands at the turning point from teachers to orders in Central Asia?",
         options: ["Yusuf Hamadani", "al-Biruni", "Rabiʿa of Basra", "Ibn Sina"],
         answer: 0,
-        explanation: "From Hamadani's disciples came the Khwajagan of Bukhara and the Yassaviya.",
+        explanation: "Both the Khwajagan of Bukhara and the Yassavi tradition remember Hamadani as the teacher of their founders.",
       },
     ],
     further: [

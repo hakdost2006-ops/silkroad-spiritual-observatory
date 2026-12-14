@@ -169,9 +169,9 @@ export const libraryWorks: LibraryWork[] = [
       ru: "Наставление основателя пути Ходжаган своему сыну: тайный зикр, права Бога, Пророка и шейхов, дозволенный кусок, уединение, бедность и удалённость от искателей мирского.",
     },
     why: {
-      en: "It is the one text attributed to Ghijduvānī himself, the master from whom the Khwājagān trace the silent dhikr. This translation is made directly from a manuscript.",
-      uz: "Bu Xojagon xufiya zikrni undan boshlagan G‘ijduvoniyning o‘ziga nisbat berilgan yagona matn. Tarjima to‘g‘ridan-to‘g‘ri qo‘lyozmadan qilingan.",
-      ru: "Это единственный текст, приписываемый самому Гиждувани — мастеру, от которого Ходжаган ведут тайный зикр. Перевод сделан прямо с рукописи.",
+      en: "It is the best-known of the few short works attributed to Ghijduvānī, the master from whom the Khwājagān trace the silent dhikr; by the early 16th century it was being commented on in Bukhara. This translation is made directly from a manuscript.",
+      uz: "Bu Xojagon xufiya zikrni undan boshlagan G‘ijduvoniyga nisbat berilgan bir necha qisqa asarning eng mashhuri; XVI asr boshida Buxoroda unga sharh yozilgan. Tarjima to‘g‘ridan-to‘g‘ri qo‘lyozmadan qilingan.",
+      ru: "Это самое известное из немногих коротких сочинений, приписываемых Гиждувани — мастеру, от которого Ходжаган ведут тайный зикр; уже в начале XVI века в Бухаре на него писали комментарий. Перевод сделан прямо с рукописи.",
     },
     source: "Manuscript, Library of the Islamic Consultative Assembly, Tehran, no. 17920",
     extent: "Complete: all 29 written pages, read from the photographs",

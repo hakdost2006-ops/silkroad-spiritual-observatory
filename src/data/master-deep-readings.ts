@@ -124,7 +124,7 @@ export const masterDeepReadings: Record<string, MasterDeepReading> = {
     textsAndSayings:
       "Most of the master’s teaching survives through early disciples and hagiographers rather than through a single authored treatise. The great sayings of the path therefore carry both spiritual force and literary mediation; they should be read with reverence and with attention to their transmitters.",
     afterlife:
-      "Qasr-i Arifan became a principal shrine of the Naqshbandi world, where regional pilgrimage, political patronage, and personal devotion have met for centuries. His name later gave an immense transregional tradition its most familiar identity.",
+      "Qasr-i Arifan grew from a local shrine into a principal shrine of the Naqshbandi world, above all after Shibanid patronage in the 1530s–1540s; there regional pilgrimage, political patronage, and personal devotion have met ever since. His name later gave an immense transregional tradition its most familiar identity.",
   },
   "khwaja-ahrar": {
     lifeInPlace:
