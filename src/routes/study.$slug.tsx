@@ -20,14 +20,14 @@ export const Route = createFileRoute("/study/$slug")({
       {
         title:
           params.slug === "ahmad-yasawi"
-            ? "Aḥmad Yasawī: The Voice of the Hikmets — Sufi Atlas"
+            ? "Aḥmad Yassavi: The Voice of the Hikmets — Sufi Atlas"
             : "Najm al-Dīn Kubrā: The Master of Inner Light — Sufi Atlas",
       },
       {
         name: "description",
         content:
           params.slug === "ahmad-yasawi"
-            ? "A source-led study of Aḥmad Yasawī, the Dīwān-i Hikmat, Turkic Sufi poetry, Yasawi practice, textual layering, and the pilgrimage landscape of Turkistan."
+            ? "A source-led study of Aḥmad Yassavi, the Dīwān-i Hikmat, Turkic Sufi poetry, Yassavi practice, textual layering, and the pilgrimage landscape of Turkistan."
             : "A source-led study of Najm al-Dīn Kubrā, his writings, the Ten Principles, inner light, Divine Names, and the Kubrawi path.",
       },
     ],
@@ -48,9 +48,9 @@ function YasawiStudyPage() {
   return (
     <div>
       <PageHeader
-        eyebrow="Long-form study · Yasawiyya"
-        title="Aḥmad Yasawī: The Voice of the Hikmets"
-        intro="A source-led study of Yasawi's Turkic wisdom poetry, the layered Dīwān-i Hikmat, dhikr, faqr, pilgrimage, and the living memory of Turkistan."
+        eyebrow="Long-form study · Yassaviya"
+        title="Aḥmad Yassavi: The Voice of the Hikmets"
+        intro="A source-led study of Yassavi's Turkic wisdom poetry, the layered Dīwān-i Hikmat, dhikr, faqr, pilgrimage, and the living memory of Turkistan."
       />
 
       <section className="border-b border-gold/25 bg-parchment">
@@ -60,7 +60,7 @@ function YasawiStudyPage() {
             params={{ slug: "ahmad-yasawi" }}
             className="inline-flex items-center gap-2 border-b border-gold/50 pb-1 text-sm text-lapis-deep hover:text-gold"
           >
-            <ArrowLeft className="h-4 w-4" /> Yasawi's master profile
+            <ArrowLeft className="h-4 w-4" /> Yassavi's master profile
           </Link>
           <div className="flex items-center gap-2 text-xs text-stone">
             <BookOpen className="h-4 w-4 text-gold" /> Historical Turkic witness · Uzbek and Russian
@@ -87,11 +87,11 @@ function YasawiStudyPage() {
             <figure>
               <img
                 src={yasawiMausoleumImage}
-                alt="Mausoleum of Khoja Ahmed Yasawi in Turkistan, Kazakhstan"
+                alt="Mausoleum of Khoja Ahmed Yassavi in Turkistan, Kazakhstan"
                 className="h-full min-h-[24rem] w-full object-cover object-center"
               />
               <figcaption className="mt-3 text-xs leading-relaxed text-stone">
-                Mausoleum of Khoja Ahmed Yasawi, Turkistan. Petar Milošević / Wikimedia Commons,{" "}
+                Mausoleum of Khoja Ahmed Yassavi, Turkistan. Petar Milošević / Wikimedia Commons,{" "}
                 <a
                   href="https://commons.wikimedia.org/wiki/File:Mausoleum_of_Khoja_Ahmed_Yasawi_in_Hazrat-e_Turkestan,_Kazakhstan.jpg"
                   target="_blank"
@@ -153,7 +153,7 @@ function YasawiStudyPage() {
               </h2>
               <p className="mt-5 leading-relaxed text-stone">
                 This photograph records a later Chagatai-language Hikmet in a modern exhibition. It
-                is a doorway into the corpus, not a claim to possess Yasawi's own handwriting. The
+                is a doorway into the corpus, not a claim to possess Yassavi's own handwriting. The
                 Atlas names the printed or manuscript witness behind each future translation because
                 the Dīwān survived through copying, recitation, editing, and later circulation.
               </p>
@@ -223,7 +223,7 @@ function YasawiStudyPage() {
               Sources and editorial practice
             </h2>
             <p className="mt-5 max-w-4xl text-lg leading-relaxed text-stone">
-              This is the foundation for a witness-aware Yasawi library. The public study uses
+              This is the foundation for a witness-aware Yassavi library. The public study uses
               verifiable historical, scholarly, and institutional material. The developing Uzbek,
               Russian, and English reader remains an editorial project until every poem has a named
               source witness and its publication rights are clear.
@@ -298,7 +298,7 @@ function HikmetWitnessPanel() {
         <article className="bg-card p-5">
           <div className="text-[10px] tracking-[0.2em] text-gold">02 · Attribution</div>
           <p className="mt-3 text-sm leading-relaxed text-stone">
-            Mark poems as early Yasawi tradition, later Yasawi circulation, or uncertain attribution
+            Mark poems as early Yassavi tradition, later Yassavi circulation, or uncertain attribution
             rather than hiding the question.
           </p>
         </article>

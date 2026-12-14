@@ -165,7 +165,7 @@ export const nursafardiyyaTeachers: NursafardiyyaTeacher[] = [
     imageCaption:
       "Mausoleum of Khoja Ahmad Yassaviy in Turkistan, used as a verified heritage image rather than a speculative portrait.",
     sourceNote:
-      "Qatron: Sufiy School of Perfection, 2007; Mausoleum of Khoja Ahmed Yasawi reference image via Wikimedia.",
+      "Qatron: Sufiy School of Perfection, 2007; Mausoleum of Khoja Ahmed Yassavi reference image via Wikimedia.",
   },
   {
     name: "Safarboy Kushkarov",
@@ -517,10 +517,10 @@ export const nursafardiyyaArchive: LibraryItem[] = [
 export const silsilaNodes: SilsilaNode[] = [
   {
     id: "ahmad-yasawi",
-    name: "Ahmad Yasawi",
+    name: "Ahmad Yassavi",
     dates: "d. 1166 (traditional)",
     place: "Yasi / Turkistan",
-    order: "Yasaviyya",
+    order: "Yassaviya",
     x: 36,
     y: 30,
     note: "Founder of the Turkic Sufi poetic and communal dhikr current.",
@@ -533,7 +533,7 @@ export const silsilaNodes: SilsilaNode[] = [
     order: "Khwajagan seed",
     x: 18,
     y: 52,
-    note: "A bridge master whose students shaped the Yasaviyya and Khwajagan-Naqshbandi streams.",
+    note: "A bridge master whose students shaped the Yassaviya and Khwajagan-Naqshbandi streams.",
   },
   {
     id: "ghujdawani",

@@ -34,8 +34,8 @@ export type Master = {
 export const masters: Master[] = [
   {
     slug: "ahmad-yasawi",
-    name: "Aḥmad Yasawī",
-    variants: ["Khwāja Aḥmad Yasawī", "Hazrat Sultan"],
+    name: "Aḥmad Yassavi",
+    variants: ["Khwāja Aḥmad Yassavi", "Hazrat Sultan"],
     dates: "d. 1166 CE (traditional chronology)",
     region: "Sayram, Yesi (Turkistan), Bukhara",
     order: "yasaviyya",
@@ -49,23 +49,23 @@ export const masters: Master[] = [
     works: ["Dīwān-i Ḥikmat"],
     shrine: "turkistan",
     biography: [
-      "Aḥmad Yasawī is remembered as a formative teacher of Turkic Sufism. Later tradition places his early life in Sayram and his mature teaching in Yasi, now Turkistan, on the caravan and steppe routes of southern Kazakhstan.",
+      "Aḥmad Yassavi is remembered as a formative teacher of Turkic Sufism. Later tradition places his early life in Sayram and his mature teaching in Yasi, now Turkistan, on the caravan and steppe routes of southern Kazakhstan.",
       "His name is inseparable from the Dīwān-i Ḥikmat, a corpus of Turkic wisdom poems whose textual history is complex and whose surviving manuscripts are later. The poems made devotional language and ethical instruction available beyond Persian- and Arabic-reading scholarly circles.",
     ],
     contributions: [
       "Gave Turkic mystical poetry an enduring devotional authority.",
-      "Became the central remembered master of the Yasawiyya tradition.",
+      "Became the central remembered master of the Yassaviya tradition.",
       "Made Yasi/Turkistan a major pilgrimage landscape for the Turkic Muslim world.",
     ],
     tomb: {
-      name: "Mausoleum of Khoja Ahmed Yasawi",
+      name: "Mausoleum of Khoja Ahmed Yassavi",
       location: "Turkistan (historical Yasi), Turkistan Region, Kazakhstan",
       geography:
         "Southern Kazakh steppe, at the meeting point of oasis, caravan, and nomadic routes.",
     },
     image: {
       src: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Mausoleum_of_Khoja_Ahmed_Yasawi_in_Hazrat-e_Turkestan%2C_Kazakhstan.jpg",
-      alt: "Mausoleum of Khoja Ahmed Yasawi in Turkistan",
+      alt: "Mausoleum of Khoja Ahmed Yassavi in Turkistan",
       credit: "Petar Milošević / Wikimedia Commons",
       sourceUrl:
         "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Khoja_Ahmed_Yasawi_in_Hazrat-e_Turkestan,_Kazakhstan.jpg",
@@ -74,9 +74,9 @@ export const masters: Master[] = [
     evidence:
       "The shrine and broad cultural influence are securely documented; early-life details, dates, and the Arslan Bāb connection combine historical evidence with later devotional tradition.",
     impact:
-      "Foundational Turkic Sufi figure and the central master of the Yasawiyya tradition. His shrine at Yasi, rebuilt by Amīr Timūr, is a pilgrimage centre for the Turkic world.",
+      "Foundational Turkic Sufi figure and the central master of the Yassaviya tradition. His shrine at Yasi, rebuilt by Amīr Timūr, is a pilgrimage centre for the Turkic world.",
     sources:
-      "UNESCO, Mausoleum of Khoja Ahmed Yasawi; Yasawiyya manuscript traditions; modern scholarship on Turkic Sufism.",
+      "UNESCO, Mausoleum of Khoja Ahmed Yassavi; Yassaviya manuscript traditions; modern scholarship on Turkic Sufism.",
   },
   {
     slug: "arslan-baba",
@@ -88,17 +88,17 @@ export const masters: Master[] = [
     students: ["ahmad-yasawi"],
     teachings: [
       "Sacred trust expressed through service",
-      "Prophetic inheritance in Yasawi devotional memory",
+      "Prophetic inheritance in Yassavi devotional memory",
       "Formation of the young seeker through companionship",
     ],
     works: ["No securely established independent corpus"],
     biography: [
-      "Arslan Baba stands at the threshold of Aḥmad Yasawī's sacred biography. In the best-known devotional account, he carries a trust associated with the Prophet and transmits it to the young Yasawī. This story does not function like a modern dated biography: it expresses how Yasawi communities understood blessing, fidelity, and the passage of spiritual responsibility across generations.",
-      "His remembered landscape lies near Otrar, one of the great meeting places of oasis and steppe. The mausoleum identified with him became an enduring station of pilgrimage, often visited before the shrine of Yasawī at Turkistan. The ritual geography is historically real even where the earliest layers of the master's life remain beyond documentary recovery.",
+      "Arslan Baba stands at the threshold of Aḥmad Yassavi's sacred biography. In the best-known devotional account, he carries a trust associated with the Prophet and transmits it to the young Yassavi. This story does not function like a modern dated biography: it expresses how Yassavi communities understood blessing, fidelity, and the passage of spiritual responsibility across generations.",
+      "His remembered landscape lies near Otrar, one of the great meeting places of oasis and steppe. The mausoleum identified with him became an enduring station of pilgrimage, often visited before the shrine of Yassavi at Turkistan. The ritual geography is historically real even where the earliest layers of the master's life remain beyond documentary recovery.",
     ],
     contributions: [
-      "Embodies the intimate, hagiographical beginning of Yasawi formation.",
-      "Links the Yasawi story to Otrar's sacred and caravan geography.",
+      "Embodies the intimate, hagiographical beginning of Yassavi formation.",
+      "Links the Yassavi story to Otrar's sacred and caravan geography.",
       "Anchors a pilgrimage relationship between the Arystan Bab mausoleum and Turkistan.",
     ],
     tomb: {
@@ -115,11 +115,11 @@ export const masters: Master[] = [
       license: "CC0 1.0",
     },
     evidence:
-      "The mausoleum and living pilgrimage tradition are well documented. Arslan Baba's role as Yasawi's first teacher belongs primarily to later hagiographical memory and cannot be reconstructed as a contemporary teacher record.",
+      "The mausoleum and living pilgrimage tradition are well documented. Arslan Baba's role as Yassavi's first teacher belongs primarily to later hagiographical memory and cannot be reconstructed as a contemporary teacher record.",
     impact:
-      "A foundational figure of Yasawi sacred memory whose shrine binds the Otrar oasis to the pilgrimage landscape of Turkistan.",
+      "A foundational figure of Yassavi sacred memory whose shrine binds the Otrar oasis to the pilgrimage landscape of Turkistan.",
     sources:
-      "Yasawi hagiographical traditions; TDV İslâm Ansiklopedisi, ‘Yeseviyye’; Wikimedia Commons documentation for the Arystan Bab Mausoleum.",
+      "Yassavi hagiographical traditions; TDV İslâm Ansiklopedisi, ‘Yeseviyye’; Wikimedia Commons documentation for the Arystan Bab Mausoleum.",
   },
   {
     slug: "sufi-muhammad-danishmand",
@@ -131,18 +131,18 @@ export const masters: Master[] = [
     teachers: ["ahmad-yasawi"],
     teachings: [
       "The heart as the field of spiritual knowledge",
-      "Yasawi formation transmitted through prose instruction",
+      "Yassavi formation transmitted through prose instruction",
       "Companionship, remembrance, and ethical discipline",
     ],
     works: ["Mirʾāt al-qulūb (Mirror of Hearts), attributed"],
     biography: [
-      "Later Yasawi sources remember Ṣūfī Muḥammad Dānishmand among the four principal successors of Aḥmad Yasawī. His importance is textual as well as genealogical: the Mirʾāt al-qulūb attributed to his circle preserves an early prose vocabulary through which the tradition explained the heart, the path, and the responsibilities of discipleship.",
+      "Later Yassavi sources remember Ṣūfī Muḥammad Dānishmand among the four principal successors of Aḥmad Yassavi. His importance is textual as well as genealogical: the Mirʾāt al-qulūb attributed to his circle preserves an early prose vocabulary through which the tradition explained the heart, the path, and the responsibilities of discipleship.",
       "The surviving manuscripts are later than the people they describe, and the work's redaction history still requires direct collation. Dānishmand should therefore be approached as the centre of an early teaching memory rather than as the author of a modern critical edition whose every line can be securely dated to him.",
     ],
     contributions: [
-      "Represents the prose-teaching road among the remembered Yasawi successors.",
+      "Represents the prose-teaching road among the remembered Yassavi successors.",
       "Anchors the Mirʾāt al-qulūb tradition and its language of the heart.",
-      "Connects early Yasawi memory to later manuscript communities in Central Asia.",
+      "Connects early Yassavi memory to later manuscript communities in Central Asia.",
     ],
     tomb: {
       name: "Tomb tradition unresolved",
@@ -151,11 +151,11 @@ export const masters: Master[] = [
         "The middle Syr Darya corridor between Otrar, Sayram, and Turkistan; an exact, independently verified burial site has not yet been established for the Atlas.",
     },
     evidence:
-      "His place in the four-successor list and the Mirʾāt al-qulūb tradition are well represented in later Yasawi sources. Dates, authorship layers, and tomb identification remain unresolved.",
+      "His place in the four-successor list and the Mirʾāt al-qulūb tradition are well represented in later Yassavi sources. Dates, authorship layers, and tomb identification remain unresolved.",
     impact:
-      "A crucial early textual memory of the Yasawiyya, carrying its teaching from oral companionship into a prose archive of the heart.",
+      "A crucial early textual memory of the Yassaviya, carrying its teaching from oral companionship into a prose archive of the heart.",
     sources:
-      "Ahmet T. Karamustafa, survey of early Yasawi sources; Nadirhan Hasan, manuscript studies; TDV İslâm Ansiklopedisi, ‘Yeseviyye’.",
+      "Ahmet T. Karamustafa, survey of early Yassavi sources; Nadirhan Hasan, manuscript studies; TDV İslâm Ansiklopedisi, ‘Yeseviyye’.",
   },
   {
     slug: "hakim-ata",
@@ -169,7 +169,7 @@ export const masters: Master[] = [
     teachings: [
       "Turkic wisdom poetry as ethical and devotional formation",
       "Repentance, mortality, prophetic love, and remembrance",
-      "The Yasawi inheritance translated into the religious landscape of Khwarazm",
+      "The Yassavi inheritance translated into the religious landscape of Khwarazm",
     ],
     works: [
       "Bāqirghān Kitābı (later collected corpus)",
@@ -179,15 +179,15 @@ export const masters: Master[] = [
       "Ḥakīm Ata Kitābı (later anonymous hagiography about him)",
     ],
     biography: [
-      "Ḥakīm Ata, remembered by the name Sulaymān Bāqirghānī, is the most substantial poetic presence among the early successors of Aḥmad Yasawī. Later tradition sends him from Yasawī's circle toward Khwarazm, where his name becomes attached to Baqirgan, the lower Amu Darya, and a Turkic devotional corpus that speaks in the language of repentance, death, prophetic story, and the testing of the self.",
-      "His historical profile is not simple. The prose Ḥakīm Ata Kitābı is a later hagiography, not an autobiography, and the familiar death date 582/1186 appears too late to be treated as secure. Yet the poetry attributed to him is not merely an echo of Yasawī: the surviving record gives Ḥakīm Ata an early and distinct place in the history of Turkic Sufi expression.",
+      "Ḥakīm Ata, remembered by the name Sulaymān Bāqirghānī, is the most substantial poetic presence among the early successors of Aḥmad Yassavi. Later tradition sends him from Yassavi's circle toward Khwarazm, where his name becomes attached to Baqirgan, the lower Amu Darya, and a Turkic devotional corpus that speaks in the language of repentance, death, prophetic story, and the testing of the self.",
+      "His historical profile is not simple. The prose Ḥakīm Ata Kitābı is a later hagiography, not an autobiography, and the familiar death date 582/1186 appears too late to be treated as secure. Yet the poetry attributed to him is not merely an echo of Yassavi: the surviving record gives Ḥakīm Ata an early and distinct place in the history of Turkic Sufi expression.",
       "By the later eighteenth century, poems under his name circulated in the Bāqirghān Kitābı. Modern editions gather this layered inheritance, but they cannot turn every poem into a personal autograph. The right way to read the corpus is double: as witness to a powerful Khwarazmian devotional voice and as a book formed through centuries of recitation, copying, selection, and print.",
-      "His remembered road continues through Zangi Ata and the sacred landscape near Tashkent. That succession matters less as a bureaucratic chart than as a history of communities carrying Yasawi language into new places. In this afterlife, Ḥakīm Ata becomes a bridge: from Yasi to Khwarazm, from the individual master to a corpus, and from an early school to later shrine-centred memory.",
+      "His remembered road continues through Zangi Ata and the sacred landscape near Tashkent. That succession matters less as a bureaucratic chart than as a history of communities carrying Yassavi language into new places. In this afterlife, Ḥakīm Ata becomes a bridge: from Yasi to Khwarazm, from the individual master to a corpus, and from an early school to later shrine-centred memory.",
     ],
     contributions: [
       "Extended Turkic Sufi poetry into the Khwarazmian and lower Amu Darya world.",
       "Became the central remembered authorial presence of the Bāqirghān Kitābı.",
-      "Linked Yasawi succession memory to Zangi Ata and the Tashkent region.",
+      "Linked Yassavi succession memory to Zangi Ata and the Tashkent region.",
       "Preserved eschatological, Marian, and ascension narratives in a Turkic devotional register.",
     ],
     tomb: {
@@ -199,9 +199,9 @@ export const masters: Master[] = [
     evidence:
       "His poetic and saintly afterlife is substantial, but chronology, the limits of the personal corpus, and details of the succession narrative depend on later manuscripts and hagiography. The standard death date should not be presented as secure.",
     impact:
-      "The great Khwarazmian poetic successor of Yasawī, through whom Turkic hikmet became a regional archive of spiritual instruction, sacred history, and communal memory.",
+      "The great Khwarazmian poetic successor of Yassavi, through whom Turkic hikmet became a regional archive of spiritual instruction, sacred history, and communal memory.",
     sources:
-      "Devin DeWeese, Encyclopaedia Iranica, ‘Ḥakim Atā’; the 2022 Uzbek Latin Yasawī-Boqirgʻoniy edition prepared by Sayfiddin Rafiddinov and Nodirxon Hasan (private research copy); 1907 public-domain Bāqirghān Kitābı; TDV İslâm Ansiklopedisi, ‘Yeseviyye’.",
+      "Devin DeWeese, Encyclopaedia Iranica, ‘Ḥakim Atā’; the 2022 Uzbek Latin Yassavi-Boqirgʻoniy edition prepared by Sayfiddin Rafiddinov and Nodirxon Hasan (private research copy); 1907 public-domain Bāqirghān Kitābı; TDV İslâm Ansiklopedisi, ‘Yeseviyye’.",
   },
   {
     slug: "zangi-ata",
@@ -214,7 +214,7 @@ export const masters: Master[] = [
     teachings: [
       "Humility and service in ordinary life",
       "Companionship across the social world of the oasis",
-      "Transmission of the Yasawi inheritance toward Tashkent",
+      "Transmission of the Yassavi inheritance toward Tashkent",
     ],
     works: ["One poem attributed in later manuscript witnesses"],
     biography: [
@@ -222,7 +222,7 @@ export const masters: Master[] = [
       "The chronology is especially unstable. A reported death date of 656/1258 does not sit comfortably beside narratives connecting his successors to later conversion episodes. The Atlas therefore keeps the succession memory while refusing to force all of its stories onto a single modern timeline.",
     ],
     contributions: [
-      "Anchored a major Yasawi successor memory in the Tashkent oasis.",
+      "Anchored a major Yassavi successor memory in the Tashkent oasis.",
       "Became the centre of a continuing shrine complex shared with Anbar Ana.",
       "Formed the remembered circle of Uzun Hasan Ata, Sayyid Ata, Sadr Ata, and Badr Ata.",
     ],
@@ -242,9 +242,9 @@ export const masters: Master[] = [
     evidence:
       "The shrine and later successor tradition are well documented. Biographical dates, ancestry, and conversion narratives conflict across later sources and remain explicitly provisional.",
     impact:
-      "A major shrine-centred successor of the Yasawi tradition whose memory placed the path firmly in the spiritual geography of Tashkent.",
+      "A major shrine-centred successor of the Yassavi tradition whose memory placed the path firmly in the spiritual geography of Tashkent.",
     sources:
-      "TDV İslâm Ansiklopedisi, ‘Zengi Ata’ and ‘Yeseviyye’; later Yasawi hagiography; Wikimedia Commons documentation for the Zangi Ata complex.",
+      "TDV İslâm Ansiklopedisi, ‘Zengi Ata’ and ‘Yeseviyye’; later Yassavi hagiography; Wikimedia Commons documentation for the Zangi Ata complex.",
   },
   {
     slug: "anbar-ana",
@@ -254,7 +254,7 @@ export const masters: Master[] = [
     region: "Khwarazm and Tashkent in later tradition",
     order: "yasaviyya",
     teachings: [
-      "Women's sacred authority in Yasawi devotional memory",
+      "Women's sacred authority in Yassavi devotional memory",
       "Care, kinship, and endurance within a saintly household",
       "Pilgrimage memory carried through a shared shrine landscape",
     ],
@@ -264,7 +264,7 @@ export const masters: Master[] = [
       "Her mausoleum within the Zangi Ata complex makes her presence more than a footnote to male succession. It asks how women carried hospitality, devotion, memory, and authority through Sufi households even when formal written genealogies gave them little space.",
     ],
     contributions: [
-      "Preserves a named female presence within the early Yasawi sacred genealogy.",
+      "Preserves a named female presence within the early Yassavi sacred genealogy.",
       "Makes household, kinship, and women's devotional memory visible in the lineage story.",
       "Shares the living pilgrimage landscape of the Zangi Ata complex.",
     ],
@@ -277,9 +277,9 @@ export const masters: Master[] = [
     evidence:
       "The shrine and continuing devotional memory are visible. Details of her life, marriages, dates, and exact relation to the successor chain depend on later hagiographical sources.",
     impact:
-      "A rare named woman in the remembered Yasawi lineage whose shrine keeps female sacred memory present in the public geography of the tradition.",
+      "A rare named woman in the remembered Yassavi lineage whose shrine keeps female sacred memory present in the public geography of the tradition.",
     sources:
-      "Later Ḥakīm Ata and Zangi Ata hagiographical traditions; Uzbek heritage descriptions of the Zangi Ata complex; modern studies of Yasawi sacred genealogy.",
+      "Later Ḥakīm Ata and Zangi Ata hagiographical traditions; Uzbek heritage descriptions of the Zangi Ata complex; modern studies of Yassavi sacred genealogy.",
   },
   {
     slug: "ismail-ata",
@@ -297,8 +297,8 @@ export const masters: Master[] = [
     ],
     works: ["No securely established independent corpus"],
     biography: [
-      "Ismāʿīl Ata belongs to a less familiar but important Yasawi road. Later sources place him in a succession running from Ṣūfī Muḥammad Dānishmand through Suksuk Ata and a later Ibrāhīm Ata. They remember study in Khwarazm, Bukhara, and Samarkand, authorization in Khujand, and teaching in the Kazygurt landscape.",
-      "The repeated names in Yasawi genealogy create real danger: this Ibrāhīm Ata should not be silently identified with Aḥmad Yasawī's father. Ismāʿīl Ata's value lies precisely in showing that the order spread through regional teaching families whose archives are thinner than the monumental memory of Turkistan.",
+      "Ismāʿīl Ata belongs to a less familiar but important Yassavi road. Later sources place him in a succession running from Ṣūfī Muḥammad Dānishmand through Suksuk Ata and a later Ibrāhīm Ata. They remember study in Khwarazm, Bukhara, and Samarkand, authorization in Khujand, and teaching in the Kazygurt landscape.",
+      "The repeated names in Yassavi genealogy create real danger: this Ibrāhīm Ata should not be silently identified with Aḥmad Yassavi's father. Ismāʿīl Ata's value lies precisely in showing that the order spread through regional teaching families whose archives are thinner than the monumental memory of Turkistan.",
     ],
     contributions: [
       "Carried a Dānishmand-linked successor branch into the Kazygurt region.",
@@ -312,11 +312,11 @@ export const masters: Master[] = [
         "The foothills south of Shymkent, between the Tashkent oasis and the routes toward Sayram and the western Tian Shan.",
     },
     evidence:
-      "The lineage route is preserved in later Yasawi sources, while exact dates, travel sequence, and shrine identification need direct manuscript and field confirmation.",
+      "The lineage route is preserved in later Yassavi sources, while exact dates, travel sequence, and shrine identification need direct manuscript and field confirmation.",
     impact:
-      "A regional successor whose remembered journeys reveal the Yasawiyya as a network of study, authorization, family transmission, and local teaching.",
+      "A regional successor whose remembered journeys reveal the Yassaviya as a network of study, authorization, family transmission, and local teaching.",
     sources:
-      "TDV İslâm Ansiklopedisi, ‘Yeseviyye’; Nadirhan Hasan on Yasawi manuscripts; later Hadiqat al-ʿārifīn traditions.",
+      "TDV İslâm Ansiklopedisi, ‘Yeseviyye’; Nadirhan Hasan on Yassavi manuscripts; later Hadiqat al-ʿārifīn traditions.",
   },
   {
     slug: "ishaq-khwaja",
@@ -329,15 +329,15 @@ export const masters: Master[] = [
     teachings: [
       "Remembering a lineage through written history",
       "Sufi genealogy as ethical and communal instruction",
-      "Preservation of early Yasawi narratives in later redaction",
+      "Preservation of early Yassavi narratives in later redaction",
     ],
     works: ["Ḥadīqat al-ʿārifīn, associated tradition and recensions"],
     biography: [
       "Isḥāq Khwāja is remembered as the son and successor of Ismāʿīl Ata and as a key figure behind the historical tradition commonly called Ḥadīqat al-ʿārifīn, the Garden of the Knowers. In him, succession becomes archival labour: names, teachings, and sacred memories are arranged so a community can understand where it came from.",
-      "The text survives through later manuscripts and more than one recension, so its voice cannot be handled as an untouched fourteenth-century autograph. Even so, it remains indispensable for studying how Yasawi communities narrated their own beginnings before much later syntheses took shape.",
+      "The text survives through later manuscripts and more than one recension, so its voice cannot be handled as an untouched fourteenth-century autograph. Even so, it remains indispensable for studying how Yassavi communities narrated their own beginnings before much later syntheses took shape.",
     ],
     contributions: [
-      "Preserved one of the most important historical memories of early Yasawi succession.",
+      "Preserved one of the most important historical memories of early Yassavi succession.",
       "Joined family transmission to the making of a written communal archive.",
       "Offers a source-critical bridge between saintly genealogy and institutional history.",
     ],
@@ -350,9 +350,9 @@ export const masters: Master[] = [
     evidence:
       "His association with the Ḥadīqat al-ʿārifīn tradition is important but textually layered. Recensions, authorship, dates, and burial location require further manuscript control.",
     impact:
-      "A keeper of Yasawi historical memory whose associated text helps reveal how the tradition transformed oral lineage into a written account of origins.",
+      "A keeper of Yassavi historical memory whose associated text helps reveal how the tradition transformed oral lineage into a written account of origins.",
     sources:
-      "Ahmet T. Karamustafa, early Yasawi primary-source survey; Nadirhan Hasan, manuscript studies; TDV İslâm Ansiklopedisi, ‘Yeseviyye’.",
+      "Ahmet T. Karamustafa, early Yassavi primary-source survey; Nadirhan Hasan, manuscript studies; TDV İslâm Ansiklopedisi, ‘Yeseviyye’.",
   },
   {
     slug: "najm-al-din-kubra",
@@ -415,11 +415,11 @@ export const masters: Master[] = [
     shrine: "merv",
     biography: [
       "Yūsuf Hamadānī was a scholar and ascetic teacher whose career linked western Iranian learning with the cities of Khurasan and Transoxiana. He died in 1140 and was buried at Merv, then one of the great cities of the eastern Islamic world.",
-      "Later Khwajagan biographies identify both Aḥmad Yasawī and ʿAbd al-Khāliq Ghujdawānī among his successors. This makes Hamadānī an important historical hinge, although later lineage schemes should not be read as a modern administrative chart.",
+      "Later Khwajagan biographies identify both Aḥmad Yassavi and ʿAbd al-Khāliq Ghujdawānī among his successors. This makes Hamadānī an important historical hinge, although later lineage schemes should not be read as a modern administrative chart.",
     ],
     contributions: [
       "Connected scholarly, ascetic, and urban Sufi practice across Khurasan and Transoxiana.",
-      "Became a shared reference point in later Yasawi, Khwajagan, and Naqshbandi memories.",
+      "Became a shared reference point in later Yassavi, Khwajagan, and Naqshbandi memories.",
       "Left a model of disciplined companionship and interior remembrance.",
     ],
     tomb: {
@@ -430,7 +430,7 @@ export const masters: Master[] = [
     evidence:
       "His dates, Merv burial, and importance are well documented; named succession lists depend on later biographical sources.",
     impact:
-      "An important early Khwajagan teacher whose later biographical traditions name both Yasawi and Ghijduwani among his successors.",
+      "An important early Khwajagan teacher whose later biographical traditions name both Yassavi and Ghijduwani among his successors.",
     sources:
       "Hamid Algar, Encyclopaedia Iranica, “Abu Yaʿqub Hamadani”; later Khwajagan biographical sources.",
   },
@@ -484,7 +484,7 @@ export const masters: Master[] = [
     works: ["Aurād of Bahāʾ al-Dīn"],
     shrine: "qasr-i-arifan",
     biography: [
-      "Bahāʾ al-Dīn Naqshband was born near Bukhara and became the eponymous master of the Naqshbandiyya. His principal teacher was Amīr Kulāl, while later accounts also remember encounters with Yasawi teachers and the inherited Khwajagan path.",
+      "Bahāʾ al-Dīn Naqshband was born near Bukhara and became the eponymous master of the Naqshbandiyya. His principal teacher was Amīr Kulāl, while later accounts also remember encounters with Yassavi teachers and the inherited Khwajagan path.",
       "His reputation grew through companions, shrine culture, and the literary work of later disciples. The designation of the earlier masters as one continuous Naqshbandi order is retrospective; the site presents that continuity as a tradition of memory, not as an unbroken institutional fact.",
     ],
     contributions: [

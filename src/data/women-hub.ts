@@ -128,7 +128,7 @@ In the early nineteenth century the court of Kokand produced a remarkable circle
 
 ## The *otin-oy*: keepers of the tradition {#otin-oy}
 
-The *otin-oy* (or *otin*, *bibi-otin*) was the woman teacher of Central Asian Islam. She taught girls to read the Qur'an and the poetry of Yasawi, Navoi, Fuzuli and Sufi Allayar; she led women's gatherings of Qur'an recitation, remembrance and mourning; and she kept the stories of the saints. Under Soviet rule, when mosques were closed and men's religious life was watched, it was very often the *otin-oy* who kept Islam alive inside the home.
+The *otin-oy* (or *otin*, *bibi-otin*) was the woman teacher of Central Asian Islam. She taught girls to read the Qur'an and the poetry of Yassavi, Navoi, Fuzuli and Sufi Allayar; she led women's gatherings of Qur'an recitation, remembrance and mourning; and she kept the stories of the saints. Under Soviet rule, when mosques were closed and men's religious life was watched, it was very often the *otin-oy* who kept Islam alive inside the home.
 
 > I had been a boy in a place where boys were not supposed to be, and the women had let me stay.
 
@@ -138,7 +138,7 @@ Today the *otin-oy* work under new rules: in Uzbekistan they need an official co
 
 ## Lady Tuesday {#bibi-seshanba}
 
-*Bibi Seshanba* ("Lady Tuesday") and *Bibi Mushkul Kushod* ("Lady Loosener of Difficulties") are women's gatherings of remembrance and charity in Uzbek and Tajik homes, in which the *otin-oy* reads the story of a holy lady whom the women's own booklet calls an aunt of Bahāʾ al-Dīn Naqshband. Read the full page: [Bibi Seshanba and Mushkul Kushod: the Ladies of Tuesday and Wednesday in their Islamic setting](/women/bibi-seshanba).
+*Bibi Seshanba* ("Lady Tuesday") and *Bibi Mushkul Kusho* ("Lady Loosener of Difficulties") are women's gatherings of remembrance and charity in Uzbek and Tajik homes, in which the *otin-oy* reads the story of a holy lady whom the women's own booklet calls an aunt of Bahāʾ al-Dīn Naqshband. Read the full page: [Bibi Seshanba and Mushkul Kusho: the Ladies of Tuesday and Wednesday in their Islamic setting](/women/bibi-seshanba).
 
 ## The feminine in Islamic thought {#feminine}
 

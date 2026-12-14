@@ -299,8 +299,8 @@ function YasawiStudyLink() {
         The Dīwān-i Hikmat and its living witnesses
       </h2>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-stone">
-        Yasawi's wisdom poems are a layered corpus, carried through manuscripts, recitation, later
-        Yasawi poets, and modern Uzbek and Russian editions. The Atlas study makes that history part
+        Yassavi's wisdom poems are a layered corpus, carried through manuscripts, recitation, later
+        Yassavi poets, and modern Uzbek and Russian editions. The Atlas study makes that history part
         of the reading rather than hiding it behind a single name.
       </p>
       <Link
@@ -308,7 +308,7 @@ function YasawiStudyLink() {
         params={{ slug: "ahmad-yasawi" }}
         className="mt-6 inline-flex items-center gap-2 border-b border-gold/50 pb-1 text-sm text-lapis-deep hover:text-gold"
       >
-        Read the long-form Yasawi study <RouteIcon className="h-4 w-4" />
+        Read the long-form Yassavi study <RouteIcon className="h-4 w-4" />
       </Link>
     </section>
   );

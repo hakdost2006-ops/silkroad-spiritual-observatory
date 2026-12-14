@@ -48,7 +48,7 @@ export const sites: Site[] = [
     orders: ["yasaviyya"],
     masters: ["ahmad-yasawi"],
     description:
-      "Site of the vast mausoleum of Aḥmad Yasawī commissioned by Amīr Timūr — the most iconic Yasavī monument on the steppe.",
+      "Site of the vast mausoleum of Aḥmad Yassavi commissioned by Amīr Timūr — the most iconic Yassavi monument on the steppe.",
     x: 58,
     y: 42,
   },
@@ -60,7 +60,7 @@ export const sites: Site[] = [
     founded: "Ancient",
     orders: ["yasaviyya"],
     masters: ["ahmad-yasawi"],
-    description: "Birthplace of Aḥmad Yasawī, of ancient sacred lineage on the Kazakh steppe.",
+    description: "Birthplace of Aḥmad Yassavi, of ancient sacred lineage on the Kazakh steppe.",
     x: 60,
     y: 40,
   },

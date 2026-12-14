@@ -99,7 +99,7 @@ export const foundationLessons: Lesson[] = [
         options: [
           "It came from Greece",
           "It is a name without a reality today, but was once a reality without a name",
-          "It began with Yasawi",
+          "It began with Yassavi",
           "It is a separate religion",
         ],
         answer: 1,
@@ -151,7 +151,7 @@ export const foundationLessons: Lesson[] = [
       {
         heading: "From teachers to orders",
         paragraphs: [
-          "Until the twelfth century a Sufi had teachers, not an order. Then masters began to found lasting lines of transmission, each with its own name, rule and practice: the ṭarīqas. Yusuf Hamadani (d. 1140), who taught in Marv and Bukhara, stands at that turning point. From his disciples came the Khwajagan of Bukhara, later called the Naqshbandiyya, and the Yasawiyya of Turkestan. A little later Najm al-Din Kubra founded the Kubrawiyya in Khwarazm. Part II of this course follows these three.",
+          "Until the twelfth century a Sufi had teachers, not an order. Then masters began to found lasting lines of transmission, each with its own name, rule and practice: the ṭarīqas. Yusuf Hamadani (d. 1140), who taught in Marv and Bukhara, stands at that turning point. From his disciples came the Khwajagan of Bukhara, later called the Naqshbandiyya, and the Yassaviya of Turkestan. A little later Najm al-Din Kubra founded the Kubrawiyya in Khwarazm. Part II of this course follows these three.",
         ],
       },
     ],
@@ -183,7 +183,7 @@ export const foundationLessons: Lesson[] = [
       {
         prompt: "What is the ‘Kashf al-mahjub’?",
         options: [
-          "Yasawi's book of poems",
+          "Yassavi's book of poems",
           "The first treatise on Sufism in Persian, by Hujwiri",
           "A Naqshbandi litany",
           "A Turkic chronicle",
@@ -195,7 +195,7 @@ export const foundationLessons: Lesson[] = [
         prompt: "Who stands at the turning point from teachers to orders in Central Asia?",
         options: ["Yusuf Hamadani", "al-Biruni", "Rabiʿa of Basra", "Ibn Sina"],
         answer: 0,
-        explanation: "From Hamadani's disciples came the Khwajagan of Bukhara and the Yasawiyya.",
+        explanation: "From Hamadani's disciples came the Khwajagan of Bukhara and the Yassaviya.",
       },
     ],
     further: [
@@ -431,7 +431,7 @@ export const foundationLessons: Lesson[] = [
       {
         heading: "The tools of the path",
         paragraphs: [
-          "The daily wird or vird, a set litany of Qurʾan, prayers and remembrance, gives the day its frame. The khalwa, retreat, is a period of seclusion for remembrance; the Yasawi and Kubrawi masters prescribed the forty-day chilla. The ṣuḥba, companionship with the master and the brethren, is for many orders the main means of transmission: the Naqshbandis said their whole path is companionship. And over all of it lies adab, courtesy: right conduct toward God, the master, the brethren and every creature.",
+          "The daily wird or vird, a set litany of Qurʾan, prayers and remembrance, gives the day its frame. The khalwa, retreat, is a period of seclusion for remembrance; the Yassavi and Kubrawi masters prescribed the forty-day chilla. The ṣuḥba, companionship with the master and the brethren, is for many orders the main means of transmission: the Naqshbandis said their whole path is companionship. And over all of it lies adab, courtesy: right conduct toward God, the master, the brethren and every creature.",
           "The setting was the khānaqāh, the Sufi lodge, often with a kitchen, the langar, that fed travellers and the poor. Ghijduvani's Testament, strikingly, tells his son not to build one: in the earliest Khwajagan the path was meant to live inside ordinary life.",
         ],
       },
@@ -454,7 +454,7 @@ export const foundationLessons: Lesson[] = [
     ],
     evidence: {
       kind: "Primary text and institutional history",
-      text: "The passage and the advice against building a lodge are from the Atlas draft translation of Ghijduvani's Testament (one Tehran manuscript; some readings marked doubtful). The Naqshbandi chain through Abu Bakr is the order's own tradition. The chilla and the lodge with its kitchen are well documented for the Yasawi and Kubrawi orders.",
+      text: "The passage and the advice against building a lodge are from the Atlas draft translation of Ghijduvani's Testament (one Tehran manuscript; some readings marked doubtful). The Naqshbandi chain through Abu Bakr is the order's own tradition. The chilla and the lodge with its kitchen are well documented for the Yassavi and Kubrawi orders.",
     },
     today:
       "Ghijduvani asks for ‘courtesy in all affairs, with everyone, good and bad’. Choose one person you deal with every day, at home, at work or online, and for one week treat every exchange with them as an act of adab: full attention, no sharp word, thanks at the end. Note what changes, in them and in you.",
@@ -521,7 +521,7 @@ export const foundationLessons: Lesson[] = [
       {
         heading: "Loud and silent",
         paragraphs: [
-          "Central Asia argued about this for centuries. The Yasawi masters held loud gatherings, including the ‘saw dhikr’, dhikr-i arra, named for its rasping breath. The Khwajagan, from Ghijduvani on, taught the silent dhikr of the heart, khafī, which no one around can hear. Naqshband is remembered for leaving the loud dhikr of his teachers for the silent one. Part II of this course follows that debate; here it is enough to know that both sides claimed the Prophet's example.",
+          "Central Asia argued about this for centuries. The Yassavi masters held loud gatherings, including the ‘saw dhikr’, dhikr-i arra, named for its rasping breath. The Khwajagan, from Ghijduvani on, taught the silent dhikr of the heart, khafī, which no one around can hear. Naqshband is remembered for leaving the loud dhikr of his teachers for the silent one. Part II of this course follows that debate; here it is enough to know that both sides claimed the Prophet's example.",
         ],
       },
       {
@@ -545,7 +545,7 @@ export const foundationLessons: Lesson[] = [
     ],
     evidence: {
       kind: "Primary texts",
-      text: "The passage is from the Atlas draft translation of Ghijduvani's Testament. The eleven principles and Kubra's teaching on the breath are given in the Rashahat (Atlas draft translation, the Discourse). The Yasawi dhikr-i arra is described in Yasawi hagiographies of the sixteenth and seventeenth centuries.",
+      text: "The passage is from the Atlas draft translation of Ghijduvani's Testament. The eleven principles and Kubra's teaching on the breath are given in the Rashahat (Atlas draft translation, the Discourse). The Yassavi dhikr-i arra is described in Yassavi hagiographies of the sixteenth and seventeenth centuries.",
     },
     today:
       "For one week, practise hūsh dar dam three times a day for three minutes: sit, close your eyes, and follow each breath out and in without changing it. If you wish, keep the quiet intention that no breath is empty of God. Write one line each evening. This closes Part I; the Nafas class gives the next steps.",
@@ -560,7 +560,7 @@ export const foundationLessons: Lesson[] = [
         prompt: "Which dhikr did the Khwajagan, from Ghijduvani on, teach?",
         options: ["Loud dhikr with music", "The silent dhikr of the heart", "No dhikr at all", "Only the saw dhikr"],
         answer: 1,
-        explanation: "The khafī, silent dhikr of the heart; Yasawi masters also practised loud forms.",
+        explanation: "The khafī, silent dhikr of the heart; Yassavi masters also practised loud forms.",
       },
       {
         prompt: "What is hūsh dar dam?",

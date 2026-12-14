@@ -7,12 +7,12 @@ export const timeline = [
   {
     year: "1048–1140",
     title: "Yūsuf Hamadānī",
-    body: "The great teacher of the Khwājagān from whom both the Yasavī and Naqshbandī currents flow.",
+    body: "The great teacher of the Khwājagān from whom both the Yassavi and Naqshbandī currents flow.",
   },
   {
     year: "12th c.",
-    title: "Aḥmad Yasawī and the Turkic path",
-    body: "In Yasi on the Kazakh steppe, Khwāja Aḥmad Yasawī shapes the Yasavī tradition of the loud dhikr and Turkic wisdom-poetry.",
+    title: "Aḥmad Yassavi and the Turkic path",
+    body: "In Yasi on the Kazakh steppe, Khwāja Aḥmad Yassavi shapes the Yassavi tradition of the loud dhikr and Turkic wisdom-poetry.",
   },
   {
     year: "12th c.",

@@ -67,7 +67,7 @@ Women also carried the light outward, into stone, books and verse.
 | **Nana Asmaʾu** (1793–1864) | Scholar and poet of Sokoto, who trained a network of women teachers |
 | **Nodira** (1792–1842) and **Uvaysiy** (c. 1780–1845) | Poets of Kokand; Uvaysiy was an *otin-oy*, a teacher of girls, who wrote of the heart as a bud that opens "in its own season" |
 
-And alongside them, in every town and village of Central Asia, the **otin-oy**, the women teachers who taught girls the Qur'an and the poetry of Yasawi and Navoi, and who led the women's gatherings of remembrance, such as [Bibi Seshanba and Mushkul Kushod](/women/bibi-seshanba), through the Soviet decades when much else was silenced.
+And alongside them, in every town and village of Central Asia, the **otin-oy**, the women teachers who taught girls the Qur'an and the poetry of Yassavi and Navoi, and who led the women's gatherings of remembrance, such as [Bibi Seshanba and Mushkul Kusho](/women/bibi-seshanba), through the Soviet decades when much else was silenced.
 
 ## Part 4. Women of our time {#today}
 
@@ -91,7 +91,7 @@ Read together, the women of this lesson share a few things. They **sought knowle
 
 **Reflection.** Which of these women would you most like to have met, and what would you ask her? Write a few lines.
 
-**Read further.** [Women of the Path](/women), the Atlas's section on women in Sufism, and [Bibi Seshanba and Mushkul Kushod](/women/bibi-seshanba).
+**Read further.** [Women of the Path](/women), the Atlas's section on women in Sufism, and [Bibi Seshanba and Mushkul Kusho](/women/bibi-seshanba).
 
 **Sources.** The Qur'an; al-Bukhārī, *al-Ṣaḥīḥ*; Ibn Saʿd, *al-Ṭabaqāt al-kubrā*, vol. 8; ʿAṭṭār, *Tadhkirat al-awliyāʾ*; Jāmī, *Nafaḥāt al-uns*; Navoi, *Nasāʾim al-maḥabba*; Ḥāfiẓ Baṣīr, *Maẓhar al-ʿajāʾib*. Studies used for ideas, in our own words: Kabbani and Bakhtiar, *Encyclopedia of Muhammad's Women Companions* (1998); Cornell, *Early Sufi Women* (1999); Shanazarova, *Female Religiosity in Central Asia* (2024); Sultanova, *From Shamanism to Sufism* (2011); Schimmel, *My Soul Is a Woman* (1997).
 

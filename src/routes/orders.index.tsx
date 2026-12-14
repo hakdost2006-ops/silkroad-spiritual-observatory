@@ -10,7 +10,7 @@ export const Route = createFileRoute("/orders/")({
       {
         name: "description",
         content:
-          "The Kubrawiyya, Yasaviyya, Khwājagān, Naqshbandiyya, Mujaddidiyya, Nūrbakhshiyya, Bektashiyya, Chishtiyya and the living Nursafardiyya.",
+          "The Kubrawiyya, Yassaviya, Khwājagān, Naqshbandiyya, Mujaddidiyya, Nūrbakhshiyya, Bektashiyya, Chishtiyya and the living Nursafardiyya.",
       },
       { property: "og:title", content: "Traditions and Orders — Sufi Atlas" },
       {

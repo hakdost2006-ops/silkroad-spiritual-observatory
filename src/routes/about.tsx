@@ -71,7 +71,7 @@ function About() {
           </Panel>
         </div>
         <p className="mt-8 text-lg leading-relaxed text-stone">
-          The Atlas covers the Kubrawiyya, the Yasawiyya, the Khwajagan and the Naqshbandiyya and
+          The Atlas covers the Kubrawiyya, the Yassaviya, the Khwajagan and the Naqshbandiyya and
           their branches, the sciences that surrounded them, and living traditions in the region
           today. It is not affiliated with any Sufi order, and listing a present-day community does
           not mean the Atlas endorses its teaching.

@@ -44,7 +44,7 @@ export function YasawiyyaStory() {
       <section className="relative isolate min-h-[78vh] overflow-hidden bg-lapis-deep text-ivory">
         <img
           src={mausoleumImage}
-          alt="Mausoleum of Khoja Ahmed Yasawi at Turkistan, Kazakhstan"
+          alt="Mausoleum of Khoja Ahmed Yassavi at Turkistan, Kazakhstan"
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-lapis-deep/68" />
@@ -54,13 +54,13 @@ export function YasawiyyaStory() {
             <div className="flex items-center gap-3 text-[11px] uppercase tracking-[0.28em] text-gold">
               <RouteIcon className="h-4 w-4" /> Biography of a Turkic spiritual inheritance
             </div>
-            <h1 className="mt-5 font-serif text-6xl leading-none md:text-8xl">Yasawiyya</h1>
+            <h1 className="mt-5 font-serif text-6xl leading-none md:text-8xl">Yassaviya</h1>
             <p className="mt-6 max-w-3xl font-serif text-2xl leading-relaxed text-ivory/90 md:text-3xl">
               A voice born between steppe and oasis, carried through hikmets, communities, shrines,
               and a manuscript tradition larger than any single book.
             </p>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-ivory/75 md:text-lg">
-              The story begins with Ahmad Yasawi, but it does not end with a saint's life. It
+              The story begins with Ahmad Yassavi, but it does not end with a saint's life. It
               follows the making of a path, the unequal evidence behind its lineages, and the many
               ways a devotional voice survived.
             </p>
@@ -135,7 +135,7 @@ export function YasawiyyaStory() {
               </h2>
               <div className="mt-7 max-w-4xl space-y-5 text-lg leading-relaxed text-stone">
                 <p>
-                  The Yasawiyya is often told as a straight line from one master to a finished
+                  The Yassaviya is often told as a straight line from one master to a finished
                   order. Its sources reveal something more alive: a devotional voice becoming a
                   path, a path becoming communities, and those communities becoming texts, shrines,
                   lineages, and public memory.
@@ -188,7 +188,7 @@ export function YasawiyyaStory() {
             </Panel>
             <Panel>
               <div className="text-[10px] uppercase tracking-[0.22em] text-gold">The master</div>
-              <h2 className="mt-2 font-serif text-2xl text-lapis-deep">Ahmad Yasawi</h2>
+              <h2 className="mt-2 font-serif text-2xl text-lapis-deep">Ahmad Yassavi</h2>
               <p className="mt-3 text-sm leading-relaxed text-stone">
                 Formative Turkic Sufi teacher, center of the received Hikmet corpus, and enduring
                 point of orientation across the Turkic Muslim world.
@@ -224,7 +224,7 @@ export function YasawiyyaStory() {
           <div className="divide-y divide-gold/25 border-y border-gold/25">
             <ReadingLink
               icon={<BookOpenText className="h-5 w-5" />}
-              title="Ahmad Yasawi: The Voice of the Hikmets"
+              title="Ahmad Yassavi: The Voice of the Hikmets"
               body="A long-form study of vernacular teaching, faqr, remembrance, manuscript layering, and Turkistan."
               to="/study/$slug"
               params={{ slug: "ahmad-yasawi" }}
@@ -238,7 +238,7 @@ export function YasawiyyaStory() {
             <ReadingLink
               icon={<Network className="h-5 w-5" />}
               title="Masters and sacred geographies"
-              body="Begin with Ahmad Yasawi and follow the growing profile archive as successor evidence is verified."
+              body="Begin with Ahmad Yassavi and follow the growing profile archive as successor evidence is verified."
               to="/masters"
             />
           </div>
@@ -360,7 +360,7 @@ function HikmetFigure() {
       />
       <figcaption className="px-1 py-3 text-xs leading-relaxed text-stone">
         A later Chagatai-language Hikmet in a modern exhibition: evidence of transmission, not
-        Yasawi's handwriting.{" "}
+        Yassavi's handwriting.{" "}
         <a
           href="https://commons.wikimedia.org/wiki/File:Ahmad_Yasawi_hikmat,_1900s_(2024-04-02).jpg"
           target="_blank"
@@ -380,11 +380,11 @@ function MausoleumFigure() {
     <figure className="mt-9 overflow-hidden border-y border-gold/30 bg-card">
       <img
         src={mausoleumImage}
-        alt="Exterior of the Mausoleum of Khoja Ahmed Yasawi in Turkistan"
+        alt="Exterior of the Mausoleum of Khoja Ahmed Yassavi in Turkistan"
         className="max-h-[34rem] w-full object-cover object-center"
       />
       <figcaption className="px-1 py-3 text-xs leading-relaxed text-stone">
-        The present Timurid complex was begun in 1389, more than two centuries after Yasawi.{" "}
+        The present Timurid complex was begun in 1389, more than two centuries after Yassavi.{" "}
         <a
           href="https://commons.wikimedia.org/wiki/File:Mausoleum_of_Khoja_Ahmed_Yasawi_in_Hazrat-e_Turkestan,_Kazakhstan.jpg"
           target="_blank"
@@ -412,7 +412,7 @@ function SuccessorRoads() {
               A lineage map should show different kinds of connection
             </h2>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-ivory/70">
-              These figures belong to the received Yasawi succession, but the evidence does not make
+              These figures belong to the received Yassavi succession, but the evidence does not make
               them interchangeable. The Atlas distinguishes family memory, teaching succession,
               textual transmission, branch history, and shrine-centered remembrance.
             </p>

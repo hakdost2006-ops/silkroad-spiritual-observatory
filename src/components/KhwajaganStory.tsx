@@ -25,7 +25,7 @@ const masters = [
     kind: "scholarly consensus",
   },
   {
-    name: "Ahmad Yasawi",
+    name: "Ahmad Yassavi",
     dates: "d. 1166",
     place: "Sayram, Yesi/Turkistan, Bukhara",
     slug: "ahmad-yasawi",
@@ -202,7 +202,7 @@ export function KhwajaganStory() {
           </h2>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ivory/80 md:text-xl">
             The Path of the Masters: Central Asian teachers, places, and teaching communities. It is
-            not one uninterrupted medieval institution, but a living field from which the Yasawiyya
+            not one uninterrupted medieval institution, but a living field from which the Yassaviya
             and the later Naqshbandi world emerged.
           </p>
           <div className="mt-9 flex flex-wrap gap-3 text-sm">
@@ -292,7 +292,7 @@ export function KhwajaganStory() {
             </h2>
             <p className="mt-5 max-w-xl leading-relaxed text-stone">
               Yusuf al-Hamadani's teaching network linked Khurasan and Transoxiana. Later
-              biographies name Ahmad Yasawi and Abd al-Khaliq Ghijduwani among his successors. The
+              biographies name Ahmad Yassavi and Abd al-Khaliq Ghijduwani among his successors. The
               Atlas follows these relations with their evidence visible, rather than treating every
               later lineage diagram as a settled medieval fact.
             </p>
@@ -556,7 +556,7 @@ export function KhwajaganStory() {
             <ShieldCheck className="h-6 w-6 text-ruby" />
             <h3 className="mt-4 font-serif text-2xl text-lapis-deep">Source-led by design</h3>
             <p className="mt-3 text-sm leading-relaxed text-stone">
-              This section is grounded in modern research on Hamadani, the Khwajagan, Yasawiyya,
+              This section is grounded in modern research on Hamadani, the Khwajagan, Yassaviya,
               Naqshbandiyya, and Central Asian hagiography. Bennett and Shushud remain valuable
               interpretive companions, clearly marked as such.
             </p>

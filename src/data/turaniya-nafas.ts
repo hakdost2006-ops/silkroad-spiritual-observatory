@@ -1,5 +1,5 @@
 // Nafas: the free breath class of the Turaniya school (December 2026).
-// Exercises are credited to the schools they come from, as the editor directed: the Yasawī line through the
+// Exercises are credited to the schools they come from, as the editor directed: the Yassavi line through the
 // Nursafardiyya breathing system (always named), and the Naqshbandī line as taught in Uzbekistan today.
 // The exact sources of each exercise are kept in the editor's private source key (breath-class-plan.md).
 import type { Locale } from "../i18n/locale";
@@ -22,14 +22,14 @@ export type NafasExercise = {
 
 export const schoolLabel: Record<NafasSchool, T> = {
   khwajagan: { en: "Khwājagān · classical", uz: "Xojagon · mumtoz manba", ru: "Ходжаган · классический источник" },
-  yasawi: { en: "Yasawī line · Nursafardiyya", uz: "Yassaviya · Nursafardiyya", ru: "Ясавийя · Нурсафардийя" },
+  yasawi: { en: "Yassavi line · Nursafardiyya", uz: "Yassaviya · Nursafardiyya", ru: "Ясавийя · Нурсафардийя" },
   naqshbandi: { en: "Naqshbandī line", uz: "Naqshbandiya", ru: "Накшбандийя" },
   research: { en: "Modern research", uz: "Zamonaviy tadqiqot", ru: "Современные исследования" },
 };
 
 export const nafasIntro: T[] = [
   {
-    en: "Twelve gentle breath exercises, drawn from the breath practice of the two great Sufi schools of Central Asia, the Khwājagān-Naqshbandī and the Yasawī lines, as it is still taught in Uzbekistan today, including the Nursafardiyya breathing system of the Yasawī line; from the Rashaḥāt; and from modern research on slow breathing.",
+    en: "Twelve gentle breath exercises, drawn from the breath practice of the two great Sufi schools of Central Asia, the Khwājagān-Naqshbandī and the Yassavi lines, as it is still taught in Uzbekistan today, including the Nursafardiyya breathing system of the Yassavi line; from the Rashaḥāt; and from modern research on slow breathing.",
     uz: "O‘n ikki yumshoq nafas mashqi. Ular Markaziy Osiyoning ikki buyuk so‘fiylik maktabi — Xojagon-Naqshbandiya va Yassaviya — nafas amaliyotidan, bugungi kunda ham O‘zbekistonda o‘rgatilganidek, jumladan Yassaviya yo‘lidagi Nursafardiyya nafas tizimidan; «Rashahot»dan; hamda sekin nafas haqidagi zamonaviy tadqiqotlardan olingan.",
     ru: "Двенадцать мягких дыхательных упражнений из дыхательной практики двух великих суфийских школ Центральной Азии — Ходжаган-Накшбандийя и Ясавийя, — как её и сегодня преподают в Узбекистане, включая дыхательную систему Нурсафардийя ясавийской линии; из «Рашахат»; и из современных исследований медленного дыхания.",
   },
@@ -91,7 +91,7 @@ export const nafasExercises: NafasExercise[] = [
     id: "body-scan",
     title: { en: "2. The body scan breath (lying)", uz: "2. Tanani kuzatuvchi nafas (yotib)", ru: "2. Дыхание с обходом тела (лёжа)" },
     school: "yasawi",
-    source: { en: "Yasawī tradition, Nursafardiyya breathing system, lying practice.", uz: "Yassaviya an’anasi, Nursafardiyya nafas tizimi, yotib bajariladigan mashq.", ru: "Ясавийская традиция, дыхательная система Нурсафардийя, упражнение лёжа." },
+    source: { en: "Yassavi tradition, Nursafardiyya breathing system, lying practice.", uz: "Yassaviya an’anasi, Nursafardiyya nafas tizimi, yotib bajariladigan mashq.", ru: "Ясавийская традиция, дыхательная система Нурсафардийя, упражнение лёжа." },
     how: [
       {
         en: "Lie on your back with your arms by your sides, legs together and eyes closed. Breathe in through the nose. On each slow out-breath through the lips, rest your attention on one part of the body, in this order:",
@@ -128,7 +128,7 @@ export const nafasExercises: NafasExercise[] = [
     id: "drinking-water",
     title: { en: "3. Breathing as if drinking water", uz: "3. Suv ichayotgandek nafas olish", ru: "3. Дыхание, словно пьёшь воду" },
     school: "yasawi",
-    source: { en: "Yasawī tradition, Nursafardiyya breathing system, sitting practice.", uz: "Yassaviya an’anasi, Nursafardiyya nafas tizimi, o‘tirib bajariladigan mashq.", ru: "Ясавийская традиция, дыхательная система Нурсафардийя, упражнение сидя." },
+    source: { en: "Yassavi tradition, Nursafardiyya breathing system, sitting practice.", uz: "Yassaviya an’anasi, Nursafardiyya nafas tizimi, o‘tirib bajariladigan mashq.", ru: "Ясавийская традиция, дыхательная система Нурсафардийя, упражнение сидя." },
     how: [
       {
         en: "Sit comfortably. Draw the breath in slowly through the nose, as gently as you would sip water, and let the out-breath be slower still. At first think of nothing but the air coming in. Once you feel quiet inside, let that quiet spread around you. At the end, gather it together and rest it above your head.",
@@ -147,7 +147,7 @@ export const nafasExercises: NafasExercise[] = [
     title: { en: "4. Seven–one–seven: the slow count", uz: "4. Yetti–bir–yetti: sekin sanoq", ru: "4. Семь–один–семь: медленный счёт" },
     school: "yasawi",
     source: {
-      en: "Yasawī tradition, Nursafardiyya breathing system, sitting practice. It matches the research on slow breathing: below about 10 breaths a minute, heart-rate variability rises and the body calms (Zaccaro et al. 2018).",
+      en: "Yassavi tradition, Nursafardiyya breathing system, sitting practice. It matches the research on slow breathing: below about 10 breaths a minute, heart-rate variability rises and the body calms (Zaccaro et al. 2018).",
       uz: "Yassaviya an’anasi, Nursafardiyya nafas tizimi, o‘tirib bajariladigan mashq. Bu sekin nafas haqidagi tadqiqotlarga mos: daqiqasiga taxminan 10 nafasdan kam bo‘lganda yurak urishi o‘zgaruvchanligi oshadi va tana tinchlanadi (Zaccaro va boshq., 2018).",
       ru: "Ясавийская традиция, дыхательная система Нурсафардийя, упражнение сидя. Совпадает с исследованиями медленного дыхания: при частоте ниже примерно 10 дыханий в минуту вариабельность сердечного ритма растёт и тело успокаивается (Zaccaro и др., 2018).",
     },
@@ -190,7 +190,7 @@ export const nafasExercises: NafasExercise[] = [
     title: { en: "6. The walk of breath (with naẓar bar qadam)", uz: "6. Nafas sayri (nazar bar qadam bilan)", ru: "6. Прогулка дыхания (с назар бар кадам)" },
     school: "yasawi",
     source: {
-      en: "Yasawī tradition, Nursafardiyya breathing system, walking practice, joined here to the Khwājagān principle naẓar bar qadam, \"watching the step\": the gaze kept low and the attention with the feet.",
+      en: "Yassavi tradition, Nursafardiyya breathing system, walking practice, joined here to the Khwājagān principle naẓar bar qadam, \"watching the step\": the gaze kept low and the attention with the feet.",
       uz: "Yassaviya an’anasi, Nursafardiyya nafas tizimi, yurib bajariladigan mashq; bu yerda Xojagonning «nazar bar qadam» — «qadamga nazar» tamoyili bilan birlashtirilgan: nigoh pastda, diqqat oyoqlarda.",
       ru: "Ясавийская традиция, дыхательная система Нурсафардийя, упражнение при ходьбе; здесь оно соединено с принципом Ходжаган «назар бар кадам» — «взгляд на шаг»: взгляд опущен, внимание со ступнями.",
     },
@@ -211,7 +211,7 @@ export const nafasExercises: NafasExercise[] = [
     id: "old-sufis-step",
     title: { en: "7. The old Sufi's step", uz: "7. Keksa so‘fiy qadami", ru: "7. Поступь старого суфия" },
     school: "yasawi",
-    source: { en: "Yasawī tradition, Nursafardiyya breathing system, walking practice.", uz: "Yassaviya an’anasi, Nursafardiyya nafas tizimi, yurib bajariladigan mashq.", ru: "Ясавийская традиция, дыхательная система Нурсафардийя, упражнение при ходьбе." },
+    source: { en: "Yassavi tradition, Nursafardiyya breathing system, walking practice.", uz: "Yassaviya an’anasi, Nursafardiyya nafas tizimi, yurib bajariladigan mashq.", ru: "Ясавийская традиция, дыхательная система Нурсафардийя, упражнение при ходьбе." },
     how: [
       {
         en: "Stand with your feet together. Rest your hands behind you at the lower back, the right hand holding the left wrist (women the reverse). Let your shoulders come slightly forward.",
@@ -238,7 +238,7 @@ export const nafasExercises: NafasExercise[] = [
     title: { en: "8. Closing: Āmīn", uz: "8. Yakun: Omin", ru: "8. Завершение: Амин" },
     school: "yasawi",
     source: {
-      en: "Yasawī tradition, Nursafardiyya breathing system, standing practice \"End of the prayer: Āmīn.\"",
+      en: "Yassavi tradition, Nursafardiyya breathing system, standing practice \"End of the prayer: Āmīn.\"",
       uz: "Yassaviya an’anasi, Nursafardiyya nafas tizimi, tik turib bajariladigan «Duo yakuni: Omin» mashqi.",
       ru: "Ясавийская традиция, дыхательная система Нурсафардийя, упражнение стоя «Окончание молитвы: Амин».",
     },
@@ -476,7 +476,7 @@ export const nafasSources: T[] = [
     ru: "«Рашахат айн ал-хайат», перевод Sufi Atlas: одиннадцать слов и рашха о хуш дар дам.",
   },
   {
-    en: "The Nursafardiyya breathing system of the Yasawī line (Tashkent), and the living breath practice of the Naqshbandī line in Uzbekistan.",
+    en: "The Nursafardiyya breathing system of the Yassavi line (Tashkent), and the living breath practice of the Naqshbandī line in Uzbekistan.",
     uz: "Yassaviya yo‘lining Nursafardiyya nafas tizimi (Toshkent) va O‘zbekistondagi naqshbandiya yo‘lining tirik nafas amaliyoti.",
     ru: "Дыхательная система Нурсафардийя ясавийской линии (Ташкент) и живая дыхательная практика накшбандийской линии в Узбекистане.",
   },

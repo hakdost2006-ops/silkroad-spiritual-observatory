@@ -81,7 +81,7 @@ export function LineagesPage() {
               </p>
               <div className="mt-5 flex flex-wrap gap-2">
                 <Chip>Khwajagan</Chip>
-                <Chip>Yasaviyya</Chip>
+                <Chip>Yassaviya</Chip>
                 <Chip>Kubrawiyya</Chip>
                 <Chip>Naqshbandiyya</Chip>
                 <Chip>Nursafardiyya</Chip>

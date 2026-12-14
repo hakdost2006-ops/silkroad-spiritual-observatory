@@ -17,7 +17,7 @@ export const virdUi = {
     what: [
       "A vird (Arabic wird, plural awrād) is a set daily portion of remembrance. Every Sufi house of Central Asia kept one, and students recited it morning and evening as a thread that ties the day to God.",
       "This vird is optional. It is offered to anyone who wants to deepen their devotion, whether or not they ever meet the Sheikh. Those who go on to personal study will find it the natural ground for what the teacher gives in person.",
-      "It honours the masters to whom the school owes its way: Khwaja Ahmad Yasawi, Khwaja Baha al-Din Naqshband and Khwaja ʿUbaydullah Ahrar.",
+      "It honours the masters to whom the school owes its way: Khwaja Ahmad Yassavi, Khwaja Baha al-Din Naqshband and Khwaja ʿUbaydullah Ahrar.",
     ],
     howTitle: "How to recite",
     counselTitle: "Counsel",

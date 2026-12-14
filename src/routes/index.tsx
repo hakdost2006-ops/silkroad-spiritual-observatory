@@ -169,7 +169,7 @@ function Index() {
           <SectionHeader
             eyebrow="Masters of the Path"
             title="A dignified index of the friends of God"
-            intro="Poets, martyrs, jurists, healers — the human faces of the tradition, from Ahmad Yasawī on the steppe to Bahāʾ al-Dīn at Qasr-i ʿĀrifān."
+            intro="Poets, martyrs, jurists, healers — the human faces of the tradition, from Ahmad Yassavi on the steppe to Bahāʾ al-Dīn at Qasr-i ʿĀrifān."
           />
           <Ornament className="my-10" />
           <div className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -285,7 +285,7 @@ function Index() {
           <p className="mt-6 text-lg text-stone leading-relaxed">
             A contemporary Uzbek Sufi path of Zikr, Sema, breathwork, sacred letters, traditional
             healing, herbal wellness and martial arts — carried in the wider inheritance of the
-            Yasawiyya tradition.
+            Yassaviya tradition.
           </p>
           <div className="mt-10 flex flex-wrap gap-3 justify-center">
             {[

@@ -5,8 +5,8 @@ import { PageHeader } from "../components/ui-primitives";
 const studies = [
   {
     slug: "ahmad-yasawi",
-    tradition: "Yasaviyya",
-    title: "Aḥmad Yasawī: The Voice of the Hikmets",
+    tradition: "Yassaviya",
+    title: "Aḥmad Yassavi: The Voice of the Hikmets",
     description:
       "A source-led reading of Turkic wisdom poetry, dhikr, faqr, pilgrimage, and the layered textual memory of Turkistan.",
   },

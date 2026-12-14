@@ -193,7 +193,7 @@ export const naqshbandiChapters: NaqshbandiChapter[] = [
     place: "Khurasan / the Bukhara oasis",
     title: "Before there was an order, there were companions",
     paragraphs: [
-      "The story begins in a landscape of movement: teachers travelling between Khurasan and Transoxiana, scholars at the mosque, artisans at their work, and small circles in which companionship carried a teaching that a book alone could not contain. Yusuf Hamadani belongs to this earlier world. Later Yasawi and Khwajagan genealogies both remember him; each inherited that memory in its own way.",
+      "The story begins in a landscape of movement: teachers travelling between Khurasan and Transoxiana, scholars at the mosque, artisans at their work, and small circles in which companionship carried a teaching that a book alone could not contain. Yusuf Hamadani belongs to this earlier world. Later Yassavi and Khwajagan genealogies both remember him; each inherited that memory in its own way.",
       "Around Abd al-Khaliq Ghijduwani, the Khwajagan came to remember an inward discipline joined to ordinary life. The familiar Bukhara succession names Riwgari, Faghnawi, Ramitani, Samasi and Amir Kulal. Yet the older record is less tidy than the later chain. DeWeese's study of Maslak al-arifin uncovers competing succession protocols and two redactions whose differences matter. The field contained argument as well as continuity.",
       "For a Sufi reader, this need not empty the lineage of meaning. It asks us to hear two things together: the community's fidelity to its masters and the historical work through which that fidelity became a shared story. Silent and audible remembrance, local circles and claims to authority were part of a living conversation.",
     ],
@@ -295,7 +295,7 @@ export const naqshbandiProfiles: Record<string, NaqshbandiProfile> = {
   },
   "yusuf-hamadani": {
     paragraphs: [
-      "Hamadani connects the history to an earlier world of learning and travel between western Iran, Baghdad, Merv and Transoxiana. Later Yasawi and Khwajagan communities both placed him within their ancestry. His significance is therefore larger than the role of a single precursor in a later Naqshbandi chart.",
+      "Hamadani connects the history to an earlier world of learning and travel between western Iran, Baghdad, Merv and Transoxiana. Later Yassavi and Khwajagan communities both placed him within their ancestry. His significance is therefore larger than the role of a single precursor in a later Naqshbandi chart.",
     ],
     contribution:
       "A Khurasan-Transoxiana bridge remembered by more than one Central Asian tradition.",

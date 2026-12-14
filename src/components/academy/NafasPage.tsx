@@ -21,9 +21,9 @@ export const nafasUi = {
   en: {
     title: "Nafas: the foundations of breath",
     eyebrow: "Free class · all doors",
-    intro: "Gentle breath practice from the Yasawī and Naqshbandī schools of Central Asia, open to anyone, with no breath holds.",
+    intro: "Gentle breath practice from the Yassavi and Naqshbandī schools of Central Asia, open to anyone, with no breath holds.",
     metaDescription:
-      "A free class in Sufi breath practice: hūsh dar dam and twelve gentle exercises from the Yasawī (Nursafardiyya) and Naqshbandī schools of Central Asia, in English, Uzbek and Russian.",
+      "A free class in Sufi breath practice: hūsh dar dam and twelve gentle exercises from the Yassavi (Nursafardiyya) and Naqshbandī schools of Central Asia, in English, Uzbek and Russian.",
     source: "Source",
     how: "How",
     length: "Length",

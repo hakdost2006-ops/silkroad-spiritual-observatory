@@ -184,7 +184,7 @@ export function LocalizedAtlas({ locale, path }: { locale: TranslatedLocale; pat
         </section>
       )}
       {path === "/library" && <Library locale={locale} />}
-      {path === "/orders/yasaviyya" && <Yasawiyya locale={locale} />}
+      {path === "/orders/yasaviyya" && <Yassaviya locale={locale} />}
     </div>
   );
 }
@@ -539,7 +539,7 @@ function Library({ locale }: { locale: TranslatedLocale }) {
   );
 }
 
-function Yasawiyya({ locale }: { locale: TranslatedLocale }) {
+function Yassaviya({ locale }: { locale: TranslatedLocale }) {
   const copy = pageCopy[locale];
   const supplement = yasawiyyaSupplements[locale];
   const chapters = yasawiyyaJourney.map((chapter, index) => ({

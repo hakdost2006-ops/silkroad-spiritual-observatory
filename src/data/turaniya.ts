@@ -27,7 +27,7 @@ export const tiers = [
     name: "Studies",
     access: "Free with a learner account",
     description:
-      "The full Parsa course, Names Paths 3–8, the letter correspondences in Ibn Turka and al-Būnī, and courses on Navoi, Yasawi and Kubra.",
+      "The full Parsa course, Names Paths 3–8, the letter correspondences in Ibn Turka and al-Būnī, and courses on Navoi, Yassavi and Kubra.",
     gate: "A written reflection of about 800 words on one primary passage. Each is read personally by the editor, who replies; for some students it opens the way to personal study.",
   },
   {
@@ -48,7 +48,7 @@ export const orientation = [
   },
   {
     title: "A map of Central Asian Sufism",
-    text: "Khurasan, Bukhara, Khwarazm and the steppe: the Khwajagan, Naqshbandiyya, Yasawiyya and Kubrawiyya on one map and one timeline.",
+    text: "Khurasan, Bukhara, Khwarazm and the steppe: the Khwajagan, Naqshbandiyya, Yassaviya and Kubrawiyya on one map and one timeline.",
   },
   {
     title: "How to read a source",
@@ -88,7 +88,7 @@ export const doors: Door[] = [
     studies: [
       "Parsa Modules 5–12: divine unity, love and the guide, lights and Names, the robe and the people of blame, the Poles and the Khwajagan",
       "The Breezes of Love: Navoi's lives of the masters",
-      "The Voice of the Hikmets: Ahmad Yasawi",
+      "The Voice of the Hikmets: Ahmad Yassavi",
       "The Ten Principles: Najm al-Din Kubra, from the Arabic",
     ],
     advanced: "Persian and Arabic reading circles on the masters' texts.",
@@ -233,7 +233,7 @@ export const upcomingCourses = [
   },
   {
     title: "The Voice of the Hikmets",
-    text: "Ahmad Yasawi's wisdom poems and how a Turkic devotional voice reached us through manuscripts and print.",
+    text: "Ahmad Yassavi's wisdom poems and how a Turkic devotional voice reached us through manuscripts and print.",
   },
   {
     title: "The Ten Principles",

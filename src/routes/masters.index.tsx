@@ -11,7 +11,7 @@ export const Route = createFileRoute("/masters/")({
       {
         name: "description",
         content:
-          "Ahmad Yasawī, Najm al-Dīn Kubrā, Bahāʾ al-Dīn Naqshband, Yūsuf Hamadānī, ʿAbd al-Khāliq Ghujdawānī, Khwāja Aḥrār and more.",
+          "Ahmad Yassavi, Najm al-Dīn Kubrā, Bahāʾ al-Dīn Naqshband, Yūsuf Hamadānī, ʿAbd al-Khāliq Ghujdawānī, Khwāja Aḥrār and more.",
       },
       { property: "og:title", content: "Masters of the Path" },
       { property: "og:description", content: "A dignified index of Central Asian Sufi masters." },

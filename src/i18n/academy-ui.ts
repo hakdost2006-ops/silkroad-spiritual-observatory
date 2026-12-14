@@ -5,11 +5,11 @@ export const academyUi = {
   en: {
     virdLabel: 'Free companion class · all doors',
     virdTitle: 'The Turaniya Vird',
-    virdText: "The school's daily litany in full, honouring Yasawi, Naqshband and Ahrar: Qurʾanic recitations, salawat, supplications and the counted dhikr, with a counter. Optional, for anyone who wants to deepen their practice.",
+    virdText: "The school's daily litany in full, honouring Yassavi, Naqshband and Ahrar: Qurʾanic recitations, salawat, supplications and the counted dhikr, with a counter. Optional, for anyone who wants to deepen their practice.",
     virdOpen: 'Open the vird',
     nafasLabel: 'Free class · all doors',
     nafasTitle: 'Nafas: the foundations of breath',
-    nafasText: 'Hūsh dar dam and twelve gentle breath exercises from the Yasawī (Nursafardiyya) and Naqshbandī schools of Central Asia, with a breathing pacer. No breath holds; open to anyone.',
+    nafasText: 'Hūsh dar dam and twelve gentle breath exercises from the Yassavi (Nursafardiyya) and Naqshbandī schools of Central Asia, with a breathing pacer. No breath holds; open to anyone.',
     nafasOpen: 'Open the breath class',
     womenLabel: 'Free lesson · all doors',
     womenTitle: 'Women Who Carried the Light',
@@ -25,7 +25,7 @@ export const academyUi = {
       "Self-paced courses on the masters and schools of Central Asian Sufism, built on their own texts. Begin with Muhammad Parsa's Decisive Discourse.",
     h1: "Turaniya Academy",
     headerAlt:
-      "Turaniya Academy header plate: a ribbed Timurid dome above the Names al-Jāmiʿ and an-Nūr; the Khwājagān, Kubrawiyya, Naqshbandiyya and Yasaviyya with their regions around a 4×4 abjad square with the constant 3,323; the Names al-Qayyūm and al-Ḥakīm; and the Qurʾānic opening letters",
+      "Turaniya Academy header plate: a ribbed Timurid dome above the Names al-Jāmiʿ and an-Nūr; the Khwājagān, Kubrawiyya, Naqshbandiyya and Yassaviya with their regions around a 4×4 abjad square with the constant 3,323; the Names al-Qayyūm and al-Ḥakīm; and the Qurʾānic opening letters",
     heroText:
       "Learn the masters and schools of Central Asian Sufism from their own texts, at your own pace. Turaniya takes its name from Turan, the old name for the lands beyond the Oxus where these masters lived and taught.",
     whereToBegin: "Where to begin",
@@ -76,7 +76,7 @@ export const academyUi = {
     isAndIsNot: "What Turaniya is, and is not",
     isNot: [
       "Turaniya is a school of texts. It is not a tariqa, and its courses give no initiation or spiritual authorization.",
-      "Behind the school is a living practice, not only an archive. Students who complete the Studies level may ask to continue in personal study with the editor, who was formed in the Naqshbandi and Yasawi traditions of Central Asia. This is offered privately, at the teacher's discretion, and is not a pledge to any order.",
+      "Behind the school is a living practice, not only an archive. Students who complete the Studies level may ask to continue in personal study with the editor, who was formed in the Naqshbandi and Yassavi traditions of Central Asia. This is offered privately, at the teacher's discretion, and is not a pledge to any order.",
       "The school gives its own daily vird in full, with its counted dhikr, as an optional practice for anyone who wants to deepen their devotion before meeting the Sheikh. Beyond the vird and the Qurʾanic and prophetic recitations in the lessons, practices of other orders are described as the sources describe them; the foundations of breath are taught openly in the Nafas class, while breath holds, retreat and healing belong to study with a teacher.",
       "It gives no medical, psychological or religious rulings.",
       "Course materials are AI-assisted and reviewed by the editors before they open. Each lesson shows its review status and the pages it draws on.",

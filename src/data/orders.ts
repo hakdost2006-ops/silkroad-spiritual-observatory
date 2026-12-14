@@ -52,26 +52,26 @@ export const orders: Order[] = [
   },
   {
     slug: "yasaviyya",
-    name: "Yasaviyya",
-    altNames: ["Yassavi", "Yasawi"],
-    founder: "Aḥmad Yasawī",
+    name: "Yassaviya",
+    altNames: ["Yassavi", "Yassavi"],
+    founder: "Aḥmad Yassavi",
     founded: "12th c. CE — Turkistan (Yasi)",
     region: "Turkistan, Mawarannahr, Khwarazm, Volga-Ural",
     tagline: "A Turkic voice becoming poetry, communities, shrines, and sacred memory",
     overview:
-      "The Yasaviyya formed around the remembered authority of Aḥmad Yasawī at Yasi, now Turkistan, and a layered Turkic devotional corpus transmitted in his name. Its history unfolds through poetry, teaching circles, family and regional lineages, shrine networks, later prose works, and changing communal affiliations rather than one continuous bureaucracy.",
+      "The Yassaviya formed around the remembered authority of Aḥmad Yassavi at Yasi, now Turkistan, and a layered Turkic devotional corpus transmitted in his name. Its history unfolds through poetry, teaching circles, family and regional lineages, shrine networks, later prose works, and changing communal affiliations rather than one continuous bureaucracy.",
     teachings: [
       "Hikmet as memorable Turkic spiritual formation",
       "Return, remembrance, service, faqr, and prophetic attachment",
       "Adab tested in conduct, companionship, and care for the vulnerable",
     ],
     practices: [
-      "Vocal remembrance documented in later Yasawi sources",
+      "Vocal remembrance documented in later Yassavi sources",
       "Recitation and communal transmission of hikmets",
       "Retreat and service described historically, not prescribed online",
     ],
     texts: [
-      { title: "Dīwān-i Ḥikmat", author: "Layered Yasawi textual tradition" },
+      { title: "Dīwān-i Ḥikmat", author: "Layered Yassavi textual tradition" },
       { title: "Mirʾāt al-qulūb", author: "Sufi Muhammad Danishmand" },
       { title: "Ḥadīqat al-ʿārifīn", author: "Ishaq Khwaja tradition" },
     ],
@@ -79,9 +79,9 @@ export const orders: Order[] = [
     sites: ["turkistan", "sayram"],
     related: ["khwajagan", "bektashiyya"],
     legacy:
-      "The Yasaviyya remains a foundational memory of Turkic Sufism across Central Asia and the wider Turkic world. Claims of direct descent in Anatolia or elsewhere require separate evidence from broader literary, devotional, or cultural influence.",
+      "The Yassaviya remains a foundational memory of Turkic Sufism across Central Asia and the wider Turkic world. Claims of direct descent in Anatolia or elsewhere require separate evidence from broader literary, devotional, or cultural influence.",
     notes:
-      "The present mausoleum at Turkistan was commissioned in 1389, more than two centuries after Yasawi. It is evidence of his expanding Timurid and later afterlife, not a building from his own lifetime.",
+      "The present mausoleum at Turkistan was commissioned in 1389, more than two centuries after Yassavi. It is evidence of his expanding Timurid and later afterlife, not a building from his own lifetime.",
   },
   {
     slug: "khwajagan",
@@ -106,7 +106,7 @@ export const orders: Order[] = [
     legacy:
       "From the Khwājagān sprang the Naqshbandī sensibility that would define Central Asian, Mughal and Ottoman Sufism.",
     notes:
-      "Yūsuf Hamadānī is regarded as the pivot shared between the Yasavī and Naqshbandī branches of the Khwājagān.",
+      "Yūsuf Hamadānī is regarded as the pivot shared between the Yassavi and Naqshbandī branches of the Khwājagān.",
   },
   {
     slug: "naqshbandiyya",
@@ -185,9 +185,9 @@ export const orders: Order[] = [
     founder: "Ḥājjī Bektāsh Walī",
     founded: "13th c. CE — Anatolia",
     region: "Anatolia, Balkans",
-    tagline: "The Anatolian daughter of the Yasavī steppe",
+    tagline: "The Anatolian daughter of the Yassavi steppe",
     overview:
-      "Traditionally traced to Ḥājjī Bektāsh Walī, whose lineage draws from Aḥmad Yasawī's Turkic dervishes. Central to Ottoman Janissary spirituality and to Alevi-Bektashi culture today.",
+      "Traditionally traced to Ḥājjī Bektāsh Walī, whose lineage draws from Aḥmad Yassavi's Turkic dervishes. Central to Ottoman Janissary spirituality and to Alevi-Bektashi culture today.",
     teachings: ["Love of the Ahl al-Bayt", "Interior sharīʿa", "Poetic transmission"],
     practices: ["Cem ritual", "Semah", "Communal meal (sofra)"],
     texts: [{ title: "Makālāt", author: "Ḥājjī Bektāsh Walī" }],
@@ -224,7 +224,7 @@ export const orders: Order[] = [
     region: "Uzbekistan and diaspora",
     tagline: "A living Central Asian path of healing, martial arts and Zikr",
     overview:
-      "Nursafardiyya is a contemporary Uzbek Sufi tradition whose own materials locate its direct spiritual reference in Ahmad Yasawī and the Yasawiyya path. It integrates Zikr and Sema, traditional healing, Sufi martial arts, breathwork, sacred letters and herbal medicine within a coherent living pedagogy.",
+      "Nursafardiyya is a contemporary Uzbek Sufi tradition whose own materials locate its direct spiritual reference in Ahmad Yassavi and the Yassaviya path. It integrates Zikr and Sema, traditional healing, Sufi martial arts, breathwork, sacred letters and herbal medicine within a coherent living pedagogy.",
     teachings: [
       "Integral practice of body, breath and heart",
       "Sacred letters and their inner correspondences",

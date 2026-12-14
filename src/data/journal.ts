@@ -35,7 +35,7 @@ export const journalArticles: JournalArticle[] = [
     body: [
       {
         paragraphs: [
-          "Draw a line from Khwarazm on the Aral Sea down through Bukhara and Samarkand to Herat, and another east along the Syr Darya to Turkestan. Inside that country, over about four centuries, three of the great Sufi orders of the Muslim world took shape: the Yasawiyya, the Kubrawiyya and the Naqshbandiyya. From there they travelled to Anatolia and the Balkans, to Kashmir and Mughal India, to the Caucasus, the Volga and China, and in our own century to Europe and America.",
+          "Draw a line from Khwarazm on the Aral Sea down through Bukhara and Samarkand to Herat, and another east along the Syr Darya to Turkestan. Inside that country, over about four centuries, three of the great Sufi orders of the Muslim world took shape: the Yassaviya, the Kubrawiyya and the Naqshbandiyya. From there they travelled to Anatolia and the Balkans, to Kashmir and Mughal India, to the Caucasus, the Volga and China, and in our own century to Europe and America.",
           "Most people who meet Sufism today meet it through Rumi, through Persian poetry in translation, or through modern teachers in the West. Far fewer know that a great deal of what they are practising was shaped in a handful of towns along the Silk Road. Fewer still can read what the masters of those towns actually said, because almost none of it has been translated.",
           "The Sufi Atlas exists to change that.",
         ],
@@ -46,7 +46,7 @@ export const journalArticles: JournalArticle[] = [
           "It is not gold, and it is not only the famous mausoleums of Turkestan, Bukhara and Samarkand. It is a body of knowledge about the human being, tested over eight centuries, and it has at least four parts.",
           "The first is a discipline of attention. The masters of Bukhara, the Khwajagan, summed up their way in a few Persian phrases: hush dar dam, awareness in every breath; nazar bar qadam, keeping the eye on the step; safar dar watan, travelling inward while staying at home; khalwat dar anjuman, solitude in the crowd. In an age built to scatter our attention, these are not antique sayings. They are a practical answer to the most modern of problems.",
           "The second is a way of living in the world rather than escaping it. Baha al-Din Naqshband is remembered for the saying, “the hand at work, the heart with the Friend.” His followers were craftsmen, merchants, scholars and statesmen. They did not ask their students to leave the bazaar; they taught them to keep the heart awake inside it.",
-          "The third is a living Turkic voice. Ahmad Yasawi's wisdom poems were sung on the steppe in a language the people spoke, and Alisher Navoi later wrote a whole book of saints in Chagatai Turkic so that his own people could read the lives of the friends of God. The spiritual literature of the Turkic world begins here.",
+          "The third is a living Turkic voice. Ahmad Yassavi's wisdom poems were sung on the steppe in a language the people spoke, and Alisher Navoi later wrote a whole book of saints in Chagatai Turkic so that his own people could read the lives of the friends of God. The spiritual literature of the Turkic world begins here.",
           "The fourth is a meeting of science and spirit. The Samarkand of Ulugbek's observatory was also the city of Khwaja Ahrar. Ibn Turka, writing in the same years, treated the science of letters as a serious inquiry into language, breath and being. Central Asian Sufism grew up beside mathematics, astronomy and medicine, not against them.",
         ],
       },
@@ -54,7 +54,7 @@ export const journalArticles: JournalArticle[] = [
         heading: "The masters, across time",
         paragraphs: [
           "We will follow these masters one by one in the weeks ahead. Here is the outline of the road.",
-          "It begins with Khwaja Yusuf Hamadani, who died at Marv in 1140. Both of the great lines remember him as their teacher. From him came Abd al-Khaliq Ghijduvani, who taught the silent remembrance of the heart and set down the first principles of the Khwajagan, and Ahmad Yasawi of Turkestan, whose Turkic followers carried the path across the steppe. Later tradition remembers Hajji Bektash, the patron saint of Anatolia's Bektashis, as one of Yasawi's spiritual heirs.",
+          "It begins with Khwaja Yusuf Hamadani, who died at Marv in 1140. Both of the great lines remember him as their teacher. From him came Abd al-Khaliq Ghijduvani, who taught the silent remembrance of the heart and set down the first principles of the Khwajagan, and Ahmad Yassavi of Turkestan, whose Turkic followers carried the path across the steppe. Later tradition remembers Hajji Bektash, the patron saint of Anatolia's Bektashis, as one of Yassavi's spiritual heirs.",
           "In Khwarazm, Najm al-Din Kubra wrote one of the most original books in all of Sufism, a record of the lights and colours the seeker meets on the inner road. Tradition says he died defending Urgench against the Mongols in 1221. His school did not die with him: through Ali Hamadani it reached Kashmir in the fourteenth century.",
           "In the villages around Bukhara the Khwajagan handed the path from master to master until Baha al-Din Naqshband, who died in 1389 and whose name the Naqshbandi order still carries. His disciple Muhammad Parsa gathered his words and wrote the great compendium we are now translating. In the next century Khwaja Ubaydullah Ahrar made Samarkand the centre of the order and counselled the Timurid princes, while in Herat the poet Jami and his friend Alisher Navoi wrote the order's spirituality into Persian and Turkic literature. Babur, the founder of the Mughal empire, put one of Ahrar's treatises into Turkic verse.",
           "From India the road turned back west. Ahmad Sirhindi, who died in 1624, renewed the Naqshbandi way in Mughal India, and two centuries later Khalid al-Baghdadi carried that renewal to the Ottoman lands, Kurdistan and the Caucasus, where Naqshbandi murids stood with Imam Shamil. In Istanbul, the Uzbek lodge at Uskudar sheltered pilgrims and travellers from Bukhara for nearly two centuries.",
@@ -89,7 +89,7 @@ export const journalArticles: JournalArticle[] = [
       { label: "Yusuf Hamadani", href: "/masters/yusuf-hamadani" },
       { label: "Baha al-Din Naqshband", href: "/masters/bahauddin-naqshband" },
       { label: "Najm al-Din Kubra", href: "/masters/najm-al-din-kubra" },
-      { label: "Ahmad Yasawi", href: "/masters/ahmad-yasawi" },
+      { label: "Ahmad Yassavi", href: "/masters/ahmad-yasawi" },
       { label: "Turaniya: the Sufi Atlas Academy", href: "/academy" },
     ],
     sources: [
@@ -190,7 +190,7 @@ export const journalArticles: JournalArticle[] = [
       {
         paragraphs: [
           "In the 1490s, Alisher Navoi, the poet and statesman of Timurid Herat, completed Nasāʾim al-maḥabba, “Breezes of Love”. It is a Chagatai Turkic reworking of his friend ʿAbd al-Raḥmān Jāmī's Persian Nafaḥāt al-uns, the most widely read collection of Sufi biographies in the eastern Islamic world.",
-          "Navoi did more than translate. He reshaped entries and added masters whom a Turkic-speaking reader would expect to meet, among them the shaykhs of the Turkic Sufi tradition associated with Ahmad Yasawi. The result is the great saints' encyclopedia of the Turkic world.",
+          "Navoi did more than translate. He reshaped entries and added masters whom a Turkic-speaking reader would expect to meet, among them the shaykhs of the Turkic Sufi tradition associated with Ahmad Yassavi. The result is the great saints' encyclopedia of the Turkic world.",
         ],
       },
       {

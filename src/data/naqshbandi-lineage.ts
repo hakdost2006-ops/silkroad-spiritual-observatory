@@ -82,7 +82,7 @@ export const naqshbandiLineageNodes: LineageNode[] = [
     place: "Merv and Transoxiana",
     phase: "formation",
     summary:
-      "A scholar and ascetic remembered as a hinge between Khurasani teaching and the later Yasawi and Khwajagan inheritances.",
+      "A scholar and ascetic remembered as a hinge between Khurasani teaching and the later Yassavi and Khwajagan inheritances.",
     evidence: "early-tradition",
     masterSlug: "yusuf-hamadani",
     sourceRefs: ["W07", "DWS"],

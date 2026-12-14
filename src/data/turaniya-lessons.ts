@@ -101,7 +101,7 @@ export const lessons: Lesson[] = [
         heading: "What Sufism is not",
         paragraphs: [
           "It is not one voice. Central Asian Sufism includes the silent remembrance of the Naqshbandis and the spoken remembrance of the Yasawis, sober masters and ecstatic ones, jurists and poets. Later lessons will set them side by side rather than reduce them to one type.",
-          "It is not only poetry. The poems of Rumi, Yasawi and Navoi are its best-known face, but behind them stand manuals of conduct, letters, biographies and long works of theology such as Parsa's.",
+          "It is not only poetry. The poems of Rumi, Yassavi and Navoi are its best-known face, but behind them stand manuals of conduct, letters, biographies and long works of theology such as Parsa's.",
           "It was never free of criticism. Some scholars attacked Sufi practices in every century, and Sufis criticised one another. Knowing the debate is part of knowing the tradition.",
         ],
       },
@@ -189,7 +189,7 @@ export const lessons: Lesson[] = [
       source:
         "Yusuf al-Hamadani, quoted by Muhammad Parsa, The Decisive Discourse (Faṣl al-khiṭāb), printed page 7, unit P007-R10A. Sufi Atlas research translation.",
       note:
-        "Hamadani is the right place to begin: two of the great Central Asian lines, the Khwajagan and the Yasawiyya, trace themselves to him.",
+        "Hamadani is the right place to begin: two of the great Central Asian lines, the Khwajagan and the Yassaviya, trace themselves to him.",
     },
     reading: [
       {
@@ -204,7 +204,7 @@ export const lessons: Lesson[] = [
         paragraphs: [
           "Yusuf al-Hamadani (d. 1140) taught in Merv and Bukhara. Two of his disciples founded traditions that shaped the whole region.",
           "ʿAbd al-Khaliq Ghijduvani (twelfth century; his death date is disputed) began the line called the Khwajagan, “the Masters”. He is remembered for silent remembrance of the heart and for short principles of attention such as “awareness in the breath” and “watching one's step”.",
-          "Ahmad Yasawi (traditionally d. 1166) took the path to the Turkic peoples of the steppe. His wisdom poems, the Hikmets, are in Turkic, and his order became known for remembrance aloud. Timur later built the great shrine over his tomb in Turkistan.",
+          "Ahmad Yassavi (traditionally d. 1166) took the path to the Turkic peoples of the steppe. His wisdom poems, the Hikmets, are in Turkic, and his order became known for remembrance aloud. Timur later built the great shrine over his tomb in Turkistan.",
         ],
       },
       {
@@ -223,35 +223,35 @@ export const lessons: Lesson[] = [
       {
         heading: "How to hold the map",
         paragraphs: [
-          "Think of three families with shared roots: the Khwajagan–Naqshbandiyya of Bukhara and Samarkand, the Yasawiyya of the Turkic steppe, and the Kubrawiyya of Khwarazm. Their members read one another, sometimes belonged to more than one order, and argued about method. Later lessons follow each family through its own texts.",
+          "Think of three families with shared roots: the Khwajagan–Naqshbandiyya of Bukhara and Samarkand, the Yassaviya of the Turkic steppe, and the Kubrawiyya of Khwarazm. Their members read one another, sometimes belonged to more than one order, and argued about method. Later lessons follow each family through its own texts.",
         ],
       },
     ],
     terms: [
       { term: "Khwajagan", meaning: "“the Masters”: the line from Ghijduvani to Naqshband" },
       { term: "Naqshbandiyya", meaning: "the order named after Baha al-Din Naqshband" },
-      { term: "Yasawiyya", meaning: "the order of Ahmad Yasawi" },
+      { term: "Yassaviya", meaning: "the order of Ahmad Yassavi" },
       { term: "Kubrawiyya", meaning: "the order of Najm al-Din Kubra" },
-      { term: "Hikmet", meaning: "a wisdom poem in Turkic, the form associated with Yasawi" },
+      { term: "Hikmet", meaning: "a wisdom poem in Turkic, the form associated with Yassavi" },
     ],
     evidence: {
       kind: "Historical record and hagiographical memory",
-      text: "The deaths of Hamadani, Kubra, Naqshband and Parsa are securely dated. Ghijduvani's dates are disputed, and Yasawi's death in 1166 is traditional. Many links between masters are reported first in later biographies, so the Atlas marks them by evidence kind on its lineage pages.",
+      text: "The deaths of Hamadani, Kubra, Naqshband and Parsa are securely dated. Ghijduvani's dates are disputed, and Yassavi's death in 1166 is traditional. Many links between masters are reported first in later biographies, so the Atlas marks them by evidence kind on its lineage pages.",
     },
     today:
       "For people from Uzbekistan, Tajikistan, Kazakhstan and Turkmenistan, these names are street names, shrines and family memory. The map lets them see those memories as one connected history, and lets everyone else see Central Asia as a centre, not a margin, of Islamic thought.",
     checks: [
       {
-        prompt: "Which teacher do both the Khwajagan and the Yasawiyya trace back to?",
+        prompt: "Which teacher do both the Khwajagan and the Yassaviya trace back to?",
         options: ["Najm al-Din Kubra", "Yusuf al-Hamadani", "Baha al-Din Naqshband", "ʿAlishir Navoi"],
         answer: 1,
-        explanation: "Ghijduvani and Yasawi are both remembered as disciples of Yusuf al-Hamadani.",
+        explanation: "Ghijduvani and Yassavi are both remembered as disciples of Yusuf al-Hamadani.",
       },
       {
         prompt: "Which order is most associated with remembrance aloud and Turkic wisdom poems?",
-        options: ["Naqshbandiyya", "Kubrawiyya", "Yasawiyya", "Khwajagan"],
+        options: ["Naqshbandiyya", "Kubrawiyya", "Yassaviya", "Khwajagan"],
         answer: 2,
-        explanation: "Ahmad Yasawi's Hikmets are Turkic poems, and his order is known for vocal remembrance.",
+        explanation: "Ahmad Yassavi's Hikmets are Turkic poems, and his order is known for vocal remembrance.",
       },
       {
         prompt: "Where did Najm al-Din Kubra teach and die?",
@@ -261,7 +261,7 @@ export const lessons: Lesson[] = [
       },
       {
         prompt: "Who wrote The Decisive Discourse?",
-        options: ["Muhammad Parsa", "Ahmad Yasawi", "Jami", "Yusuf al-Hamadani"],
+        options: ["Muhammad Parsa", "Ahmad Yassavi", "Jami", "Yusuf al-Hamadani"],
         answer: 0,
         explanation: "Muhammad Parsa of Bukhara, a disciple of Baha al-Din Naqshband, wrote Faṣl al-khiṭāb.",
       },

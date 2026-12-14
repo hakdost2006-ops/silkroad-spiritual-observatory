@@ -12,9 +12,9 @@ export const orderVisuals = {
   },
   yasaviyya: {
     src: ahmadYasawiHikmetManuscript,
-    alt: "Historic Chagatai-language Hikmet attributed to Ahmad Yasawi",
+    alt: "Historic Chagatai-language Hikmet attributed to Ahmad Yassavi",
     caption:
-      "A Chagatai-language Hikmet displayed in the Yasawi Heritage and Ancient Turkistan exhibition, Kazan.",
+      "A Chagatai-language Hikmet displayed in the Yassavi Heritage and Ancient Turkistan exhibition, Kazan.",
     credit: "Vyacheslav Kirillin / Wikimedia Commons",
     license: "CC BY-SA 4.0",
     sourceUrl:

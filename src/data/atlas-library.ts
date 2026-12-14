@@ -45,7 +45,7 @@ export const libraryWorks: LibraryWork[] = [
     language: { en: "Persian", uz: "Fors tili", ru: "Персидский" },
     school: { en: "Khwājagān-Naqshbandī", uz: "Xojagon-Naqshbandiya", ru: "Ходжаган-Накшбандийя" },
     about: {
-      en: "The great history of the Naqshbandī masters, written by a disciple of the circle of Khwāja ʿUbayd Allāh Aḥrār. A long Discourse traces the generations of the Khwājagān from Yūsuf Hamadānī onward, including the Turkic line of Aḥmad Yasawī and his successors, and explains the eleven principles of the path. Three Aims and a Conclusion then give the life, teachings and wonders of Aḥrār himself.",
+      en: "The great history of the Naqshbandī masters, written by a disciple of the circle of Khwāja ʿUbayd Allāh Aḥrār. A long Discourse traces the generations of the Khwājagān from Yūsuf Hamadānī onward, including the Turkic line of Aḥmad Yassavi and his successors, and explains the eleven principles of the path. Three Aims and a Conclusion then give the life, teachings and wonders of Aḥrār himself.",
       uz: "Naqshbandiya ustozlarining buyuk tarixi; uni Xoja Ubaydulloh Ahror davrasidagi murid yozgan. Uzun «Maqola» Xojagon avlodlarini Yusuf Hamadoniydan boshlab, Ahmad Yassaviy va uning izdoshlari turkiy silsilasi bilan birga kuzatadi va yo‘lning o‘n bir tamoyilini sharhlaydi. Uch «Maqsad» va «Xotima» Ahrorning hayoti, ta’limoti va karomatlarini beradi.",
       ru: "Великая история накшбандийских мастеров, написанная учеником из круга Ходжи Убайдуллаха Ахрара. Пространное «Слово» прослеживает поколения Ходжаган от Юсуфа Хамадани, включая тюркскую линию Ахмада Ясави и его преемников, и разъясняет одиннадцать принципов пути. Три «Цели» и «Заключение» излагают жизнь, учение и чудеса самого Ахрара.",
     },
@@ -59,7 +59,7 @@ export const libraryWorks: LibraryWork[] = [
     status: "draft",
     contents: [
       "Preface",
-      "The Discourse: the generations of the Khwājagān, from Yūsuf Hamadānī; the Yasawī masters; Ghijduvānī and his successors; the eleven principles; Naqshband and his circle",
+      "The Discourse: the generations of the Khwājagān, from Yūsuf Hamadānī; the Yassavi masters; Ghijduvānī and his successors; the eleven principles; Naqshband and his circle",
       "First Aim: the family, birth, youth and early journeys of Khwāja Aḥrār",
       "Second Aim: Aḥrār's teachings on verses, hadith and the words of the friends of God",
       "Third Aim: his wonders and his dealings with rulers",
@@ -193,14 +193,14 @@ export const libraryWorks: LibraryWork[] = [
     author: "Khwāja Yūsuf Hamadānī",
     dates: "d. 1140",
     language: { en: "Persian", uz: "Fors tili", ru: "Персидский" },
-    school: { en: "Khwājagān (shared root of the Naqshbandī and Yasawī lines)", uz: "Xojagon (naqshbandiya va yassaviyaning umumiy ildizi)", ru: "Ходжаган (общий корень накшбандийской и ясавийской линий)" },
+    school: { en: "Khwājagān (shared root of the Naqshbandī and Yassavi lines)", uz: "Xojagon (naqshbandiya va yassaviyaning umumiy ildizi)", ru: "Ходжаган (общий корень накшбандийской и ясавийской линий)" },
     about: {
       en: "A short treatise in fourteen chapters, framed as answers to a questioner who asks who is the living and what is life. Hamadānī climbs through three ranks of life, through Islam, faith and excellence, and writes on remembrance and reflection, body, heart, secret and soul, and the breathing of the spirit.",
       uz: "O‘n to‘rt bobli qisqa risola; u «tirik kim va hayot nima?» deb so‘ragan kishiga javob shaklida yozilgan. Hamadoniy hayotning uch martabasi — islom, iymon va ehson orqali ko‘tariladi hamda zikr va tafakkur, tana, qalb, sirr va jon, ruhning nafas olishi haqida yozadi.",
       ru: "Краткий трактат в четырнадцати главах в форме ответов вопрошающему: кто живой и что такое жизнь? Хамадани восходит через три ступени жизни — ислам, веру и совершенство — и пишет о поминании и размышлении, теле, сердце, тайне и душе, о дыхании духа.",
     },
     why: {
-      en: "Hamadānī is the master whom both Ghijduvānī and Aḥmad Yasawī are remembered as following. This is the shared root of both great Central Asian lines, in his own words.",
+      en: "Hamadānī is the master whom both Ghijduvānī and Aḥmad Yassavi are remembered as following. This is the shared root of both great Central Asian lines, in his own words.",
       uz: "Hamadoniy — G‘ijduvoniy ham, Ahmad Yassaviy ham ergashgan deb eslanadigan ustoz. Bu Markaziy Osiyoning ikki buyuk yo‘lining umumiy ildizi, o‘z so‘zlari bilan.",
       ru: "Хамадани — мастер, которому, по преданию, следовали и Гиждувани, и Ахмад Ясави. Это общий корень обеих великих центральноазиатских линий, его собственными словами.",
     },

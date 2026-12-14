@@ -1,26 +1,26 @@
-// Bibi Seshanba and Mushkul Kushod: the page (sufiatlas.com/women/bibi-seshanba). December 2026.
+// Bibi Seshanba and Mushkul Kusho: the page (sufiatlas.com/women/bibi-seshanba). December 2026.
 // Built on Beck (Ulugbek) Kasimov's research for his book in progress, and on the women's own booklet,
 // Qissai Bibi Seshanba · Bibi Mushkul Kushod (Jizzakh, 1992; poem dated 1332 AH / 1913-14), translated from the Uzbek.
 // Qur'an and hadith are the Atlas's own translations from the Arabic. Modern studies are cited, never copied.
 // The page explains and weighs the gathering in the light of the Sharia; it is not a ritual script.
 
 export const seshanbaMeta = {
-  title: "Bibi Seshanba and Mushkul Kushod",
+  title: "Bibi Seshanba and Mushkul Kusho",
   eyebrow: "Women of the Path · Lady Tuesday and Lady Wednesday",
   intro:
     "For generations the women of Uzbek and Tajik homes have gathered on a Tuesday or a Wednesday to read the Qur'an, tell the story of a holy lady, pray for one another's needs and feed the widow and the orphan. This page tells what the gathering is, where it comes from, why some imams in Uzbekistan now oppose it, and how it stands in the light of the Qur'an, the Sunna and the Hanafi tradition of Central Asia.",
   description:
-    "Bibi Seshanba (Lady Tuesday) and Bibi Mushkul Kushod (Lady Loosener of Difficulties): the women's gatherings of Uzbekistan and Tajikistan, the Naqshbandi aunts, the 1913 booklet, why modern imams object, and an Islamic case for the gathering from the Qur'an, hadith and Hanafi law.",
+    "Bibi Seshanba (Lady Tuesday) and Bibi Mushkul Kusho (Lady Loosener of Difficulties): the women's gatherings of Uzbekistan and Tajikistan, the Naqshbandi aunts, the 1913 booklet, why modern imams object, and an Islamic case for the gathering from the Qur'an, hadith and Hanafi law.",
 };
 
 export const seshanbaBody = `
 ## A boy in the women's room {#opening}
 
-> For most of my life I did not know what I had seen in Biye's house in Juma. I knew only that women came, that men left, and that two names were spoken: Bibi Seshanba and Mushkul Kushod.
+> For most of my life I did not know what I had seen in Biye's house in Juma. I knew only that women came, that men left, and that two names were spoken: Bibi Seshanba and Mushkul Kusho.
 
 *Beck Kasimov, from his book in progress on Bibi Seshanba. Biye, his grandmother Oʻgʻiloy, was an* otin-oy *of Juma in the Pastdargʻom district near Samarkand.*
 
-**Bibi Seshanba** (Persian *Bībī Seshanbe*, "Lady Tuesday") and **Bibi Mushkul Kushod** ("Lady Loosener of Difficulties", from Persian *mushkil-kushā*) are names of two holy women and of the women's gatherings held in their memory in Uzbek and Tajik households. The gathering is led by an *otin-oy*, a woman teacher of the Qur'an (in Samarkand she may be called *bihalfa*). Women gather around the spread cloth (*dasturxon*); bread is baked, often from flour asked of seven households; the Fātiḥa is read; the story of the Lady is told; the women bring their needs before God in prayer; and the food is shared, above all with widows and fatherless children. Bibi Seshanba's gathering is kept on a Tuesday; in the poem of 1913, Mushkul Kushod's is kept on a Wednesday.
+**Bibi Seshanba** (Persian *Bībī Seshanbe*, "Lady Tuesday") and **Bibi Mushkul Kusho** ("Lady Loosener of Difficulties", from Persian *mushkil-kushā*) are names of two holy women and of the women's gatherings held in their memory in Uzbek and Tajik households. The gathering is led by an *otin-oy*, a woman teacher of the Qur'an (in Samarkand she may be called *bihalfa*). Women gather around the spread cloth (*dasturxon*); bread is baked, often from flour asked of seven households; the Fātiḥa is read; the story of the Lady is told; the women bring their needs before God in prayer; and the food is shared, above all with widows and fatherless children. Bibi Seshanba's gathering is kept on a Tuesday; in the poem of 1913, Mushkul Kusho's is kept on a Wednesday.
 
 ## The story of the Lady in the cave {#story}
 
@@ -30,15 +30,15 @@ An orphan girl lived with a stepmother who hated her. Every day she was sent int
 
 Then the lady said to her: "Your toil has been turned into ease and your hardship into fortune. Do not forget us out of pride. Make a meal in my honour, and keep telling this story." Years later, when she did so, her rich husband came home, saw the humble food, overturned the pot and rode off in shame at the poor man's meal. He returned to find himself accused of killing the ruler's three sons, with blood dripping from his saddlebag. Led to execution, he asked his wife what that meal had been, repented, gave alms, and found the princes alive and three melons in the bag.
 
-The Wednesday tale of **Mushkul Kushod** is told in verse. Bobo the Woodcutter, a poor dervish with hungry children, meets a holy lady, Bibi Khotun, who tells him: "Ask: if your need is from God, every difficulty of yours will be opened." The poet asks who she is, and answers: "She is a relative of Bahāʾ al-Dīn... Bibi Khotun is his aunt! Taking up the practices of the Naqshband way, Bibi Khotun had attained sainthood." Because she brought people's needs to fulfilment she was named Mushkul Kushod. Bobo promises to remember her on Wednesdays, forgets, falls into misfortune, remembers, and is restored.
+The Wednesday tale of **Mushkul Kusho** is told in verse. Bobo the Woodcutter, a poor dervish with hungry children, meets a holy lady, Bibi Khotun, who tells him: "Ask: if your need is from God, every difficulty of yours will be opened." The poet asks who she is, and answers: "She is a relative of Bahāʾ al-Dīn... Bibi Khotun is his aunt! Taking up the practices of the Naqshband way, Bibi Khotun had attained sainthood." Because she brought people's needs to fulfilment she was named Mushkul Kusho. Bobo promises to remember her on Wednesdays, forgets, falls into misfortune, remembers, and is restored.
 
 *Qissai Bibi Seshanba · Bibi Mushkul Kushod, prepared by Muhammad Amin Olimjon Joʻra oʻgʻli and Nuriddin Muhiddin oʻgʻli through the care of Mullo Mirzo Ahmad (Jizzakh, 1992); the poem is dated 1332 AH / 1913–14. Quotations translated from the Uzbek. The same Bibi Seshanba tale is found in a late Chagatai manuscript in the library of the Uzbek lodge in Jerusalem, published by Serkan Çakmak (2025).*
 
 ## Who was the Lady? {#who}
 
-The tale itself never names the old woman in the cave, but the booklet does, on its first page: she and Mushkul Kushod are **the aunts of Khwāja Bahāʾ al-Dīn Naqshband** (1318–1389), the master of Bukhara after whom the Naqshbandi way is named. The Jerusalem manuscript says the same. Bukhara remembers them the same way: during the restoration of the Bahāʾ al-Dīn complex in 2003–08, old graves were found near the tomb of the saint's mother, Bibi Sayyida ʿĀrifa, and local tradition gives two of them to Bibi Seshanba and Bibi Mushkul Kushod (Emelyanenko 2022).
+The tale itself never names the old woman in the cave, but the booklet does, on its first page: she and Mushkul Kusho are **the aunts of Khwāja Bahāʾ al-Dīn Naqshband** (1318–1389), the master of Bukhara after whom the Naqshbandi way is named. The Jerusalem manuscript says the same. Bukhara remembers them the same way: during the restoration of the Bahāʾ al-Dīn complex in 2003–08, old graves were found near the tomb of the saint's mother, Bibi Sayyida ʿĀrifa, and local tradition gives two of them to Bibi Seshanba and Bibi Mushkul Kusho (Emelyanenko 2022).
 
-Other answers are given. In the Ferghana valley an *otin* told of seven sisters who came down from heaven, two of whom were Bibi Seshanba and Mushkul Kushod. Some scholars, above all Razia Sultanova, see in the Ladies far older patronesses of women, from a Turkic or Iranian past, later welcomed into a Muslim house. The Wednesday tale has a close cousin across Iran and Afghanistan, the story of *Mushkil-gushā* and the poor woodcutter, which Idries Shah published as a Sufi teaching story; and in Persian devotion *mushkil-kushā* is a common title of ʿAlī.
+Other answers are given. In the Ferghana valley an *otin* told of seven sisters who came down from heaven, two of whom were Bibi Seshanba and Mushkul Kusho. Some scholars, above all Razia Sultanova, see in the Ladies far older patronesses of women, from a Turkic or Iranian past, later welcomed into a Muslim house. The Wednesday tale has a close cousin across Iran and Afghanistan, the story of *Mushkil-gushā* and the poor woodcutter, which Idries Shah published as a Sufi teaching story; and in Persian devotion *mushkil-kushā* is a common title of ʿAlī.
 
 No historian can prove that Bahāʾ al-Dīn had an aunt called Tuesday, and the Atlas does not claim it. A legend is not a lineage. But the women who kept the gathering chose to tell it as a story of the Naqshbandi family and to open it with *Bismillāh*. That is where they believed it belonged, and that is where this page reads it.
 
@@ -58,7 +58,7 @@ What follows describes the gathering as the booklet and the ethnographers record
 
 | | The written tradition (Chagatai manuscript; Jizzakh booklet) | Samarkand, fieldwork 2010–2022 | Boysun, 2004 |
 |---|---|---|---|
-| Day | Wednesday for Mushkul Kushod | Tuesday, from noon | A Tuesday in April |
+| Day | Wednesday for Mushkul Kusho | Tuesday, from noon | A Tuesday in April |
 | Who | Women, orphans, "five or ten dervish women" | Women only; seven elderly widows seated apart | 26 women and the *otin-oy* |
 | Bread and food | Flour from seven houses, or four bowls in the four corners; *umoch* soup, flat breads, *shirmon* bread, raisins | *Umoch*, *chalpak*, *kumoch*, sweets | *Shir guruch*, palov, *umoch*, *boʻgʻirsoq*, *kulcha* |
 | Light | Forty lamps (Chagatai version); two candles (1913 poem) | Not recorded | Forty candles |
@@ -70,7 +70,7 @@ What follows describes the gathering as the booklet and the ethnographers record
 
 ## Why some imams today oppose it {#objections}
 
-The gathering survived seventy years of Soviet atheism, which called it "backwardness". Since independence it has met a different kind of pressure. In Uzbekistan an *otin* now needs an official course and a licence, must follow a single approved script, and in places the rite has been renamed *ehson* ("charity, good deed") with most of its old customs removed (Emelyanenko 2022). A new generation of officially trained *otin*s and imams regards Bibi Seshanba and Mushkul Kushod as *xurofot*, superstition, outside Islam (Madaeva 2008). Their objections deserve to be stated fairly:
+The gathering survived seventy years of Soviet atheism, which called it "backwardness". Since independence it has met a different kind of pressure. In Uzbekistan an *otin* now needs an official course and a licence, must follow a single approved script, and in places the rite has been renamed *ehson* ("charity, good deed") with most of its old customs removed (Emelyanenko 2022). A new generation of officially trained *otin*s and imams regards Bibi Seshanba and Mushkul Kusho as *xurofot*, superstition, outside Islam (Madaeva 2008). Their objections deserve to be stated fairly:
 
 1. **Shirk.** Asking a dead woman to grant a wish, vowing food "to her spirit", and the promise "I am answerable" seem to give a creature what belongs to God alone.
 2. **Bidʿa.** A fixed day, fixed foods, flour from seven houses and forty lamps are not found in the Sunna of the Prophet.
@@ -132,7 +132,7 @@ Weighed in this way, the gathering stands on firm ground in its core, and needs 
 |---|---|
 | Women meeting in a home for the Qur'an, the Fātiḥa, blessings on the Prophet and the remembrance of God | Any request addressed to the Lady as if she could grant it by herself |
 | A meal for widows, orphans and the poor, given for God | Vows made to the Lady instead of to God |
-| The reward of the meal and the reading gifted to the Prophet, to Bibi Seshanba, Mushkul Kushod and the family's dead | Treating candles, smoke, salt, mirrors or particular foods as having power in themselves |
+| The reward of the meal and the reading gifted to the Prophet, to Bibi Seshanba, Mushkul Kusho and the family's dead | Treating candles, smoke, salt, mirrors or particular foods as having power in themselves |
 | The story told as a lesson in patience, gratitude and humility | Promises that the rite guarantees children, wealth or a wish |
 | Prayer to God alone, with the honour of His friends | Believing the day, the seven houses or the forty lamps to be obligatory |
 | A knowledgeable woman to lead and to answer questions | Exclusion of anyone as a taboo; privacy among women is a matter of modesty, not of magic |
@@ -155,7 +155,7 @@ For women in Uzbekistan and Tajikistan today the Tuesday gathering does what few
 
 **Studies** (used for ideas, in our own words): Serkan Çakmak, "A Late Chagatai Manuscript Containing the Bibi Seshanba Parable", *Türkbilig* 49 (2025): 85–98. T. G. Emelyanenko, "Obryad pochitaniya Bibi Seshanbe u tadzhikov Samarkanda (po polevym materialam 2010–2022 gg.)", *Kunstkamera* 2(16) (2022): 154–165. Razia Sultanova, *From Shamanism to Sufism: Women, Islam and Culture in Central Asia* (I.B. Tauris, 2011). D. Kandiyoti and N. Azimova, "The communal and the sacred: women's worlds of ritual in Uzbekistan", *Journal of the Royal Anthropological Institute* 10 (2004). Sh. Madaeva, "Religioznaya identichnost' zhenshchin v traditsionnykh makhallyakh sovremennogo Uzbekistana" (Bishkek, 2008). A. Kremer, "Atun", in *Islam na territorii byvshei Rossiiskoi imperii*, vol. 1 (Moscow, 2006). Llewellyn Vaughan-Lee, *Moshkel Gosha: A Story of Transformation* (Golden Sufi Center, 2005).
 
-**The book.** Beck Kasimov, a book in progress on Bibi Seshanba, Mushkul Kushod and women's Sufism in Central Asia.
+**The book.** Beck Kasimov, a book in progress on Bibi Seshanba, Mushkul Kusho and women's Sufism in Central Asia.
 
 **Status.** Draft, December 2026. Prepared by Munir Samarkandi and the Navoi Society, with AI assistance (CC BY-NC 4.0); published for the editor's review on the live site. Readings of the booklet marked uncertain in the transcription are not quoted.
 `;

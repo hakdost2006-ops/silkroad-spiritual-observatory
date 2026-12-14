@@ -10,7 +10,7 @@ import { orderNames } from "../i18n/catalog";
 type Crumb = { label: string; href?: string };
 
 const studies: Record<string, string> = {
-  "ahmad-yasawi": "Aḥmad Yasawī: The Voice of the Hikmets",
+  "ahmad-yasawi": "Aḥmad Yassavi: The Voice of the Hikmets",
   "najm-al-din-kubra": "Najm al-Dīn Kubrā: The Master of Inner Light",
 };
 

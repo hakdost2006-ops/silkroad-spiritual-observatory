@@ -85,7 +85,7 @@ export const navigationCopy: Record<
           },
           {
             label: "Studies",
-            description: "Long-form readings on Yasawi, Kubra, and their worlds",
+            description: "Long-form readings on Yassavi, Kubra, and their worlds",
             href: hrefs.library[1],
           },
           {

@@ -72,7 +72,7 @@ export const library: LibraryItem[] = [
   {
     id: "diwan-i-hikmat",
     title: "Dīwān-i Ḥikmat",
-    author: "Aḥmad Yasawī",
+    author: "Aḥmad Yassavi",
     translator: "various",
     order: "yasaviyya",
     language: "Turkic",
@@ -80,7 +80,7 @@ export const library: LibraryItem[] = [
     format: "PDF",
     topic: "Poetry",
     description:
-      "The wisdom-poems of Khwāja Aḥmad Yasawī, foundational monument of Turkic Sufi literature.",
+      "The wisdom-poems of Khwāja Aḥmad Yassavi, foundational monument of Turkic Sufi literature.",
     tags: ["hikma", "poetry", "turkic"],
     source: "Kazakh critical editions; UNESCO memory-of-the-world project.",
   },
@@ -165,7 +165,7 @@ export const library: LibraryItem[] = [
     format: "PDF",
     topic: "Scholarship",
     description:
-      "Landmark study of the Yasavī tradition and the Islamisation of the Turkic peoples of Inner Asia.",
+      "Landmark study of the Yassavi tradition and the Islamisation of the Turkic peoples of Inner Asia.",
     tags: ["scholarship", "yasavi", "history"],
     source: "Penn State University Press.",
   },

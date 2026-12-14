@@ -65,7 +65,7 @@ export function WomenHubPage() {
             <Contents source={womenHubBody} />
             <a href="/women/bibi-seshanba" className="mt-4 block border border-gold/40 bg-card p-4 text-sm text-lapis-deep hover:border-gold">
               <FieldLabel>Feature</FieldLabel>
-              Bibi Seshanba and Mushkul Kushod →
+              Bibi Seshanba and Mushkul Kusho →
             </a>
             <a href="/academy/women" className="mt-4 block border border-gold/40 bg-card p-4 text-sm text-lapis-deep hover:border-gold">
               <FieldLabel>Turaniya · free lesson</FieldLabel>

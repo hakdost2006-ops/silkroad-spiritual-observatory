@@ -225,7 +225,7 @@ export const virdSections: VirdSection[] = [
       { tr: "Murshidunā ilā Llāh:", mean: { en: "Our guides to God:", uz: "Allohga yo‘l ko‘rsatuvchilarimiz:", ru: "Наши наставники на пути к Богу:" } },
     ],
     masters: [
-      { name: { en: "Khwaja Ahmad Yasawi — qaddasa Llāhu sirrah", uz: "Xoja Ahmad Yassaviy — quddisa sirruhu", ru: "Ходжа Ахмад Ясави — да освятит Бог его тайну" }, slug: "ahmad-yasawi" },
+      { name: { en: "Khwaja Ahmad Yassavi — qaddasa Llāhu sirrah", uz: "Xoja Ahmad Yassaviy — quddisa sirruhu", ru: "Ходжа Ахмад Ясави — да освятит Бог его тайну" }, slug: "ahmad-yasawi" },
       { name: { en: "Khwaja Baha al-Din Naqshband — qaddasa Llāhu sirrah", uz: "Xoja Bahouddin Naqshband — quddisa sirruhu", ru: "Ходжа Баха ад-Дин Накшбанд — да освятит Бог его тайну" }, slug: "bahauddin-naqshband" },
       { name: { en: "Khwaja ʿUbaydullah Ahrar (Ahrar Vali) — qaddasa Llāhu sirrah", uz: "Xoja Ubaydulloh Ahror (Ahror Vali) — quddisa sirruhu", ru: "Ходжа Убайдуллах Ахрар (Ахрар Вали) — да освятит Бог его тайну" }, slug: "khwaja-ahrar" },
     ],
@@ -318,7 +318,7 @@ export const virdRoots: { heading: T; paragraphs: T[]; shared: T[]; source: T } 
       ru: "Основа этого вирда — литания рифаитского пути, пути Сейида Ахмада ар-Рифаи (ум. 1182) из болот Батаих в Ираке. Его полуденный вирд, читаемый и в собрании (мукабала), уже соединяет кораническое начало, долгие благословения Пророку, поминание пророков по их титулам и обращения «Йа Мустафа», «минка ль-мадад» и «Йа Рабби анта Ллах».",
     },
     {
-      en: "Much of such a litany is universal: Qurʾān, blessings and the affirmation of unity belong to every Muslim. What changes from house to house is the name of the teacher. Where the Rifāʿī text asks leave of its founder (Destūr yā Sayyidī … Aḥmad ibn ar-Rifāʿī) and calls on him by name, the Turaniya vird names the masters of Central Asia: Yasawi, Naqshband and Ahrar. The Rifāʿī prayer of dedication itself already counts Naqshband among the great founders.",
+      en: "Much of such a litany is universal: Qurʾān, blessings and the affirmation of unity belong to every Muslim. What changes from house to house is the name of the teacher. Where the Rifāʿī text asks leave of its founder (Destūr yā Sayyidī … Aḥmad ibn ar-Rifāʿī) and calls on him by name, the Turaniya vird names the masters of Central Asia: Yassavi, Naqshband and Ahrar. The Rifāʿī prayer of dedication itself already counts Naqshband among the great founders.",
       uz: "Bunday avrodning ko‘p qismi umumiy: Qur’on, salovot va tavhid har bir musulmonniki. Xonadondan xonadonga o‘zgaradigan narsa — ustozning ismi. Rifoiy matni o‘z piridan izn so‘ragan (Destūr yā Sayyidī … Aḥmad ibn ar-Rifāʿī) va uni ismi bilan chaqirgan joyda Turaniya virdi Markaziy Osiyo ustozlarini — Yassaviy, Naqshband va Ahrorni ataydi. Rifoiylarning bag‘ishlov duosining o‘zi ham Naqshbandni ulug‘ pirlar qatorida sanaydi.",
       ru: "Многое в такой литании всеобще: Коран, благословения и утверждение единства принадлежат каждому мусульманину. От дома к дому меняется имя учителя. Там, где рифаитский текст просит дозволения у основателя (Destūr yā Sayyidī … Aḥmad ibn ar-Rifāʿī) и взывает к нему по имени, вирд Турании называет мастеров Центральной Азии: Ясави, Накшбанда и Ахрара. Сама рифаитская молитва посвящения уже числит Накшбанда среди великих основателей.",
     },
@@ -383,7 +383,7 @@ export const naqshbandiWird: VirdLine[] = [
   {
     tr: "Ilā sharafi n-Nabī ṣallā Llāhu ʿalayhi wa-sallam wa-ālihi wa-ṣaḥbihi l-kirām, wa-ilā arwāḥi ikhwānihi mina l-anbiyāʾi wa-l-mursalīn, wa-ilā arwāḥi l-aʾimmati l-arbaʿa, wa-ilā arwāḥi mashāyikhinā fi ṭ-ṭarīqati n-Naqshbandiyyati l-ʿāliyya, khāṣṣatan ilā rūḥi imāmi ṭ-ṭarīqa Khwāja Bahāʾ ad-Dīn Naqshband Muḥammad al-Uwaysī al-Bukhārī, wa-ilā rūḥi Khwāja Aḥmad al-Yasawī wa-Khwāja ʿUbaydullāh Aḥrār — al-Fātiḥa",
     mean: {
-      en: "The dedication (ihdāʾ): to the honour of the Prophet, his family and companions; to his brothers among the prophets and messengers; to the four imams; to the masters of the Naqshbandi way, above all Khwaja Baha al-Din Naqshband; and to Khwaja Ahmad Yasawi and Khwaja ʿUbaydullah Ahrar — then al-Fātiḥa.",
+      en: "The dedication (ihdāʾ): to the honour of the Prophet, his family and companions; to his brothers among the prophets and messengers; to the four imams; to the masters of the Naqshbandi way, above all Khwaja Baha al-Din Naqshband; and to Khwaja Ahmad Yassavi and Khwaja ʿUbaydullah Ahrar — then al-Fātiḥa.",
       uz: "Bag‘ishlov (ihdo): Payg‘ambar, uning ahli va sahobalari sharafiga; payg‘ambar va rasul birodarlari ruhlariga; to‘rt imom ruhlariga; naqshbandiya yo‘li mashoyixlari, ayniqsa Xoja Bahouddin Naqshband ruhiga; hamda Xoja Ahmad Yassaviy va Xoja Ubaydulloh Ahror ruhlariga — so‘ng Fotiha.",
       ru: "Посвящение (ихда): чести Пророка, его семьи и сподвижников; душам его братьев из пророков и посланников; душам четырёх имамов; душам мастеров накшбандийского пути, особенно Ходжи Баха ад-Дина Накшбанда; и душам Ходжи Ахмада Ясави и Ходжи Убайдуллаха Ахрара — затем «аль-Фатиха».",
     },
