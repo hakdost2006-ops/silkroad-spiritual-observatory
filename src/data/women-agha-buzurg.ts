@@ -17,7 +17,7 @@ export const aghaBody = `
 
 Her own name is not recorded. Her disciples called her **Agha-yi Buzurg**, "the Great Lady", and spoke of her as *Hazrat-i Khudavandam*, "my Lady". She lived and taught near Bukhara in the first quarter of the sixteenth century, in a dwelling her circle called **Bagh-i Haram**, the Garden of the Sanctuary, beside a pool. She died there in **929 AH**, on Sunday 16 Ramadan, which is **28 July 1523**.
 
-We know her through one book. Forty-two years after her death, one of her disciples, **Hafiz Basir**, wrote down what he had heard from her: the *Mazhar al-ʿajaʾib*, "The Theatre of Wonders". He says he began it in **973 AH / 1565**, after a dream in which angels told him to set her teaching in writing and to dedicate it to his own chief disciple. There is no other work of this length in Islamic Central Asia devoted to a woman master.
+We know her through one book. Forty-two years after her death, one of her disciples, **Hafiz Basir**, wrote down what he had heard from her: the *Mazhar al-ʿajaʾib*, "Where Wonders Appear". He says he began it in **973 AH / 1565**, after, as he tells it, angels spoke in his ear at dawn and told him to set her teaching in writing and to dedicate it to his own chief disciple. There is no other work of this length in Islamic Central Asia devoted to a woman master.
 
 ## The Untrodden Path {#path}
 
