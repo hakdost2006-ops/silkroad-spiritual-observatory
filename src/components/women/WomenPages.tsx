@@ -3,6 +3,7 @@ import { RichMarkdown, markdownSections } from "../RichMarkdown";
 import { LessonCheck } from "../LessonCheck";
 import { nasoyimWomen, womenHubBody, womenHubMeta } from "../../data/women-hub";
 import { seshanbaBody, seshanbaMeta } from "../../data/women-seshanba";
+import { aghaBody, aghaMeta } from "../../data/women-agha-buzurg";
 import { womenLessonBody, womenLessonChecks, womenLessonMeta } from "../../data/women-lesson";
 import { academyUi } from "../../i18n/academy-ui";
 import { localeHref, type Locale } from "../../i18n/locale";
@@ -67,6 +68,10 @@ export function WomenHubPage() {
               <FieldLabel>Feature</FieldLabel>
               Bibi Seshanba and Mushkul Kusho →
             </a>
+            <a href="/women/agha-yi-buzurg" className="mt-4 block border border-gold/40 bg-card p-4 text-sm text-lapis-deep hover:border-gold">
+              <FieldLabel>Feature</FieldLabel>
+              Agha-yi Buzurg, the Great Lady of Bukhara →
+            </a>
             <a href="/academy/women" className="mt-4 block border border-gold/40 bg-card p-4 text-sm text-lapis-deep hover:border-gold">
               <FieldLabel>Turaniya · free lesson</FieldLabel>
               Women Who Carried the Light →
@@ -92,6 +97,27 @@ export function SeshanbaPage() {
         <aside className="order-first lg:order-none">
           <div className="lg:sticky lg:top-28">
             <Contents source={seshanbaBody} />
+          </div>
+        </aside>
+      </div>
+    </div>
+  );
+}
+
+export function AghaBuzurgPage() {
+  return (
+    <div>
+      <PageHeader eyebrow={aghaMeta.eyebrow} title={aghaMeta.title} intro={aghaMeta.intro} />
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-12 lg:grid-cols-[1fr_16rem] lg:px-8">
+        <article className="min-w-0">
+          <RichMarkdown source={aghaBody} />
+          <a href="/women" className="mt-12 inline-block text-lapis-deep hover:text-ruby">
+            ← Women of the Path
+          </a>
+        </article>
+        <aside className="order-first lg:order-none">
+          <div className="lg:sticky lg:top-28">
+            <Contents source={aghaBody} />
           </div>
         </aside>
       </div>

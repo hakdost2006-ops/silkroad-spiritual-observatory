@@ -50,6 +50,7 @@ import { Route as StudySlugRouteImport } from './routes/study.$slug'
 import { Route as TranslationsIndexRouteImport } from './routes/translations.index'
 import { Route as TranslationsSlugRouteImport } from './routes/translations.$slug'
 import { Route as WomenIndexRouteImport } from './routes/women.index'
+import { Route as WomenAghaYiBuzurgRouteImport } from './routes/women.agha-yi-buzurg'
 import { Route as WomenBibiSeshanbaRouteImport } from './routes/women.bibi-seshanba'
 import { Route as LocaleAcademyNafasRouteImport } from './routes/$locale.academy_.nafas'
 import { Route as LocaleAcademyVirdRouteImport } from './routes/$locale.academy_.vird'
@@ -272,6 +273,11 @@ const WomenIndexRoute = WomenIndexRouteImport.update({
   path: '/women/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WomenAghaYiBuzurgRoute = WomenAghaYiBuzurgRouteImport.update({
+  id: '/women/agha-yi-buzurg',
+  path: '/women/agha-yi-buzurg',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WomenBibiSeshanbaRoute = WomenBibiSeshanbaRouteImport.update({
   id: '/women/bibi-seshanba',
   path: '/women/bibi-seshanba',
@@ -389,6 +395,7 @@ export interface FileRoutesByFullPath {
   '/sites/$slug': typeof SitesSlugRoute
   '/study/$slug': typeof StudySlugRoute
   '/translations/$slug': typeof TranslationsSlugRoute
+  '/women/agha-yi-buzurg': typeof WomenAghaYiBuzurgRoute
   '/women/bibi-seshanba': typeof WomenBibiSeshanbaRoute
   '/$locale/': typeof LocaleIndexRoute
   '/editions/': typeof EditionsIndexRoute
@@ -446,6 +453,7 @@ export interface FileRoutesByTo {
   '/sites/$slug': typeof SitesSlugRoute
   '/study/$slug': typeof StudySlugRoute
   '/translations/$slug': typeof TranslationsSlugRoute
+  '/women/agha-yi-buzurg': typeof WomenAghaYiBuzurgRoute
   '/women/bibi-seshanba': typeof WomenBibiSeshanbaRoute
   '/$locale': typeof LocaleIndexRoute
   '/editions': typeof EditionsIndexRoute
@@ -506,6 +514,7 @@ export interface FileRoutesById {
   '/sites/$slug': typeof SitesSlugRoute
   '/study/$slug': typeof StudySlugRoute
   '/translations/$slug': typeof TranslationsSlugRoute
+  '/women/agha-yi-buzurg': typeof WomenAghaYiBuzurgRoute
   '/women/bibi-seshanba': typeof WomenBibiSeshanbaRoute
   '/$locale/': typeof LocaleIndexRoute
   '/editions/': typeof EditionsIndexRoute
@@ -567,6 +576,7 @@ export interface FileRouteTypes {
     | '/sites/$slug'
     | '/study/$slug'
     | '/translations/$slug'
+    | '/women/agha-yi-buzurg'
     | '/women/bibi-seshanba'
     | '/$locale/'
     | '/editions/'
@@ -624,6 +634,7 @@ export interface FileRouteTypes {
     | '/sites/$slug'
     | '/study/$slug'
     | '/translations/$slug'
+    | '/women/agha-yi-buzurg'
     | '/women/bibi-seshanba'
     | '/$locale'
     | '/editions'
@@ -683,6 +694,7 @@ export interface FileRouteTypes {
     | '/sites/$slug'
     | '/study/$slug'
     | '/translations/$slug'
+    | '/women/agha-yi-buzurg'
     | '/women/bibi-seshanba'
     | '/$locale/'
     | '/editions/'
@@ -739,6 +751,7 @@ export interface RootRouteChildren {
   SaintsSlugRoute: typeof SaintsSlugRoute
   StudySlugRoute: typeof StudySlugRoute
   TranslationsSlugRoute: typeof TranslationsSlugRoute
+  WomenAghaYiBuzurgRoute: typeof WomenAghaYiBuzurgRoute
   WomenBibiSeshanbaRoute: typeof WomenBibiSeshanbaRoute
   EditionsIndexRoute: typeof EditionsIndexRoute
   JournalIndexRoute: typeof JournalIndexRoute
@@ -1045,6 +1058,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WomenIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/women/agha-yi-buzurg': {
+      id: '/women/agha-yi-buzurg'
+      path: '/women/agha-yi-buzurg'
+      fullPath: '/women/agha-yi-buzurg'
+      preLoaderRoute: typeof WomenAghaYiBuzurgRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/women/bibi-seshanba': {
       id: '/women/bibi-seshanba'
       path: '/women/bibi-seshanba'
@@ -1244,6 +1264,7 @@ const rootRouteChildren: RootRouteChildren = {
   SaintsSlugRoute: SaintsSlugRoute,
   StudySlugRoute: StudySlugRoute,
   TranslationsSlugRoute: TranslationsSlugRoute,
+  WomenAghaYiBuzurgRoute: WomenAghaYiBuzurgRoute,
   WomenBibiSeshanbaRoute: WomenBibiSeshanbaRoute,
   EditionsIndexRoute: EditionsIndexRoute,
   JournalIndexRoute: JournalIndexRoute,

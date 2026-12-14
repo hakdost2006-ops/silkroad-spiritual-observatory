@@ -136,6 +136,10 @@ The *otin-oy* (or *otin*, *bibi-otin*) was the woman teacher of Central Asian Is
 
 Today the *otin-oy* work under new rules: in Uzbekistan they need an official course and licence, and many of the old women's rites have been narrowed or renamed. The best-known of those rites is the subject of its own page.
 
+## The Great Lady of Bukhara {#agha-yi-buzurg}
+
+In the 1520s a woman known only as *Agha-yi Buzurg*, "the Great Lady", taught a circle of disciples in a garden near Bukhara, testing each newcomer with a story. Her disciple Hafiz Basir wrote her teaching down in the *Mazhar al-ʿajaʾib* (1565), the only long work from Islamic Central Asia devoted to a woman master, and a Naqshbandi line that looked back to her lasted in Khwarazm into the eighteenth century. Read the full page: [Agha-yi Buzurg, the Great Lady of Bukhara](/women/agha-yi-buzurg).
+
 ## Lady Tuesday {#bibi-seshanba}
 
 *Bibi Seshanba* ("Lady Tuesday") and *Bibi Mushkul Kusho* ("Lady Loosener of Difficulties") are women's gatherings of remembrance and charity in Uzbek and Tajik homes, in which the *otin-oy* reads the story of a holy lady whom the women's own booklet calls an aunt of Bahāʾ al-Dīn Naqshband. Read the full page: [Bibi Seshanba and Mushkul Kusho: the Ladies of Tuesday and Wednesday in their Islamic setting](/women/bibi-seshanba).

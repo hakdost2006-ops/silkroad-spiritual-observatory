@@ -36,6 +36,7 @@ const staticEnglishPaths = [
   "/saints",
   "/women",
   "/women/bibi-seshanba",
+  "/women/agha-yi-buzurg",
   "/nursafardiyya",
   "/orders",
   "/lineages",
