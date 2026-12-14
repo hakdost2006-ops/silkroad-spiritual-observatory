@@ -455,7 +455,7 @@ export const masters: Master[] = [
     contributions: [
       "Serves as the key remembered master of the Khwajagan method.",
       "Associated with silent dhikr and the principles later transmitted by the Naqshbandiyya.",
-      "Anchored Ghijduwan as a major shrine town in the Bukhara oasis.",
+      "Anchored Ghijduwan as a major shrine town in the Bukhara oasis; his shrine was credited with the Uzbek victory over the Safavids there in 1512.",
     ],
     tomb: {
       name: "Mausoleum of Abd al-Khaliq Ghijduwani",
@@ -468,7 +468,7 @@ export const masters: Master[] = [
     impact:
       "A formative proto-Naqshbandi authority whose teachings were incorporated into later Khwajagan and Naqshbandi memory.",
     sources:
-      "Later Khwajagan and Naqshbandi hagiography; modern studies of Khwajagan memory and silsila formation.",
+      "Later Khwajagan and Naqshbandi hagiography; Fazlallah Khunji, Sharh-i vasaya (Tashkent, Beruni Institute ms 3844); Florian Schwarz, “Remembering Bahāʾ al-Dīn Naqshband in Sixteenth- and Seventeenth-Century Bukhara” (2018).",
   },
   {
     slug: "bahauddin-naqshband",

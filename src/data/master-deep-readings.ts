@@ -114,7 +114,7 @@ export const masterDeepReadings: Record<string, MasterDeepReading> = {
     textsAndSayings:
       "The so-called Eight Principles, later expanded in Naqshbandi usage, have become the most familiar textual doorway into his teaching. Attribution and sequence are complex, so the Atlas reads them as an inherited vocabulary: a language refined through generations, not a modern checklist authored on one date.",
     afterlife:
-      "Ghijduwan is one of the central stations of Bukhara’s pilgrimage circuit. The shrine gives the master a continuing local presence, while later Naqshbandi literature makes him a crucial ancestor of a wider spiritual memory.",
+      "Ghijduwan is one of the central stations of Bukhara’s pilgrimage circuit. In November 1512 a Safavid army under Najm-i Sani was routed near the town by the Uzbek troops of ʿUbaydullah Khan, and Fazlallah ibn Ruzbihan Khunji, a scholar at the Uzbek court, gave the whole credit to the saint: the Qizilbash, he wrote, had come to burn his shrine as they had burned others, and the hidden power of the master struck them down. Khunji placed this story at the head of his commentary on the Testament ascribed to Ghijduwani, together with a quatrain he attributed to the saint himself: “To friends we bring blessing, to enemies ill fortune; in battle we are steel, in peace we are wax. The spring of light at Ghijduwan is our home; our two-edged sword strikes as far as the gates of Rum.” Later Naqshbandi literature makes him a crucial ancestor of a wider spiritual memory.",
   },
   "bahauddin-naqshband": {
     lifeInPlace:
