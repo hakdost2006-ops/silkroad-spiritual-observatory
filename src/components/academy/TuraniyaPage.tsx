@@ -4,6 +4,7 @@ import { useProgress } from "../LessonCheck";
 import turaniyaHeader from "../../assets/turaniya-academy-header.webp";
 import { Ornament, Panel, SectionHeader, FieldLabel } from "../ui-primitives";
 import { academyUi } from "../../i18n/academy-ui";
+import { fortyDaysMeta, fortyDaysUi } from "../../data/forty-days";
 import { turaniyaContent } from "../../i18n/turaniya-content";
 import { localizedLessonsOf, localizedParsa } from "../../i18n/academy-lessons";
 import { chrome, localeHref, type Locale } from "../../i18n/locale";
@@ -306,6 +307,17 @@ export function TuraniyaPage({ locale }: { locale: Locale }) {
               className="mt-4 inline-flex items-center gap-2 text-lapis-deep hover:text-ruby"
             >
               {ui.virdOpen} <ArrowRight className="h-4 w-4" />
+            </AcademyLink>
+          </div>
+          <div className="mt-6 border border-gold/40 bg-card p-6">
+            <FieldLabel>{fortyDaysMeta.eyebrow[locale]}</FieldLabel>
+            <h3 className="font-serif text-3xl text-lapis-deep">{fortyDaysMeta.title[locale]}</h3>
+            <p className="mt-3 max-w-3xl text-stone">{fortyDaysMeta.description[locale]}</p>
+            <AcademyLink
+              href={localeHref("/academy/forty-days", locale)}
+              className="mt-4 inline-flex items-center gap-2 text-lapis-deep hover:text-ruby"
+            >
+              {fortyDaysUi[locale].open} <ArrowRight className="h-4 w-4" />
             </AcademyLink>
           </div>
           <div className="mt-6 border border-gold/40 bg-card p-6">

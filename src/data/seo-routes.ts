@@ -23,6 +23,8 @@ const staticEnglishPaths = [
   "/academy",
   "/academy/vird",
   "/academy/nafas",
+  "/academy/forty-days",
+  "/academy/forty-days/1",
   "/academy/women",
   "/academy/work-and-wealth",
   "/editions",

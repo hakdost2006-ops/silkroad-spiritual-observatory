@@ -58,12 +58,16 @@ import { Route as LocaleAcademyWomenRouteImport } from './routes/$locale.academy
 import { Route as LocaleEditionsIndexRouteImport } from './routes/$locale.editions.index'
 import { Route as LocaleEditionsSlugRouteImport } from './routes/$locale.editions.$slug'
 import { Route as AcademyCourseSlugRouteImport } from './routes/academy_.$course.$slug'
+import { Route as AcademyFortyDaysIndexRouteImport } from './routes/academy_.forty-days.index'
+import { Route as AcademyFortyDaysDayRouteImport } from './routes/academy_.forty-days.$day'
 import { Route as AcademyParsaSlugRouteImport } from './routes/academy_.parsa.$slug'
 import { Route as AcademyWorkAndWealthIndexRouteImport } from './routes/academy_.work-and-wealth.index'
 import { Route as AcademyWorkAndWealthSlugRouteImport } from './routes/academy_.work-and-wealth.$slug'
 import { Route as SciencesLettersIndexRouteImport } from './routes/sciences.letters.index'
 import { Route as SciencesLettersSlugRouteImport } from './routes/sciences.letters.$slug'
 import { Route as LocaleAcademyCourseSlugRouteImport } from './routes/$locale.academy_.$course.$slug'
+import { Route as LocaleAcademyFortyDaysIndexRouteImport } from './routes/$locale.academy_.forty-days.index'
+import { Route as LocaleAcademyFortyDaysDayRouteImport } from './routes/$locale.academy_.forty-days.$day'
 import { Route as LocaleAcademyParsaSlugRouteImport } from './routes/$locale.academy_.parsa.$slug'
 import { Route as LocaleAcademyWorkAndWealthIndexRouteImport } from './routes/$locale.academy_.work-and-wealth.index'
 import { Route as LocaleAcademyWorkAndWealthSlugRouteImport } from './routes/$locale.academy_.work-and-wealth.$slug'
@@ -313,6 +317,16 @@ const AcademyCourseSlugRoute = AcademyCourseSlugRouteImport.update({
   path: '/academy/$course/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AcademyFortyDaysIndexRoute = AcademyFortyDaysIndexRouteImport.update({
+  id: '/academy_/forty-days/',
+  path: '/academy/forty-days/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AcademyFortyDaysDayRoute = AcademyFortyDaysDayRouteImport.update({
+  id: '/academy_/forty-days/$day',
+  path: '/academy/forty-days/$day',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AcademyParsaSlugRoute = AcademyParsaSlugRouteImport.update({
   id: '/academy_/parsa/$slug',
   path: '/academy/parsa/$slug',
@@ -345,6 +359,18 @@ const LocaleAcademyCourseSlugRoute = LocaleAcademyCourseSlugRouteImport.update({
   path: '/academy/$course/$slug',
   getParentRoute: () => LocaleRoute,
 } as any)
+const LocaleAcademyFortyDaysIndexRoute =
+  LocaleAcademyFortyDaysIndexRouteImport.update({
+    id: '/academy_/forty-days/',
+    path: '/academy/forty-days/',
+    getParentRoute: () => LocaleRoute,
+  } as any)
+const LocaleAcademyFortyDaysDayRoute =
+  LocaleAcademyFortyDaysDayRouteImport.update({
+    id: '/academy_/forty-days/$day',
+    path: '/academy/forty-days/$day',
+    getParentRoute: () => LocaleRoute,
+  } as any)
 const LocaleAcademyParsaSlugRoute = LocaleAcademyParsaSlugRouteImport.update({
   id: '/academy_/parsa/$slug',
   path: '/academy/parsa/$slug',
@@ -412,15 +438,19 @@ export interface FileRoutesByFullPath {
   '/$locale/academy/women': typeof LocaleAcademyWomenRoute
   '/$locale/editions/$slug': typeof LocaleEditionsSlugRoute
   '/academy/$course/$slug': typeof AcademyCourseSlugRoute
+  '/academy/forty-days/$day': typeof AcademyFortyDaysDayRoute
   '/academy/parsa/$slug': typeof AcademyParsaSlugRoute
   '/academy/work-and-wealth/$slug': typeof AcademyWorkAndWealthSlugRoute
   '/sciences/letters/$slug': typeof SciencesLettersSlugRoute
   '/$locale/editions/': typeof LocaleEditionsIndexRoute
+  '/academy/forty-days/': typeof AcademyFortyDaysIndexRoute
   '/academy/work-and-wealth/': typeof AcademyWorkAndWealthIndexRoute
   '/sciences/letters/': typeof SciencesLettersIndexRoute
   '/$locale/academy/$course/$slug': typeof LocaleAcademyCourseSlugRoute
+  '/$locale/academy/forty-days/$day': typeof LocaleAcademyFortyDaysDayRoute
   '/$locale/academy/parsa/$slug': typeof LocaleAcademyParsaSlugRoute
   '/$locale/academy/work-and-wealth/$slug': typeof LocaleAcademyWorkAndWealthSlugRoute
+  '/$locale/academy/forty-days/': typeof LocaleAcademyFortyDaysIndexRoute
   '/$locale/academy/work-and-wealth/': typeof LocaleAcademyWorkAndWealthIndexRoute
 }
 export interface FileRoutesByTo {
@@ -470,15 +500,19 @@ export interface FileRoutesByTo {
   '/$locale/academy/women': typeof LocaleAcademyWomenRoute
   '/$locale/editions/$slug': typeof LocaleEditionsSlugRoute
   '/academy/$course/$slug': typeof AcademyCourseSlugRoute
+  '/academy/forty-days/$day': typeof AcademyFortyDaysDayRoute
   '/academy/parsa/$slug': typeof AcademyParsaSlugRoute
   '/academy/work-and-wealth/$slug': typeof AcademyWorkAndWealthSlugRoute
   '/sciences/letters/$slug': typeof SciencesLettersSlugRoute
   '/$locale/editions': typeof LocaleEditionsIndexRoute
+  '/academy/forty-days': typeof AcademyFortyDaysIndexRoute
   '/academy/work-and-wealth': typeof AcademyWorkAndWealthIndexRoute
   '/sciences/letters': typeof SciencesLettersIndexRoute
   '/$locale/academy/$course/$slug': typeof LocaleAcademyCourseSlugRoute
+  '/$locale/academy/forty-days/$day': typeof LocaleAcademyFortyDaysDayRoute
   '/$locale/academy/parsa/$slug': typeof LocaleAcademyParsaSlugRoute
   '/$locale/academy/work-and-wealth/$slug': typeof LocaleAcademyWorkAndWealthSlugRoute
+  '/$locale/academy/forty-days': typeof LocaleAcademyFortyDaysIndexRoute
   '/$locale/academy/work-and-wealth': typeof LocaleAcademyWorkAndWealthIndexRoute
 }
 export interface FileRoutesById {
@@ -531,15 +565,19 @@ export interface FileRoutesById {
   '/$locale/academy_/women': typeof LocaleAcademyWomenRoute
   '/$locale/editions/$slug': typeof LocaleEditionsSlugRoute
   '/academy_/$course/$slug': typeof AcademyCourseSlugRoute
+  '/academy_/forty-days/$day': typeof AcademyFortyDaysDayRoute
   '/academy_/parsa/$slug': typeof AcademyParsaSlugRoute
   '/academy_/work-and-wealth/$slug': typeof AcademyWorkAndWealthSlugRoute
   '/sciences/letters/$slug': typeof SciencesLettersSlugRoute
   '/$locale/editions/': typeof LocaleEditionsIndexRoute
+  '/academy_/forty-days/': typeof AcademyFortyDaysIndexRoute
   '/academy_/work-and-wealth/': typeof AcademyWorkAndWealthIndexRoute
   '/sciences/letters/': typeof SciencesLettersIndexRoute
   '/$locale/academy_/$course/$slug': typeof LocaleAcademyCourseSlugRoute
+  '/$locale/academy_/forty-days/$day': typeof LocaleAcademyFortyDaysDayRoute
   '/$locale/academy_/parsa/$slug': typeof LocaleAcademyParsaSlugRoute
   '/$locale/academy_/work-and-wealth/$slug': typeof LocaleAcademyWorkAndWealthSlugRoute
+  '/$locale/academy_/forty-days/': typeof LocaleAcademyFortyDaysIndexRoute
   '/$locale/academy_/work-and-wealth/': typeof LocaleAcademyWorkAndWealthIndexRoute
 }
 export interface FileRouteTypes {
@@ -593,15 +631,19 @@ export interface FileRouteTypes {
     | '/$locale/academy/women'
     | '/$locale/editions/$slug'
     | '/academy/$course/$slug'
+    | '/academy/forty-days/$day'
     | '/academy/parsa/$slug'
     | '/academy/work-and-wealth/$slug'
     | '/sciences/letters/$slug'
     | '/$locale/editions/'
+    | '/academy/forty-days/'
     | '/academy/work-and-wealth/'
     | '/sciences/letters/'
     | '/$locale/academy/$course/$slug'
+    | '/$locale/academy/forty-days/$day'
     | '/$locale/academy/parsa/$slug'
     | '/$locale/academy/work-and-wealth/$slug'
+    | '/$locale/academy/forty-days/'
     | '/$locale/academy/work-and-wealth/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -651,15 +693,19 @@ export interface FileRouteTypes {
     | '/$locale/academy/women'
     | '/$locale/editions/$slug'
     | '/academy/$course/$slug'
+    | '/academy/forty-days/$day'
     | '/academy/parsa/$slug'
     | '/academy/work-and-wealth/$slug'
     | '/sciences/letters/$slug'
     | '/$locale/editions'
+    | '/academy/forty-days'
     | '/academy/work-and-wealth'
     | '/sciences/letters'
     | '/$locale/academy/$course/$slug'
+    | '/$locale/academy/forty-days/$day'
     | '/$locale/academy/parsa/$slug'
     | '/$locale/academy/work-and-wealth/$slug'
+    | '/$locale/academy/forty-days'
     | '/$locale/academy/work-and-wealth'
   id:
     | '__root__'
@@ -711,15 +757,19 @@ export interface FileRouteTypes {
     | '/$locale/academy_/women'
     | '/$locale/editions/$slug'
     | '/academy_/$course/$slug'
+    | '/academy_/forty-days/$day'
     | '/academy_/parsa/$slug'
     | '/academy_/work-and-wealth/$slug'
     | '/sciences/letters/$slug'
     | '/$locale/editions/'
+    | '/academy_/forty-days/'
     | '/academy_/work-and-wealth/'
     | '/sciences/letters/'
     | '/$locale/academy_/$course/$slug'
+    | '/$locale/academy_/forty-days/$day'
     | '/$locale/academy_/parsa/$slug'
     | '/$locale/academy_/work-and-wealth/$slug'
+    | '/$locale/academy_/forty-days/'
     | '/$locale/academy_/work-and-wealth/'
   fileRoutesById: FileRoutesById
 }
@@ -762,9 +812,11 @@ export interface RootRouteChildren {
   TranslationsIndexRoute: typeof TranslationsIndexRoute
   WomenIndexRoute: typeof WomenIndexRoute
   AcademyCourseSlugRoute: typeof AcademyCourseSlugRoute
+  AcademyFortyDaysDayRoute: typeof AcademyFortyDaysDayRoute
   AcademyParsaSlugRoute: typeof AcademyParsaSlugRoute
   AcademyWorkAndWealthSlugRoute: typeof AcademyWorkAndWealthSlugRoute
   SciencesLettersSlugRoute: typeof SciencesLettersSlugRoute
+  AcademyFortyDaysIndexRoute: typeof AcademyFortyDaysIndexRoute
   AcademyWorkAndWealthIndexRoute: typeof AcademyWorkAndWealthIndexRoute
   SciencesLettersIndexRoute: typeof SciencesLettersIndexRoute
 }
@@ -1114,6 +1166,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AcademyCourseSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/academy_/forty-days/': {
+      id: '/academy_/forty-days/'
+      path: '/academy/forty-days'
+      fullPath: '/academy/forty-days/'
+      preLoaderRoute: typeof AcademyFortyDaysIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academy_/forty-days/$day': {
+      id: '/academy_/forty-days/$day'
+      path: '/academy/forty-days/$day'
+      fullPath: '/academy/forty-days/$day'
+      preLoaderRoute: typeof AcademyFortyDaysDayRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/academy_/parsa/$slug': {
       id: '/academy_/parsa/$slug'
       path: '/academy/parsa/$slug'
@@ -1156,6 +1222,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocaleAcademyCourseSlugRouteImport
       parentRoute: typeof LocaleRoute
     }
+    '/$locale/academy_/forty-days/': {
+      id: '/$locale/academy_/forty-days/'
+      path: '/academy/forty-days'
+      fullPath: '/$locale/academy/forty-days/'
+      preLoaderRoute: typeof LocaleAcademyFortyDaysIndexRouteImport
+      parentRoute: typeof LocaleRoute
+    }
+    '/$locale/academy_/forty-days/$day': {
+      id: '/$locale/academy_/forty-days/$day'
+      path: '/academy/forty-days/$day'
+      fullPath: '/$locale/academy/forty-days/$day'
+      preLoaderRoute: typeof LocaleAcademyFortyDaysDayRouteImport
+      parentRoute: typeof LocaleRoute
+    }
     '/$locale/academy_/parsa/$slug': {
       id: '/$locale/academy_/parsa/$slug'
       path: '/academy/parsa/$slug'
@@ -1190,8 +1270,10 @@ interface LocaleRouteChildren {
   LocaleEditionsSlugRoute: typeof LocaleEditionsSlugRoute
   LocaleEditionsIndexRoute: typeof LocaleEditionsIndexRoute
   LocaleAcademyCourseSlugRoute: typeof LocaleAcademyCourseSlugRoute
+  LocaleAcademyFortyDaysDayRoute: typeof LocaleAcademyFortyDaysDayRoute
   LocaleAcademyParsaSlugRoute: typeof LocaleAcademyParsaSlugRoute
   LocaleAcademyWorkAndWealthSlugRoute: typeof LocaleAcademyWorkAndWealthSlugRoute
+  LocaleAcademyFortyDaysIndexRoute: typeof LocaleAcademyFortyDaysIndexRoute
   LocaleAcademyWorkAndWealthIndexRoute: typeof LocaleAcademyWorkAndWealthIndexRoute
 }
 
@@ -1205,8 +1287,10 @@ const LocaleRouteChildren: LocaleRouteChildren = {
   LocaleEditionsSlugRoute: LocaleEditionsSlugRoute,
   LocaleEditionsIndexRoute: LocaleEditionsIndexRoute,
   LocaleAcademyCourseSlugRoute: LocaleAcademyCourseSlugRoute,
+  LocaleAcademyFortyDaysDayRoute: LocaleAcademyFortyDaysDayRoute,
   LocaleAcademyParsaSlugRoute: LocaleAcademyParsaSlugRoute,
   LocaleAcademyWorkAndWealthSlugRoute: LocaleAcademyWorkAndWealthSlugRoute,
+  LocaleAcademyFortyDaysIndexRoute: LocaleAcademyFortyDaysIndexRoute,
   LocaleAcademyWorkAndWealthIndexRoute: LocaleAcademyWorkAndWealthIndexRoute,
 }
 
@@ -1275,9 +1359,11 @@ const rootRouteChildren: RootRouteChildren = {
   TranslationsIndexRoute: TranslationsIndexRoute,
   WomenIndexRoute: WomenIndexRoute,
   AcademyCourseSlugRoute: AcademyCourseSlugRoute,
+  AcademyFortyDaysDayRoute: AcademyFortyDaysDayRoute,
   AcademyParsaSlugRoute: AcademyParsaSlugRoute,
   AcademyWorkAndWealthSlugRoute: AcademyWorkAndWealthSlugRoute,
   SciencesLettersSlugRoute: SciencesLettersSlugRoute,
+  AcademyFortyDaysIndexRoute: AcademyFortyDaysIndexRoute,
   AcademyWorkAndWealthIndexRoute: AcademyWorkAndWealthIndexRoute,
   SciencesLettersIndexRoute: SciencesLettersIndexRoute,
 }
