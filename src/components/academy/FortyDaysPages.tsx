@@ -81,7 +81,7 @@ export function FortyDaysCoursePage({ locale }: { locale: Locale }) {
           ))}
         </ol>
         <ul className="mt-6 divide-y divide-gold/20 border-y border-gold/20">
-          {fortyDaysArc.slice(1).map((a) => (
+          {fortyDaysArc.map((a) => (
             <li key={a.range} className="flex items-baseline gap-4 py-3 text-stone">
               <span className="w-16 shrink-0 font-serif text-lg text-lapis-deep">{a.range}</span>
               <span className="flex-1">{a.title[locale]}</span>

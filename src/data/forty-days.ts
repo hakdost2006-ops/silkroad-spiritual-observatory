@@ -301,9 +301,9 @@ export const fortyDays: FortyDay[] = [
         kind: "closing",
         label: { en: "End of Day 1", uz: "1-kun yakuni", ru: "Конец дня 1" },
         text: {
-          en: "Tomorrow: Ghijduvani, who, the tradition says, met Hamadani in Bukhara as a young man.",
-          uz: "Ertaga: rivoyatga ko‘ra, yoshligida Buxoroda Hamadoniy bilan uchrashgan G‘ijduvoniy.",
-          ru: "Завтра: Гиждувани, который, по преданию, в юности встретил Хамадани в Бухаре.",
+          en: "Days 2–40 are being prepared. Until then, come back to this saying tomorrow and see where your heart is resting.",
+          uz: "2–40-kunlar tayyorlanmoqda. Ungacha ertaga shu so‘zga qayting va qalbingiz qayerda orom topayotganiga qarang.",
+          ru: "Дни 2–40 готовятся. А пока вернитесь завтра к этому изречению и посмотрите, где покоится ваше сердце.",
         },
         sources: [
           RUTBAT_SOURCE,
@@ -324,11 +324,8 @@ export const fortyDays: FortyDay[] = [
 
 // Outline of the arc, shown on the course page until each day is built (titles only).
 export const fortyDaysArc: { range: string; title: T }[] = [
-  { range: "1", title: { en: "Yusuf Hamadani", uz: "Yusuf Hamadoniy", ru: "Юсуф Хамадани" } },
-  { range: "2–10", title: { en: "Ghijduvani and the Khwajagan", uz: "G‘ijduvoniy va Xojagon", ru: "Гиждувани и Ходжаган" } },
-  { range: "11–16", title: { en: "Yassavi and the Turkic shaykhs", uz: "Yassaviy va turk mashoyixi", ru: "Ясави и тюркские шейхи" } },
-  { range: "17–21", title: { en: "Kubra and his heirs", uz: "Kubro va uning vorislari", ru: "Кубра и его наследники" } },
-  { range: "22–30", title: { en: "Naqshband and his circle", uz: "Naqshband va uning davrasi", ru: "Накшбанд и его круг" } },
-  { range: "31–36", title: { en: "Ahrar and the later Masters", uz: "Ahror va keyingi ustozlar", ru: "Ахрар и поздние учителя" } },
-  { range: "37–40", title: { en: "Women of the path, and the return", uz: "Yo‘l ayollari va qaytish", ru: "Женщины пути и возвращение" } },
+  { range: "1–10", title: { en: "Roots: Hamadani, Ghijduvani and the Turkic shaykhs", uz: "Ildizlar: Hamadoniy, G‘ijduvoniy va turk mashoyixi", ru: "Корни: Хамадани, Гиждувани и тюркские шейхи" } },
+  { range: "11–20", title: { en: "The Khwajagan and their Kubrawi friends", uz: "Xojagon va ularning kubraviy do‘stlari", ru: "Ходжаган и их друзья-кубравиты" } },
+  { range: "21–30", title: { en: "Naqshband and his circle", uz: "Naqshband va uning davrasi", ru: "Накшбанд и его круг" } },
+  { range: "31–40", title: { en: "Ahrar, the women masters, and the return", uz: "Ahror, ayol ustozlar va qaytish", ru: "Ахрар, женщины-наставницы и возвращение" } },
 ];
