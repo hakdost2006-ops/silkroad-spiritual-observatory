@@ -1,5 +1,5 @@
 // Bibi Seshanba and Mushkul Kusho: the page (sufiatlas.com/women/bibi-seshanba). December 2026.
-// Built on Beck (Ulugbek) Kasimov's research for his book in progress, and on the women's own booklet,
+// Built on Munir Samarkandi's research for his book in progress, and on the women's own booklet,
 // Qissai Bibi Seshanba · Bibi Mushkul Kushod (Jizzakh, 1992; poem dated 1332 AH / 1913-14), translated from the Uzbek.
 // Qur'an and hadith are the Atlas's own translations from the Arabic. Modern studies are cited, never copied.
 // The page explains and weighs the gathering in the light of the Sharia; it is not a ritual script.
@@ -18,7 +18,7 @@ export const seshanbaBody = `
 
 > For most of my life I did not know what I had seen in Biye's house in Juma. I knew only that women came, that men left, and that two names were spoken: Bibi Seshanba and Mushkul Kusho.
 
-*Beck Kasimov, from his book in progress on Bibi Seshanba. Biye, his grandmother Oʻgʻiloy, was an* otin-oy *of Juma in the Pastdargʻom district near Samarkand.*
+*Munir Samarkandi, from his book in progress on Bibi Seshanba. Biye, his grandmother Oʻgʻiloy, was an* otin-oy *of Juma in the Pastdargʻom district near Samarkand.*
 
 **Bibi Seshanba** (Persian *Bībī Seshanbe*, "Lady Tuesday") and **Bibi Mushkul Kusho** ("Lady Loosener of Difficulties", from Persian *mushkil-kushā*) are names of two holy women and of the women's gatherings held in their memory in Uzbek and Tajik households. The gathering is led by an *otin-oy*, a woman teacher of the Qur'an (in Samarkand she may be called *bihalfa*). Women gather around the spread cloth (*dasturxon*); bread is baked, often from flour asked of seven households; the Fātiḥa is read; the story of the Lady is told; the women bring their needs before God in prayer; and the food is shared, above all with widows and fatherless children. Bibi Seshanba's gathering is kept on a Tuesday; in the poem of 1913, Mushkul Kusho's is kept on a Wednesday.
 
@@ -66,7 +66,7 @@ What follows describes the gathering as the booklet and the ethnographers record
 | Prayer | Two units of prayer facing the qibla, with the poor | *Basmala* at beginning and end | Whispered prayers for each woman's need |
 | End | The food shared; the host eats with a fatherless girl | A shared meal | Food divided so each woman "carries a share" of the sufferer's burden |
 
-*Sources: the Jizzakh booklet; Çakmak 2025 for the Chagatai manuscript, as summarised in Beck Kasimov's research; T. G. Emelyanenko, Kunstkamera 2022; R. Sultanova,* From Shamanism to Sufism *(2011).*
+*Sources: the Jizzakh booklet; Çakmak 2025 for the Chagatai manuscript, as summarised in Munir Samarkandi's research; T. G. Emelyanenko, Kunstkamera 2022; R. Sultanova,* From Shamanism to Sufism *(2011).*
 
 ## Why some imams today oppose it {#objections}
 
@@ -155,7 +155,7 @@ For women in Uzbekistan and Tajikistan today the Tuesday gathering does what few
 
 **Studies** (used for ideas, in our own words): Serkan Çakmak, "A Late Chagatai Manuscript Containing the Bibi Seshanba Parable", *Türkbilig* 49 (2025): 85–98. T. G. Emelyanenko, "Obryad pochitaniya Bibi Seshanbe u tadzhikov Samarkanda (po polevym materialam 2010–2022 gg.)", *Kunstkamera* 2(16) (2022): 154–165. Razia Sultanova, *From Shamanism to Sufism: Women, Islam and Culture in Central Asia* (I.B. Tauris, 2011). D. Kandiyoti and N. Azimova, "The communal and the sacred: women's worlds of ritual in Uzbekistan", *Journal of the Royal Anthropological Institute* 10 (2004). Sh. Madaeva, "Religioznaya identichnost' zhenshchin v traditsionnykh makhallyakh sovremennogo Uzbekistana" (Bishkek, 2008). A. Kremer, "Atun", in *Islam na territorii byvshei Rossiiskoi imperii*, vol. 1 (Moscow, 2006). Llewellyn Vaughan-Lee, *Moshkel Gosha: A Story of Transformation* (Golden Sufi Center, 2005).
 
-**The book.** Beck Kasimov, a book in progress on Bibi Seshanba, Mushkul Kusho and women's Sufism in Central Asia.
+**The book.** Munir Samarkandi, a book in progress on Bibi Seshanba, Mushkul Kusho and women's Sufism in Central Asia.
 
 **Status.** Draft, December 2026. Prepared by Munir Samarkandi and the Navoi Society, with AI assistance (CC BY-NC 4.0); published for the editor's review on the live site. Readings of the booklet marked uncertain in the transcription are not quoted.
 `;

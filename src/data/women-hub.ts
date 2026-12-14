@@ -132,7 +132,7 @@ The *otin-oy* (or *otin*, *bibi-otin*) was the woman teacher of Central Asian Is
 
 > I had been a boy in a place where boys were not supposed to be, and the women had let me stay.
 
-*From the prologue of Beck Kasimov's book in progress on Bibi Seshanba, remembering his grandmother Biye, an* otin-oy *of Juma, near Samarkand.*
+*From the prologue of Munir Samarkandi's book in progress on Bibi Seshanba, remembering his grandmother Biye, an* otin-oy *of Juma, near Samarkand.*
 
 Today the *otin-oy* work under new rules: in Uzbekistan they need an official course and licence, and many of the old women's rites have been narrowed or renamed. The best-known of those rites is the subject of its own page.
 
