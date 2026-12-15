@@ -8,6 +8,7 @@ import { sites } from "../data/sites";
 import { timeline } from "../data/timeline";
 import { Ornament, SectionHeader, CardLink, Chip } from "../components/ui-primitives";
 import { publishedArticles } from "../data/journal";
+import { AcademySpotlight } from "../components/academy/AcademySpotlight";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -114,6 +115,17 @@ function Index() {
               );
             })}
           </div>
+          <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-gold/25 pt-6">
+            <p className="text-sm text-stone">
+              Showing {featuredOrderSlugs.length} of the {orders.length} orders in the Atlas.
+            </p>
+            <Link
+              to="/orders"
+              className="inline-flex items-center gap-2 text-lapis-deep hover:text-gold transition-colors border-b border-gold pb-1"
+            >
+              View all {orders.length} orders <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -128,22 +140,38 @@ function Index() {
               intro="The path is carried by cities. From Bukhara to Turkistan, each dome and threshold is a memory of the friends of God."
             />
             <ul className="mt-10 grid grid-cols-2 gap-x-8 gap-y-3 text-lapis-deep">
-              {sites.slice(0, 10).map((s) => (
-                <li key={s.slug} className="flex items-start gap-2 border-b border-gold/20 pb-2">
-                  <MapPin className="h-3.5 w-3.5 mt-1 text-gold" />
-                  <div>
-                    <div className="font-serif text-lg leading-tight">{s.city}</div>
-                    <div className="text-xs text-stone">{s.country}</div>
-                  </div>
+              {sites.map((s) => (
+                <li key={s.slug} className="border-b border-gold/20 pb-2">
+                  <Link
+                    to="/sites/$slug"
+                    params={{ slug: s.slug }}
+                    className="group flex items-start gap-2 hover:text-gold transition-colors"
+                  >
+                    <MapPin className="h-3.5 w-3.5 mt-1 shrink-0 text-gold" aria-hidden />
+                    <div>
+                      <div className="font-serif text-lg leading-tight">{s.name}</div>
+                      <div className="text-xs text-stone">
+                        {s.city === s.name ? s.country : `${s.city}, ${s.country}`}
+                      </div>
+                    </div>
+                  </Link>
                 </li>
               ))}
             </ul>
-            <Link
-              to="/map"
-              className="mt-10 inline-flex items-center gap-2 text-lapis-deep hover:text-gold transition-colors border-b border-gold pb-1"
-            >
-              Open the sacred map <Compass className="h-4 w-4" />
-            </Link>
+            <div className="mt-10 flex flex-wrap gap-x-8 gap-y-4">
+              <Link
+                to="/sites"
+                className="inline-flex items-center gap-2 text-lapis-deep hover:text-gold transition-colors border-b border-gold pb-1"
+              >
+                All {sites.length} sacred sites <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link
+                to="/map"
+                className="inline-flex items-center gap-2 text-lapis-deep hover:text-gold transition-colors border-b border-gold pb-1"
+              >
+                Open the sacred map <Compass className="h-4 w-4" />
+              </Link>
+            </div>
           </div>
           <div className="relative">
             <div className="relative aspect-[4/3] border-8 border-lapis-deep/90 shadow-2xl">
@@ -221,7 +249,10 @@ function Index() {
                 key={f}
                 className="flex items-center justify-between border-b border-ivory/10 pb-3"
               >
-                <span className="font-serif text-xl text-gold-soft">{f}</span>
+                <span className="font-serif text-xl text-gold-soft">
+                  {f}
+                  <span className="sr-only">: </span>
+                </span>
                 <span className="text-xs uppercase tracking-[0.25em] text-ivory/50">Available</span>
               </li>
             ))}
@@ -229,8 +260,7 @@ function Index() {
         </div>
       </section>
 
-      {/* NURSAFARDIYYA CTA */}
-      {/* JOURNAL AND ACADEMY */}
+      {/* JOURNAL */}
       <section className="border-y border-gold/30 py-20">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="flex flex-wrap items-end justify-between gap-6">
@@ -257,20 +287,13 @@ function Index() {
               </Link>
             ))}
           </div>
-          <Link
-            to="/academy"
-            className="mt-10 grid gap-4 bg-lapis-deep p-8 text-ivory transition-colors hover:bg-lapis md:grid-cols-[1fr_auto] md:items-center"
-          >
-            <div>
-              <div className="text-[10px] uppercase tracking-[0.26em] text-gold">Turaniya · the Sufi Atlas Academy</div>
-              <div className="mt-2 font-serif text-3xl">Learn the masters from their own texts, at your own pace</div>
-              <p className="mt-2 text-ivory/70">Course 1: Muhammad Parsa's Decisive Discourse.</p>
-            </div>
-            <ArrowRight className="h-6 w-6 text-gold" />
-          </Link>
         </div>
       </section>
 
+      {/* TURANIYA ACADEMY */}
+      <AcademySpotlight locale="en" />
+
+      {/* NURSAFARDIYYA CTA */}
       <section className="py-24 md:py-32 bg-parchment relative overflow-hidden">
         <div className="absolute inset-0 bg-tile-pattern opacity-25" aria-hidden />
         <div className="relative mx-auto max-w-4xl px-5 lg:px-8 text-center">
@@ -287,7 +310,7 @@ function Index() {
             healing, herbal wellness and martial arts — carried in the wider inheritance of the
             Yassaviya tradition.
           </p>
-          <div className="mt-10 flex flex-wrap gap-3 justify-center">
+          <ul className="mt-10 flex flex-wrap gap-3 justify-center" aria-label="Areas of practice">
             {[
               "Sufi Healing",
               "Sufi Martial Arts",
@@ -296,9 +319,11 @@ function Index() {
               "Sacred Letters",
               "Herbal Wellness",
             ].map((t) => (
-              <Chip key={t}>{t}</Chip>
+              <li key={t}>
+                <Chip>{t}</Chip>
+              </li>
             ))}
-          </div>
+          </ul>
           <Link
             to="/nursafardiyya"
             className="mt-10 inline-flex items-center gap-2 bg-lapis-deep text-ivory px-6 py-3.5 hover:bg-lapis transition-colors"

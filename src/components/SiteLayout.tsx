@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { NewsletterBox } from "./NewsletterBox";
+import { siteConfig } from "../data/site-config";
 import { ChevronDown, Menu, Search, X } from "lucide-react";
 import { chrome, localeHref, useLocale, type Locale } from "../i18n/locale";
 import { navigationCopy, type NavigationGroup } from "../i18n/navigation";
@@ -226,10 +227,23 @@ export function SiteLayout({ children }: { children: ReactNode }) {
           </div>
         </div>
         <div className="border-t border-ivory/10">
-          <div className="mx-auto flex max-w-7xl flex-wrap justify-between gap-3 px-5 py-5 text-xs text-ivory/50 lg:px-8">
-            <span>
-              © {new Date().getFullYear()} Sufi Atlas · {copy.copyright}.
-            </span>
+          <div className="mx-auto flex max-w-7xl flex-wrap items-end justify-between gap-3 px-5 py-5 text-xs text-ivory/55 lg:px-8">
+            <div className="max-w-3xl space-y-1.5 leading-relaxed">
+              <p>
+                © {new Date().getFullYear()} Sufi Atlas · {copy.copyright}. {copy.steward}
+              </p>
+              <p>
+                {copy.licence}{" "}
+                <a
+                  href={siteConfig.licenceUrl}
+                  target="_blank"
+                  rel="license noreferrer"
+                  className="underline decoration-gold/50 hover:text-gold"
+                >
+                  {copy.licenceLink}: {siteConfig.licence}
+                </a>
+              </p>
+            </div>
             <span className="uppercase tracking-[0.25em]">بسم الله</span>
           </div>
         </div>
