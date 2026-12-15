@@ -65,7 +65,7 @@ export const journalArticles: JournalArticle[] = [
         heading: "Why so little of it can be read",
         paragraphs: [
           "The sources exist. They sit in Persian, Arabic and Chagatai, in printed editions from Tehran and Tashkent, in lithographs from Delhi and Lucknow, and in manuscripts scattered from the Biruni Institute in Tashkent to London and Tehran. A seeker who reads only English, Russian or modern Uzbek can reach almost none of them.",
-          "The Rashahat, the great history of the Naqshbandi masters, has never been fully translated into English as far as we know. Neither has the Qudsiyya, the collection of Naqshband's own words, nor the earliest life of Naqshband written by his companion Salah ibn Mubarak. The Soviet century cut a whole region off from its own library, and the rest of the world has hardly opened it.",
+          "The Rashahat, the great history of the Naqshbandi masters, has one English translation, Muhtar Holland's of 2001, and no edition keyed page by page to the Persian. The Qudsiyya, the collection of Naqshband's own words, and the earliest life of Naqshband, written by his companion Salah ibn Mubarak, have never been fully translated into English as far as we know. The Soviet century cut a whole region off from its own library, and the rest of the world has hardly opened it.",
         ],
       },
       {

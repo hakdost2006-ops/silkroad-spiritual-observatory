@@ -52,7 +52,44 @@ function normalize(value: string) {
   return value
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[ʿʾʻʼ'’‘`]/g, "")
+    .replace(/-/g, " ")
     .toLocaleLowerCase();
+}
+
+/**
+ * A consonant skeleton, so that one name in its many spellings finds the same record:
+ * Ghijduvani, Gijduvani, Ghujdawani and G‘ijduvoniy all become "gjdvn"; Yasawi and Yassaviy "sv".
+ * Digraphs and Uzbek letters are folded first (kh/x → h, gh/g‘ → g, q → k, w → v), then vowels
+ * and doubled letters are dropped.
+ */
+function skeleton(value: string) {
+  return normalize(value)
+    .replace(/kh|x/g, "h")
+    .replace(/gh/g, "g")
+    .replace(/zh|dj|dzh/g, "j")
+    .replace(/sh/g, "s")
+    .replace(/ch/g, "c")
+    .replace(/th/g, "t")
+    .replace(/dh/g, "d")
+    .replace(/ph/g, "f")
+    .replace(/q/g, "k")
+    .replace(/w/g, "v")
+    .replace(/[aeiouy]/g, "")
+    .replace(/(.)\1+/g, "$1");
+}
+
+const searchIndex = records.map((record) => {
+  const text = normalize(`${record.title} ${record.detail} ${record.keywords}`);
+  return { record, text, skeletons: text.split(/\s+/).map(skeleton).filter(Boolean) };
+});
+
+function matches(entry: (typeof searchIndex)[number], term: string) {
+  if (entry.text.includes(term)) return true;
+  // spelling variants: compare consonant skeletons word by word, for terms long enough to be names
+  if (term.length < 4) return false;
+  const sk = skeleton(term);
+  return sk.length >= 2 && entry.skeletons.some((word) => word.startsWith(sk));
 }
 
 export function AtlasSearch({ open, onClose }: { open: boolean; onClose: () => void }) {
@@ -63,11 +100,9 @@ export function AtlasSearch({ open, onClose }: { open: boolean; onClose: () => v
   const results = useMemo(() => {
     const terms = normalize(query.trim()).split(/\s+/).filter(Boolean);
     if (!terms.length) return records.slice(0, 8);
-    return records
-      .filter((record) => {
-        const haystack = normalize(`${record.title} ${record.detail} ${record.keywords}`);
-        return terms.every((term) => haystack.includes(term));
-      })
+    return searchIndex
+      .filter((entry) => terms.every((term) => matches(entry, term)))
+      .map((entry) => entry.record)
       .slice(0, 16);
   }, [query]);
 
