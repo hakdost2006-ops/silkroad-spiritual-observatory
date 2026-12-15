@@ -490,6 +490,7 @@ export const movementOne = [
       uz: "Xoja Bahouddindan so‘radilar: «Sizning tariqatingiz nimaga asoslangan?» U dedi: «Anjumanda xilvat: zohiran xalq bilan, botinan Haq bilan.»",
       ru: "Ходжу Бахауддина спросили: «На чём основан ваш путь?» Он сказал: «Уединение в обществе: внешне с людьми, внутренне с Истинным».",
     },
+    speaker: { en: "Bahauddin Naqshband", uz: "Bahouddin Naqshband", ru: "Бахауддин Накшбанд" },
     source: {
       en: rashahat("42").en + " Honorifics shortened.",
       uz: rashahat("42").uz + " Hurmat iboralari qisqartirilgan.",
@@ -775,6 +776,7 @@ export const movementOne = [
       uz: "Har gal [Zangi ota] ziyoratiga kelsam, uning muborak qabridan “Alloh” sadosidan boshqa narsa eshitmayman.",
       ru: "Всякий раз, приходя навестить [Занги-ату], я не слышу из его благословенной могилы ничего, кроме звука „Аллах“.",
     },
+    speaker: { en: "Khwaja Ahrar", uz: "Xoja Ahror", ru: "Ходжа Ахрар" },
     source: {
       en: "Khwaja Ahrar ('His Presence' in the Rashaḥāt), as related by Mawlana Muhammad Qadi in " + rashahat("21–22").en,
       uz: "Xoja Ahrorning («Rashahot»da «Hazrat» deb atalgan) so‘zi, Mavlono Muhammad Qozi rivoyatida: " + rashahat("21–22").uz,

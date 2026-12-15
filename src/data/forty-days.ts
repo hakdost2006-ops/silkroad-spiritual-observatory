@@ -21,7 +21,7 @@ export type Visual =
 
 export type DayCard =
   | { kind: "opening"; title: T; text: T[] }
-  | { kind: "saying"; label: T; quote: T; source: T; original?: { text: string; note: T } }
+  | { kind: "saying"; label: T; quote: T; source: T; speaker?: T; original?: { text: string; note: T } }
   | { kind: "meaning"; label: T; text: T[]; quote?: T; quoteSource?: T }
   | Visual
   | { kind: "context"; label: T; text: T[] }

@@ -47,6 +47,7 @@ export type DaySpec = {
   dates: T;
   lead: T[];
   quote: T;
+  speaker?: T;
   original?: { text: string; note: T };
   source: T;
   meaning: T[];
@@ -67,7 +68,7 @@ export type DaySpec = {
 export function buildDay(s: DaySpec): FortyDay {
   const cards: DayCard[] = [
     { kind: "opening", title: s.title, text: s.lead },
-    { kind: "saying", label: L.saying, quote: s.quote, source: s.source, original: s.original },
+    { kind: "saying", label: L.saying, quote: s.quote, source: s.source, speaker: s.speaker, original: s.original },
     { kind: "meaning", label: L.meaning, text: s.meaning, quote: s.meaningQuote, quoteSource: s.meaningQuoteSource },
     s.visual,
     { kind: "context", label: L.history, text: s.context },

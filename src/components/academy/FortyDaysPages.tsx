@@ -235,7 +235,7 @@ function CardBody({ card, day, locale }: { card: DayCard; day: FortyDay; locale:
               <p className="mt-1 text-[11px] uppercase tracking-[0.15em] text-stone">{card.original.note[locale]}</p>
             </div>
           )}
-          <p className="mt-6 text-sm font-semibold text-lapis-deep">— {day.master[locale]}</p>
+          <p className="mt-6 text-sm font-semibold text-lapis-deep">— {(card.speaker ?? day.master)[locale]}</p>
           <p className="mt-2 text-xs leading-relaxed text-stone">{card.source[locale]}</p>
         </div>
       );
