@@ -1,6 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { FortyDayLesson } from "../components/academy/FortyDaysPages";
-import { fortyDays, fortyDaysMeta, fortyDaysUi } from "../data/forty-days";
+import { fortyDaysMeta, fortyDaysUi } from "../data/forty-days";
+import { fortyDays } from "../data/forty-days-days";
 import { academyHead } from "../i18n/academy-head";
 import type { TranslatedLocale } from "../i18n/locale";
 

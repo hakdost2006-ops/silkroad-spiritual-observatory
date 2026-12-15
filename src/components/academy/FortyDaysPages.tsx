@@ -2,7 +2,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Check, X } from "lucide-react";
 import { FieldLabel, PageHeader } from "../ui-primitives";
 import { AcademyLink } from "./TuraniyaPage";
-import { fortyDays, fortyDaysArc, fortyDaysMeta, fortyDaysUi, type DayCard, type FortyDay, type MapPlace } from "../../data/forty-days";
+import { fortyDaysArc, fortyDaysMeta, fortyDaysUi, type ChainNode, type DayCard, type FortyDay, type MapBounds, type MapPlace, type MapRoute, type Motif } from "../../data/forty-days";
+import { fortyDays } from "../../data/forty-days-days";
 import { academyUi } from "../../i18n/academy-ui";
 import { chrome, localeHref, type Locale } from "../../i18n/locale";
 
@@ -228,6 +229,12 @@ function CardBody({ card, day, locale }: { card: DayCard; day: FortyDay; locale:
             {card.quote[locale]}
             <span className="text-gold">”</span>
           </blockquote>
+          {card.original && (
+            <div className="mt-5 border-l-2 border-gold/60 pl-3">
+              <p className="font-serif text-lg italic leading-snug text-lapis">{card.original.text}</p>
+              <p className="mt-1 text-[11px] uppercase tracking-[0.15em] text-stone">{card.original.note[locale]}</p>
+            </div>
+          )}
           <p className="mt-6 text-sm font-semibold text-lapis-deep">— {day.master[locale]}</p>
           <p className="mt-2 text-xs leading-relaxed text-stone">{card.source[locale]}</p>
         </div>
@@ -253,7 +260,7 @@ function CardBody({ card, day, locale }: { card: DayCard; day: FortyDay; locale:
       return (
         <div className="flex flex-1 flex-col justify-center">
           <Label>{card.label[locale]}</Label>
-          <JourneyMap places={card.places} routes={card.routes} locale={locale} />
+          <JourneyMap places={card.places} routes={card.routes} bounds={card.bounds} locale={locale} />
           <ul className="mt-3 space-y-1 text-sm text-lapis-deep">
             {card.legend.map((l) => (
               <li key={l.en} className="flex items-center gap-2">
@@ -262,6 +269,30 @@ function CardBody({ card, day, locale }: { card: DayCard; day: FortyDay; locale:
             ))}
           </ul>
           <p className="mt-3 text-sm leading-relaxed text-stone">{card.caption[locale]}</p>
+        </div>
+      );
+    case "chain":
+      return (
+        <div className="flex flex-1 flex-col justify-center">
+          <Label>{card.label[locale]}</Label>
+          <ChainDiagram tiers={card.tiers} locale={locale} />
+          <p className="mt-4 text-sm leading-relaxed text-stone">{card.caption[locale]}</p>
+        </div>
+      );
+    case "star":
+      return (
+        <div className="flex flex-1 flex-col justify-center">
+          <Label>{card.label[locale]}</Label>
+          <EightWords lit={card.lit} locale={locale} />
+          <p className="mt-3 text-sm leading-relaxed text-stone">{card.caption[locale]}</p>
+        </div>
+      );
+    case "motif":
+      return (
+        <div className="flex flex-1 flex-col justify-center">
+          <Label>{card.label[locale]}</Label>
+          <MotifArt motif={card.motif} />
+          <p className="mt-4 text-center font-serif text-xl leading-snug text-lapis-deep">{card.caption[locale]}</p>
         </div>
       );
     case "context":
@@ -335,6 +366,7 @@ function ClosingCard({ card, day, locale }: { card: Extract<DayCard, { kind: "cl
   const ui = fortyDaysUi[locale];
   const { kept, keep } = useKeptDays();
   const done = kept.includes(day.day);
+  const next = fortyDays.find((d) => d.day === day.day + 1);
   return (
     <div className="flex flex-1 flex-col justify-center">
       <Label>{card.label[locale]}</Label>
@@ -346,6 +378,20 @@ function ClosingCard({ card, day, locale }: { card: Extract<DayCard, { kind: "cl
         <Check className="h-4 w-4" /> {done ? ui.keptDone : ui.kept}
       </button>
       <p className="mt-6 font-serif text-2xl leading-snug text-lapis-deep">{card.text[locale]}</p>
+      {next && (
+        <AcademyLink
+          href={localeHref(`/academy/forty-days/${next.day}`, locale)}
+          className="mt-6 flex items-center justify-between gap-3 border border-gold/50 bg-parchment px-4 py-3 text-lapis-deep hover:border-ruby"
+        >
+          <span>
+            <span className="block text-[11px] uppercase tracking-[0.2em] text-gold">
+              {ui.day} {next.day} · {next.master[locale]}
+            </span>
+            <span className="font-serif text-xl">{next.title[locale]}</span>
+          </span>
+          <ArrowRight className="h-4 w-4 shrink-0" />
+        </AcademyLink>
+      )}
       <ul className="mt-6 space-y-2">
         {card.links.map((l) => (
           <li key={l.to}>
@@ -368,37 +414,76 @@ function ClosingCard({ card, day, locale }: { card: Extract<DayCard, { kind: "cl
   );
 }
 
-function JourneyMap({
-  places,
-  routes,
-  locale,
-}: {
-  places: MapPlace[];
-  routes: { from: string; to: string; dashed?: boolean }[];
-  locale: Locale;
-}) {
-  const at = (id: string) => places.find((p) => p.id === id)!;
+// ---------- Visuals ----------
+
+type LonLat = [number, number];
+const DEFAULT_BOUNDS: MapBounds = { west: 42, east: 71, south: 32, north: 46 };
+
+// Simplified coastlines and rivers (lon, lat), enough to orient the eye; not a survey map.
+const CASPIAN: LonLat[] = [
+  [49, 46.8], [47.5, 45.5], [47, 44], [47.5, 43], [48.5, 41.8], [49.2, 40.5], [49.5, 39], [48.9, 38.4], [49, 37.5], [50.5, 37], [52, 36.8], [53.9, 37],
+  [53.9, 38.5], [53, 39.5], [53, 40.8], [52.8, 41.7], [52.5, 42.8], [51.5, 43.3], [51.2, 44.5], [50.3, 44.6], [51, 45.3], [53, 45.3], [53, 46.5], [51.5, 47],
+];
+const ARAL: LonLat[] = [[58.3, 46.5], [59.8, 45.8], [61, 45], [61, 44], [59.9, 43.6], [58.6, 44.1], [58.1, 45.2]];
+const RIVERS: { name: string; pts: LonLat[] }[] = [
+  { name: "Amu Darya", pts: [[67.5, 37.2], [65.6, 37.9], [63.6, 39], [62, 40.5], [60.6, 41.6], [59.6, 42.5], [59, 43.4], [59.8, 44.4]] },
+  { name: "Syr Darya", pts: [[71, 40.9], [69.6, 40.3], [68.8, 40.9], [68, 42], [67.8, 43], [66.5, 44], [65.5, 44.8], [63.5, 45.5], [61.5, 46]] },
+  { name: "Zarafshan", pts: [[68.5, 39.4], [67, 39.65], [65.6, 40], [64.4, 39.8]] },
+];
+
+function projector(b: MapBounds) {
+  const W = 560;
+  const midLat = ((b.north + b.south) / 2) * (Math.PI / 180);
+  const H = Math.round((W * (b.north - b.south)) / ((b.east - b.west) * Math.cos(midLat)));
+  const xy = ([lon, lat]: LonLat): [number, number] => [((lon - b.west) / (b.east - b.west)) * W, ((b.north - lat) / (b.north - b.south)) * H];
+  return { W, H, xy };
+}
+
+function smoothPath(pts: [number, number][], closed: boolean) {
+  if (pts.length < 2) return "";
+  const p = closed ? [...pts, pts[0], pts[1]] : pts;
+  let d = `M${p[0][0].toFixed(1)} ${p[0][1].toFixed(1)}`;
+  for (let i = 1; i < p.length - 1; i++) {
+    const mx = (p[i][0] + p[i + 1][0]) / 2;
+    const my = (p[i][1] + p[i + 1][1]) / 2;
+    d += ` Q${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)} ${mx.toFixed(1)} ${my.toFixed(1)}`;
+  }
+  if (!closed) d += ` L${p[p.length - 1][0].toFixed(1)} ${p[p.length - 1][1].toFixed(1)}`;
+  return closed ? `${d} Z` : d;
+}
+
+function JourneyMap({ places, routes, bounds, locale }: { places: MapPlace[]; routes: MapRoute[]; bounds?: MapBounds; locale: Locale }) {
+  const b = bounds ?? DEFAULT_BOUNDS;
+  const { W, H, xy } = projector(b);
+  const at = (id: string) => {
+    const p = places.find((q) => q.id === id)!;
+    return xy([p.lon, p.lat]);
+  };
+  // Scale labels with the map: a small region gets the same visual weight as the wide one.
+  const fs = Math.max(19, Math.min(24, H / 13));
   return (
-    <svg viewBox="0 0 560 320" className="mt-4 w-full border border-gold/30 bg-parchment" role="img" aria-label={places.map((p) => p.label[locale]).join(", ")}>
-      {/* faint graticule */}
-      {[80, 160, 240].map((y) => (
-        <line key={`h${y}`} x1="0" x2="560" y1={y} y2={y} stroke="currentColor" className="text-gold/20" strokeWidth="0.5" />
+    <svg viewBox={`0 0 ${W} ${H}`} className="mt-4 w-full border border-gold/30 bg-parchment" role="img" aria-label={places.map((p) => p.label[locale]).join(", ")}>
+      {[1, 2, 3].map((i) => (
+        <line key={`h${i}`} x1="0" x2={W} y1={(H * i) / 4} y2={(H * i) / 4} stroke="currentColor" className="text-gold/20" strokeWidth="0.5" />
       ))}
-      {[140, 280, 420].map((x) => (
-        <line key={`v${x}`} y1="0" y2="320" x1={x} x2={x} stroke="currentColor" className="text-gold/20" strokeWidth="0.5" />
+      {[1, 2, 3].map((i) => (
+        <line key={`v${i}`} y1="0" y2={H} x1={(W * i) / 4} x2={(W * i) / 4} stroke="currentColor" className="text-gold/20" strokeWidth="0.5" />
       ))}
-      {/* Caspian Sea and Aral Sea, as simple shapes */}
-      <path d="M170 0 C 140 40, 125 90, 150 120 C 170 140, 175 170, 195 200 C 215 205, 230 190, 220 160 C 205 120, 230 80, 215 40 C 205 15, 195 0, 170 0 Z" className="fill-lapis/10" />
-      <path d="M335 2 C 360 -2, 388 6, 386 22 C 384 36, 360 40, 342 32 C 328 26, 324 8, 335 2 Z" className="fill-lapis/10" />
+      <path d={smoothPath(CASPIAN.map(xy), true)} className="fill-lapis/10" />
+      <path d={smoothPath(ARAL.map(xy), true)} className="fill-lapis/10" />
+      {RIVERS.map((r) => (
+        <path key={r.name} d={smoothPath(r.pts.map(xy), false)} fill="none" stroke="currentColor" className="text-turquoise/60" strokeWidth="2" strokeLinecap="round" />
+      ))}
       {routes.map((r) => {
-        const a = at(r.from);
-        const b = at(r.to);
-        const mx = (a.x + b.x) / 2;
-        const my = (a.y + b.y) / 2 - 18;
+        const [ax, ay] = at(r.from);
+        const [bx, by] = at(r.to);
+        const len = Math.hypot(bx - ax, by - ay);
+        const mx = (ax + bx) / 2;
+        const my = (ay + by) / 2 - Math.min(24, len / 5);
         return (
           <path
             key={`${r.from}-${r.to}`}
-            d={`M${a.x} ${a.y} Q ${mx} ${my} ${b.x} ${b.y}`}
+            d={`M${ax} ${ay} Q ${mx} ${my} ${bx} ${by}`}
             fill="none"
             stroke="currentColor"
             className={r.dashed ? "text-ruby/70" : "text-lapis-deep"}
@@ -407,20 +492,148 @@ function JourneyMap({
           />
         );
       })}
-      {places.map((p) => (
-        <g key={p.id}>
-          <circle cx={p.x} cy={p.y} r={p.key ? 8 : 5.5} className={p.key ? "fill-ruby" : "fill-lapis-deep"} stroke="white" strokeWidth="1.5" />
-          <text
-            x={p.x + (p.dx ?? 8)}
-            y={p.y + (p.dy ?? 4)}
-            textAnchor={p.anchor ?? "start"}
-            className="fill-lapis-deep font-serif"
-            fontSize="23"
-          >
-            {p.label[locale]}
-          </text>
-        </g>
+      {places.map((p) => {
+        const [x, y] = xy([p.lon, p.lat]);
+        return (
+          <g key={p.id}>
+            <circle cx={x} cy={y} r={p.key ? 8 : 5.5} className={p.key ? "fill-ruby" : "fill-lapis-deep"} stroke="white" strokeWidth="1.5" />
+            <text x={x + (p.dx ?? 8)} y={y + (p.dy ?? 4)} textAnchor={p.anchor ?? "start"} className="fill-lapis-deep font-serif" fontSize={fs} paintOrder="stroke" stroke="#f6efe0" strokeWidth="4" strokeLinejoin="round">
+              {p.label[locale]}
+            </text>
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
+function ChainDiagram({ tiers, locale }: { tiers: ChainNode[][]; locale: Locale }) {
+  const node = (n: ChainNode, key: string) => (
+    <div key={key} className={`px-3 py-2 text-center ${n.lit ? "border-2 border-ruby bg-ivory shadow-sm" : "border border-gold/50 bg-parchment"}`}>
+      <div className={`font-serif text-lg leading-tight ${n.lit ? "text-ruby" : "text-lapis-deep"}`}>{n.label[locale]}</div>
+      {n.sub && <div className="mt-0.5 text-[11px] uppercase tracking-[0.15em] text-stone">{n.sub[locale]}</div>}
+    </div>
+  );
+  return (
+    <div className="mt-4 border border-gold/30 bg-ivory/60 p-4">
+      {tiers.map((tier, ti) => (
+        <div key={ti}>
+          {ti > 0 && (
+            <div className="flex flex-col items-center" aria-hidden>
+              <div className="h-4 w-px bg-gold" />
+              <div className="h-px w-3/4 bg-gold" />
+              <div className="h-3 w-px bg-gold/0" />
+            </div>
+          )}
+          <div className={tier.length === 1 ? "mx-auto max-w-[16rem]" : "grid grid-cols-2 gap-2"}>{tier.map((n, i) => node(n, `${ti}-${i}`))}</div>
+        </div>
       ))}
+    </div>
+  );
+}
+
+const EIGHT: { name: Record<Locale, string>; gloss: Record<Locale, string> }[] = [
+  { name: { en: "Hush dar dam", uz: "Hush dar dam", ru: "Хуш дар дам" }, gloss: { en: "awareness in the breath", uz: "har nafasda hushyorlik", ru: "осознанность в дыхании" } },
+  { name: { en: "Nazar bar qadam", uz: "Nazar bar qadam", ru: "Назар бар кадам" }, gloss: { en: "eyes on the step", uz: "nazar qadamda", ru: "взгляд на шаг" } },
+  { name: { en: "Safar dar watan", uz: "Safar dar vatan", ru: "Сафар дар ватан" }, gloss: { en: "journey at home", uz: "vatanda safar", ru: "путешествие на родине" } },
+  { name: { en: "Khalwat dar anjuman", uz: "Xilvat dar anjuman", ru: "Халват дар анджуман" }, gloss: { en: "solitude in the crowd", uz: "jamoa ichida xilvat", ru: "уединение среди людей" } },
+  { name: { en: "Yad kard", uz: "Yodkard", ru: "Яд кард" }, gloss: { en: "remembering", uz: "yod etish", ru: "поминание" } },
+  { name: { en: "Baz gasht", uz: "Bozgasht", ru: "Баз гашт" }, gloss: { en: "returning", uz: "qaytish", ru: "возвращение" } },
+  { name: { en: "Nigah dasht", uz: "Nigohdosht", ru: "Нигах дашт" }, gloss: { en: "watchfulness", uz: "ko‘z-quloq bo‘lish", ru: "бдительность" } },
+  { name: { en: "Yad dasht", uz: "Yoddosht", ru: "Яд дашт" }, gloss: { en: "abiding remembrance", uz: "doimiy yod", ru: "непрерывная память" } },
+];
+
+function EightWords({ lit, locale }: { lit: number[]; locale: Locale }) {
+  const c = 120;
+  const R = 84;
+  const pt = (k: number, r: number): [number, number] => {
+    const a = ((-90 + 45 * k) * Math.PI) / 180;
+    return [c + r * Math.cos(a), c + r * Math.sin(a)];
+  };
+  const sq = (offset: number) => [0, 2, 4, 6].map((k) => pt(k + offset, R).join(",")).join(" ");
+  return (
+    <div className="mt-4 border border-gold/30 bg-parchment">
+      <svg viewBox="0 0 240 240" className="mx-auto block w-1/2 max-w-[11rem] pt-3" role="img" aria-label={lit.map((i) => EIGHT[i].name[locale]).join(", ")}>
+        <polygon points={sq(0)} fill="none" stroke="currentColor" className="text-gold/70" strokeWidth="2" />
+        <polygon points={sq(1)} fill="none" stroke="currentColor" className="text-gold/70" strokeWidth="2" />
+        <circle cx={c} cy={c} r={R * 0.4} fill="none" stroke="currentColor" className="text-gold/40" strokeWidth="1.5" />
+        <circle cx={c} cy={c} r={5} className="fill-lapis-deep" />
+        {EIGHT.map((_, k) => {
+          const on = lit.includes(k);
+          const [x, y] = pt(k, R);
+          return (
+            <g key={k}>
+              <circle cx={x} cy={y} r={on ? 15 : 12} className={on ? "fill-ruby" : "fill-ivory"} stroke="currentColor" strokeWidth="1.5" />
+              <text x={x} y={y + 6} textAnchor="middle" fontSize="17" className={`font-serif ${on ? "fill-ivory" : "fill-stone"}`}>
+                {k + 1}
+              </text>
+            </g>
+          );
+        })}
+      </svg>
+      <ol className="grid grid-cols-2 gap-x-3 gap-y-1.5 border-t border-gold/30 px-4 py-3 text-[13px] leading-snug">
+        {EIGHT.map((w, k) => {
+          const on = lit.includes(k);
+          return (
+            <li key={k} className={on ? "text-lapis-deep" : "text-stone/60"}>
+              <span className={`font-serif ${on ? "text-ruby" : ""}`}>{k + 1}.</span>{" "}
+              <span className={on ? "font-semibold" : ""}>{w.name[locale]}</span>
+              {on && <span className="block pl-4 text-xs text-stone">{w.gloss[locale]}</span>}
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  );
+}
+
+// Line art in the site's palette. Each motif is a quiet emblem for the day's idea.
+function MotifArt({ motif }: { motif: Motif }) {
+  const gold = "text-gold";
+  const ink = "text-lapis-deep";
+  const art: Partial<Record<Motif, React.ReactNode>> = {
+    scale: (
+      <g fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+        <line x1="160" y1="40" x2="160" y2="250" className={ink} />
+        <path d="M120 250 h80" className={ink} />
+        <circle cx="160" cy="36" r="7" className={gold} />
+        <line x1="70" y1="78" x2="250" y2="78" className={ink} />
+        <path d="M70 78 L40 150 M70 78 L100 150" className={gold} />
+        <path d="M250 78 L220 150 M250 78 L280 150" className={gold} />
+        <path d="M34 150 Q70 182 106 150 Z" className={gold} />
+        <path d="M214 150 Q250 182 286 150 Z" className={gold} />
+        <circle cx="62" cy="144" r="5" className="text-ruby" fill="currentColor" />
+        <circle cx="76" cy="144" r="5" className="text-ruby" fill="currentColor" />
+        <path d="M238 146 q12 -14 24 0" className="text-turquoise" />
+      </g>
+    ),
+    scroll: (
+      <g fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M70 60 h170 a20 20 0 0 1 0 40 h-10 v120 a20 20 0 0 1 -20 20 h-170 a20 20 0 0 1 0 -40 h10 v-120" className={ink} />
+        <path d="M70 60 a20 20 0 0 0 0 40 h10" className={ink} />
+        <path d="M40 200 a20 20 0 0 0 0 40" className={ink} />
+        {[118, 140, 162, 184].map((y, i) => (
+          <path key={y} d={`M100 ${y} q 30 -8 60 0 t ${i % 2 ? 40 : 55} 0`} className={i === 0 ? "text-ruby" : gold} />
+        ))}
+        <circle cx="205" cy="212" r="10" className="text-ruby" />
+      </g>
+    ),
+    lamp: (
+      <g fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M80 190 q80 40 160 0 q-20 -30 -80 -30 q-60 0 -80 30 z" className={ink} />
+        <path d="M240 190 q30 -10 40 -40" className={ink} />
+        <path d="M160 160 q-14 -30 0 -60 q14 30 0 60 z" className="text-ruby" />
+        <path d="M120 250 h80" className={gold} />
+        <path d="M160 222 v28" className={gold} />
+        {[0, 1, 2].map((i) => (
+          <circle key={i} cx="160" cy="120" r={40 + i * 22} className="text-gold/40" strokeWidth="1.5" />
+        ))}
+      </g>
+    ),
+  };
+  return (
+    <svg viewBox="0 0 320 280" className="mx-auto mt-4 w-full max-w-sm border border-gold/30 bg-parchment" aria-hidden>
+      {art[motif] ?? art.lamp}
     </svg>
   );
 }

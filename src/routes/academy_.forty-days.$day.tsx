@@ -1,6 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { FortyDayLesson } from "../components/academy/FortyDaysPages";
-import { fortyDays, fortyDaysMeta } from "../data/forty-days";
+import { fortyDaysMeta } from "../data/forty-days";
+import { fortyDays } from "../data/forty-days-days";
 import { academyHead } from "../i18n/academy-head";
 
 export const Route = createFileRoute("/academy_/forty-days/$day")({
