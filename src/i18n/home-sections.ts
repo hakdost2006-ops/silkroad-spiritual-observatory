@@ -37,6 +37,10 @@ export const homeSections = {
       "Giyohlar va salomatlik",
     ],
     traditionLink: "Tirik an’ana sahifasini ochish",
+    allOrders: (shown: number, total: number) => `Atlasdagi ${total} ta tariqatdan ${shown} tasi ko‘rsatilgan.`,
+    allOrdersLink: (total: number) => `Barcha ${total} tariqat`,
+    allSites: (total: number) => `Barcha ${total} muqaddas maskan`,
+    available: "mavjud",
   },
   ru: {
     description:
@@ -76,8 +80,22 @@ export const homeSections = {
       "Травы и здоровье",
     ],
     traditionLink: "Открыть страницу живой традиции",
+    allOrders: (shown: number, total: number) => `Показано ${shown} из ${total} тарикатов Атласа.`,
+    allOrdersLink: (total: number) => `Все тарикаты (${total})`,
+    allSites: (total: number) => `Все священные места (${total})`,
+    available: "доступно",
   },
 } as const;
+
+// Homepage names of the sacred sites (by slug), where they differ from the city label.
+export const homeSiteNames: Record<string, [string, string]> = {
+  "qasr-i-arifan": ["Qasri Orifon", "Каср-и Арифан"],
+  turkistan: ["Turkiston (Yasi)", "Туркестан (Ясы)"],
+  khiva: ["Xiva (Xorazm)", "Хива (Хорезм)"],
+  khuttalan: ["Xuttalon", "Хутталан"],
+  kashgar: ["Qashg‘ar", "Кашгар"],
+  fergana: ["Farg‘ona vodiysi", "Ферганская долина"],
+};
 
 export const homePlaces: Record<string, [string, string]> = {
   "Near Bukhara": ["Buxoro yaqinida", "Близ Бухары"],
@@ -90,6 +108,10 @@ export const homePlaces: Record<string, [string, string]> = {
   Khiva: ["Xiva", "Хива"],
   "Kulob region": ["Ko‘lob atrofi", "Район Куляба"],
   Balkh: ["Balx", "Балх"],
+  Kashgar: ["Qashg‘ar", "Кашгар"],
+  Fergana: ["Farg‘ona", "Фергана"],
+  "East Turkistan (Xinjiang)": ["Sharqiy Turkiston (Shinjon)", "Восточный Туркестан (Синьцзян)"],
+  "Uzbekistan / Kyrgyzstan": ["O‘zbekiston / Qirg‘iziston", "Узбекистан / Кыргызстан"],
   Afghanistan: ["Afg‘oniston", "Афганистан"],
   Uzbekistan: ["O‘zbekiston", "Узбекистан"],
   Kazakhstan: ["Qozog‘iston", "Казахстан"],

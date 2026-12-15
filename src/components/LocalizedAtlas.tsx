@@ -17,7 +17,8 @@ import {
 } from "../data/yasawiyya-journey";
 import { pageCopy } from "../i18n/copy";
 import { homeFeatured } from "../i18n/home-featured";
-import { homePlaces, homeSections } from "../i18n/home-sections";
+import { homePlaces, homeSections, homeSiteNames } from "../i18n/home-sections";
+import { AcademySpotlight } from "./academy/AcademySpotlight";
 import { aboutSupplement } from "../i18n/about";
 import { chrome, localeHref, type TranslatedLocale } from "../i18n/locale";
 import { masterImpacts, orderNames, orderSummaries, paired } from "../i18n/catalog";
@@ -150,6 +151,7 @@ export function LocalizedAtlas({ locale, path }: { locale: TranslatedLocale; pat
         <>
           <FeaturedHouses locale={locale} />
           <HomeSections locale={locale} />
+          <AcademySpotlight locale={locale} />
         </>
       )}
       {path === "/orders" && <Orders locale={locale} />}
@@ -295,16 +297,26 @@ function HomeSections({ locale }: { locale: TranslatedLocale }) {
           <div>
             {heading(copy.geography)}
             <ul className="my-6 grid grid-cols-2 gap-3">
-              {sites.slice(0, 10).map((site) => (
-                <li key={site.slug} className="border-b border-gold/20 pb-2">
-                  {paired(homePlaces[site.city], locale) || site.city}
-                  <span className="block text-sm text-stone">
-                    {paired(homePlaces[site.country], locale) || site.country}
-                  </span>
-                </li>
-              ))}
+              {sites.map((site) => {
+                const city = paired(homePlaces[site.city], locale) || site.city;
+                const name = paired(homeSiteNames[site.slug], locale) || city;
+                const country = paired(homePlaces[site.country], locale) || site.country;
+                return (
+                  <li key={site.slug} className="border-b border-gold/20 pb-2">
+                    <a href={localeHref(`/sites/${site.slug}`, locale)} className="hover:text-ruby">
+                      {name}
+                    </a>
+                    <span className="block text-sm text-stone">
+                      {name === city ? country : `${city}, ${country}`}
+                    </span>
+                  </li>
+                );
+              })}
             </ul>
-            {link("/map", copy.map)}
+            <div className="flex flex-wrap gap-x-6 gap-y-3">
+              {link("/sites", copy.allSites(sites.length))}
+              {link("/map", copy.map)}
+            </div>
           </div>
           <img
             src={mapImage}
@@ -341,7 +353,10 @@ function HomeSections({ locale }: { locale: TranslatedLocale }) {
                 key={format}
                 className="flex flex-wrap items-center justify-between gap-2 border-b border-ivory/20 pb-2"
               >
-                <span>{format}</span>
+                <span>
+                  {format}
+                  <span className="sr-only">: </span>
+                </span>
                 <span className="text-sm text-ivory/80">{copy.catalogueFormat}</span>
               </li>
             ))}
@@ -397,6 +412,14 @@ function FeaturedHouses({ locale }: { locale: TranslatedLocale }) {
             </article>
           );
         })}
+      </div>
+      <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-gold/25 pt-5">
+        <p className="text-sm text-stone">
+          {homeSections[locale].allOrders(featuredOrderSlugs.length, orders.length)}
+        </p>
+        <a className="underline" href={localeHref("/orders", locale)}>
+          {homeSections[locale].allOrdersLink(orders.length)}
+        </a>
       </div>
     </section>
   );
