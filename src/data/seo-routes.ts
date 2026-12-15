@@ -11,6 +11,7 @@ import { hojaLessons } from "./hoja-course";
 import { foundationLessons } from "./foundation-course";
 import { parsaLessons } from "./parsa-lessons";
 import { workWealthLessons } from "./work-and-wealth";
+import { halalEnterpriseLessons } from "./halal-enterprise";
 import { libraryWorks } from "./atlas-library";
 import { nasoyimSaints } from "./nasoyim-saints";
 
@@ -27,6 +28,7 @@ const staticEnglishPaths = [
   "/academy/forty-days/1",
   "/academy/women",
   "/academy/work-and-wealth",
+  "/academy/halal-enterprise",
   "/editions",
   "/golden-sufi-center",
   "/journal",
@@ -63,6 +65,7 @@ const dynamicEnglishPaths = [
   ),
   ...parsaLessons.map((lesson) => `/academy/parsa/${lesson.slug}`),
   ...workWealthLessons.map((lesson) => `/academy/work-and-wealth/${lesson.slug}`),
+  ...halalEnterpriseLessons.map((lesson) => `/academy/halal-enterprise/${lesson.slug}`),
   ...libraryWorks.map((work) => `/editions/${work.slug}`),
   ...nasoyimSaints.map((saint) => `/saints/${saint.slug}`),
 ];
