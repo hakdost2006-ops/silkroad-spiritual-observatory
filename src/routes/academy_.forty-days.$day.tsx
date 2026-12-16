@@ -19,5 +19,8 @@ export const Route = createFileRoute("/academy_/forty-days/$day")({
           `${fortyDaysMeta.title.en}, day ${loaderData.day.day}: ${loaderData.day.master.en}. ${loaderData.day.title.en}.`,
         )
       : {},
-  component: () => <FortyDayLesson day={Route.useLoaderData().day} locale="en" />,
+  component: function Lesson() {
+    const { day } = Route.useLoaderData();
+    return <FortyDayLesson key={day.day} day={day} locale="en" />;
+  },
 });

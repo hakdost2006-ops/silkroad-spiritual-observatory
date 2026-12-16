@@ -27,5 +27,6 @@ export const Route = createFileRoute("/$locale/academy_/forty-days/$day")({
 
 function LocalizedDay() {
   const { locale } = Route.useParams();
-  return <FortyDayLesson day={Route.useLoaderData().day} locale={locale as TranslatedLocale} />;
+  const { day } = Route.useLoaderData();
+  return <FortyDayLesson key={day.day} day={day} locale={locale as TranslatedLocale} />;
 }

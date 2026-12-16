@@ -159,6 +159,7 @@ export function FortyDayLesson({ day, locale }: { day: FortyDay; locale: Locale 
 
         <div
           ref={track}
+          data-scroll-restoration-id={`forty-days-${locale}-${day.day}`}
           className="mt-3 flex flex-1 snap-x snap-mandatory overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           aria-roledescription="carousel"
         >
