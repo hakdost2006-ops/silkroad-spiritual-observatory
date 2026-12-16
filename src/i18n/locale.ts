@@ -65,7 +65,7 @@ export const chrome = {
     footer:
       "A living archive of Central Asian Sufi orders, masters, sacred geography, manuscripts, and contemporary practice, gathered with scholarly care and reverence.",
     copyright: "an educational and cultural archive",
-    notice: "AI-assisted translation; editorial language review pending.",
+    notice: "Translated from the English; editorial language review pending.",
     english: "English source",
     fallback: "This page is currently available in English.",
     nav: [
@@ -94,7 +94,7 @@ export const chrome = {
     footer:
       "Markaziy Osiyo tariqatlari, ustozlari, muqaddas maskanlari, qo‘lyozmalari va bugungi an’analariga bag‘ishlangan, ilmiy e’tibor va ehtirom bilan tuzilgan tirik arxiv.",
     copyright: "ta’limiy va madaniy arxiv",
-    notice: "Sun’iy intellekt yordamidagi tarjima; adabiy tahrir va til tekshiruvi kutilmoqda.",
+    notice: "Inglizchadan tarjima; adabiy tahrir va til tekshiruvi kutilmoqda.",
     english: "Inglizcha asl matn",
     fallback: "Bu sahifa hozircha ingliz tilida mavjud.",
     nav: [
@@ -123,7 +123,7 @@ export const chrome = {
     footer:
       "Живой архив суфийских орденов, наставников, священной географии, рукописей и современных традиций Центральной Азии, составленный с научным вниманием и уважением.",
     copyright: "образовательный и культурный архив",
-    notice: "Перевод с помощью ИИ; редакционная языковая проверка ещё предстоит.",
+    notice: "Перевод с английского; редакционная языковая проверка ещё предстоит.",
     english: "Английский оригинал",
     fallback: "Эта страница пока доступна на английском языке.",
     nav: [

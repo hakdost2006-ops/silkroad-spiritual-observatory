@@ -52,7 +52,7 @@ export const orientation = [
   },
   {
     title: "How to read a source",
-    text: "Manuscript, edition, translation and commentary; the Atlas evidence labels; what an AI-assisted research translation is.",
+    text: "Manuscript, edition, translation and commentary; the Atlas evidence labels; what a research translation is.",
   },
   {
     title: "The courtesy of study",

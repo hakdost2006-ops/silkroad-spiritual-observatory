@@ -1,6 +1,6 @@
 import type { ParsaText } from "./types";
 
-// Parsa course, Module 2 lessons 1–2, Russian. AI-assisted; editorial review pending.
+// Parsa course, Module 2 lessons 1–2, Russian. editorial review pending.
 export const ruParsa3: Record<string, ParsaText> = {
   "nothing-inward-against-the-law": {
     title: "Ничего внутреннего против Закона",

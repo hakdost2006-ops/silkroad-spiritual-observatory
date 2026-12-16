@@ -43,7 +43,7 @@ function JournalArticlePage() {
           </h1>
           <p className="mt-5 text-xl leading-relaxed text-stone">{article.dek}</p>
           <p className="mt-6 text-xs text-stone/80">
-            Sufi Atlas editors · AI-assisted research article, checked against the sources listed below
+            Sufi Atlas editors · research article, checked against the sources listed below
           </p>
         </div>
       </header>

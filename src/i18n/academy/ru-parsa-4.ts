@@ -1,6 +1,6 @@
 import type { ParsaText } from "./types";
 
-// Parsa course, Module 2 lessons 3–4, Russian. AI-assisted; editorial review pending.
+// Parsa course, Module 2 lessons 3–4, Russian. editorial review pending.
 export const ruParsa4: Record<string, ParsaText> = {
   "seven-duties-first-four": {
     title: "Семь обязанностей читателя, I",

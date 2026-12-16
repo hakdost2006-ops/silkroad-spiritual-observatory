@@ -1,6 +1,6 @@
 import type { ParsaText } from "./types";
 
-// Parsa course, Module 2 lessons 1–2, Uzbek. AI-assisted; editorial review pending.
+// Parsa course, Module 2 lessons 1–2, Uzbek. editorial review pending.
 export const uzParsa3: Record<string, ParsaText> = {
   "nothing-inward-against-the-law": {
     title: "Shariatga zid botin yo‘q",

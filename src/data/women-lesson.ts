@@ -95,7 +95,7 @@ Read together, the women of this lesson share a few things. They **sought knowle
 
 **Sources.** The Qur'an; al-Bukhārī, *al-Ṣaḥīḥ*; Ibn Saʿd, *al-Ṭabaqāt al-kubrā*, vol. 8; ʿAṭṭār, *Tadhkirat al-awliyāʾ*; Jāmī, *Nafaḥāt al-uns*; Navoi, *Nasāʾim al-maḥabba*; Ḥāfiẓ Baṣīr, *Maẓhar al-ʿajāʾib*. Studies used for ideas, in our own words: Kabbani and Bakhtiar, *Encyclopedia of Muhammad's Women Companions* (1998); Cornell, *Early Sufi Women* (1999); Shanazarova, *Female Religiosity in Central Asia* (2024); Sultanova, *From Shamanism to Sufism* (2011); Schimmel, *My Soul Is a Woman* (1997).
 
-**Status.** Draft lesson, December 2026, published for the editor's review. Prepared by Munir Samarkandi and the Navoi Society, with AI assistance (CC BY-NC 4.0).
+**Status.** Draft lesson, December 2026, published for the editor's review. Prepared by Munir Samarkandi and the Navoi Society (CC BY-NC 4.0).
 `;
 
 export const womenLessonChecks: CheckQuestion[] = [

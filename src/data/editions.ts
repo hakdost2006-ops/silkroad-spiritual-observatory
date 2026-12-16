@@ -41,7 +41,7 @@ export const atlasEditions: AtlasEdition[] = [
     language: "Arabic",
     source: "Dār al-Manāhil edition (2024)",
     extent: "Complete, in 34 chapters",
-    status: "AI-assisted research translation, editor-revised",
+    status: "Research translation, editor-revised",
     use: "Anchor of the Science of Letters",
     href: "/journal/ibn-turka-1427",
   },

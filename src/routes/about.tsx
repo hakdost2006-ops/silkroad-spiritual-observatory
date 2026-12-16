@@ -9,12 +9,12 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Who publishes Sufi Atlas, who edits it, how its translations are made with AI assistance, and how to send a correction.",
+          "Who publishes Sufi Atlas, who edits it, how its translations are made, questions and answers, and how to send a correction.",
       },
       { property: "og:title", content: "About Sufi Atlas" },
       {
         property: "og:description",
-        content: "Publisher, editors, method, use of AI, and corrections.",
+        content: "Publisher, editors, method, questions and answers, and corrections.",
       },
     ],
   }),
@@ -23,8 +23,8 @@ export const Route = createFileRoute("/about")({
 
 const statuses = [
   [
-    "AI-assisted research translation",
-    "Drafted with AI from a named source edition, checked by the editor for sense and consistency. Readable and useful, but not yet independently reviewed.",
+    "Research translation",
+    "Made from a named source edition and checked by the editor for sense and consistency. Readable and useful, but not yet independently reviewed.",
   ],
   [
     "Independently reviewed",
@@ -35,6 +35,50 @@ const statuses = [
     "A scholar of the source language has reviewed the text. Few Atlas texts have reached this stage yet; we will say so on every page that has.",
   ],
 ] as const;
+
+const questions: { q: string; a: string[] }[] = [
+  {
+    q: "Who makes Sufi Atlas?",
+    a: [
+      "The Atlas is edited by Munir Samarkandi with the Navoi Society. The editor is responsible for every page, translation and course, and for what is published.",
+    ],
+  },
+  {
+    q: "Do you use AI?",
+    a: [
+      "Yes, as a working tool. The design and development of the site are done with the help of AI, and AI is used in research: to search and compare source editions, read difficult pages, organise notes and prepare working drafts.",
+      "The judgement stays human. Every translation is made from a named Persian, Arabic or Chagatai edition and checked by the editor against it, and every page says how far its review has gone. AI is never used to invent sources, quotations, dates or images of historical people.",
+    ],
+  },
+  {
+    q: "How are the translations made?",
+    a: [
+      "From the original text in a named printed edition or manuscript, never from another modern translation. Page numbers are given so that anyone with the original can check the reading. Where a word cannot be read securely, the text says so rather than guessing.",
+    ],
+  },
+  {
+    q: "Are the translations final?",
+    a: [
+      "Not yet. Each text carries one of three review stages: research translation, independently reviewed, or specialist reviewed. Few texts have reached the last stage, and the page says so when one has.",
+    ],
+  },
+  {
+    q: "Can I use the translations?",
+    a: [
+      "Yes, for non-commercial use with credit, under the Creative Commons BY-NC 4.0 licence. Books still in copyright are never hosted here; they are linked to their publishers.",
+    ],
+  },
+  {
+    q: "Do the courses teach spiritual practice?",
+    a: [
+      "They describe practices as the sources describe them and offer only gentle reflections. Practice itself, and anything like breath retention or retreat, is learned from a living teacher.",
+    ],
+  },
+  {
+    q: "I found an error. What should I do?",
+    a: ["Write to the editors with the page, what should change and a source we can check. We correct openly and reply to every correction that comes with a source."],
+  },
+];
 
 const evidence = [
   ["Historical record", "Supported by contemporary documents, inscriptions or securely dated sources."],
@@ -86,18 +130,30 @@ function About() {
         </p>
       </section>
 
-      <section id="ai" className="scroll-mt-28 bg-parchment py-16">
+      <section id="qa" className="scroll-mt-28 bg-parchment py-16">
+        <span id="ai" className="block scroll-mt-28" aria-hidden />
         <div className="mx-auto max-w-3xl px-5 lg:px-8">
-          <div className="text-[11px] uppercase tracking-[0.28em] text-gold">How AI is used</div>
-          <h2 className="mt-3 font-serif text-4xl text-lapis-deep">Openly, and with a label</h2>
-          <p className="mt-5 leading-relaxed text-stone">
-            The Atlas has no budget yet for a team of specialist translators in Persian, Arabic and
-            Chagatai. To make these texts available at all, most translations, lessons and articles
-            are drafted with AI from a named source edition and then checked and corrected by the
-            editor. We say this on every page where it applies. Every translation carries the credit
-            line “{siteConfig.creditLine}” and one of the review statuses below.
-          </p>
-          <ol className="mt-8 space-y-4">
+          <div className="text-[11px] uppercase tracking-[0.28em] text-gold">Questions and answers</div>
+          <h2 className="mt-3 font-serif text-4xl text-lapis-deep">What readers ask us</h2>
+          <div className="mt-8 divide-y divide-gold/25 border-y border-gold/25">
+            {questions.map(({ q, a }, index) => (
+              <details key={q} className="group py-4" open={index < 2}>
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-serif text-xl text-lapis-deep">
+                  {q}
+                  <span className="text-gold transition-transform group-open:rotate-45" aria-hidden>
+                    +
+                  </span>
+                </summary>
+                {a.map((p) => (
+                  <p key={p.slice(0, 24)} className="mt-3 leading-relaxed text-stone">
+                    {p}
+                  </p>
+                ))}
+              </details>
+            ))}
+          </div>
+          <h3 className="mt-12 font-serif text-2xl text-lapis-deep">The three review stages</h3>
+          <ol className="mt-5 space-y-4">
             {statuses.map(([title, body], index) => (
               <li key={title} className="grid grid-cols-[auto_1fr] gap-4 border border-gold/25 bg-card p-5">
                 <span className="font-serif text-3xl text-gold">{index + 1}</span>
@@ -109,9 +165,8 @@ function About() {
             ))}
           </ol>
           <p className="mt-6 text-sm leading-relaxed text-stone">
-            AI is never used to invent sources, quotations, dates or images of historical people.
-            Where a reading is uncertain, the page says so. Scholars who can review a chapter are
-            warmly invited to write to us.
+            Every translation carries the credit line “{siteConfig.creditLine}”. Scholars who can
+            review a chapter are warmly invited to write to us.
           </p>
         </div>
       </section>

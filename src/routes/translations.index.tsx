@@ -65,8 +65,8 @@ function TranslationLibraryPage() {
           ))}
         </div>
         <p className="mt-6 max-w-3xl text-xs leading-relaxed text-stone/80">
-          All are AI-assisted research translations by Munir Samarkandi and the Navoi Society,
-          checked by the editor. See <a href="/about#ai" className="underline decoration-gold/50">how AI is used</a>.
+          All are research translations by Munir Samarkandi and the Navoi Society, checked by the
+          editor. See <a href="/about#qa" className="underline decoration-gold/50">questions and answers</a>.
         </p>
       </section>
 

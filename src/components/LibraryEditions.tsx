@@ -54,7 +54,7 @@ export function LibraryIndex({ locale }: { locale: Locale }) {
           ))}
         </div>
         <p className="mt-8 max-w-3xl text-xs leading-relaxed text-stone/80">
-          <a href="/about#ai" className="underline decoration-gold/50">
+          <a href="/about#qa" className="underline decoration-gold/50">
             {ui.credit}
           </a>
         </p>

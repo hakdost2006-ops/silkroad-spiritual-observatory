@@ -35,7 +35,7 @@ export const workWealthAbout = `
 
 **Status.** Draft for the editor's review, December 2026. No lesson goes live before the editor marks it reviewed. Uzbek and Russian versions, and the lesson pages on the Atlas site, will follow that review.
 
-**Credit and licence.** Munir Samarkandi and the Navoi Society, with AI assistance. Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0).
+**Credit and licence.** Munir Samarkandi and the Navoi Society. Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0).
 `;
 
 export type WorkWealthLesson = { number: number; slug: string; title: string; question: string; body: string };

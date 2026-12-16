@@ -1,6 +1,6 @@
 import type { LessonText } from "./types";
 
-// Orientation course, Uzbek (Latin script). AI-assisted; editorial language review pending.
+// Orientation course, Uzbek (Latin script). editorial language review pending.
 export const uzOrientation: Record<string, LessonText> = {
   "orientation/what-sufism-is": {
     title: "Tasavvuf nima va nima emas",
@@ -212,9 +212,9 @@ export const uzOrientation: Record<string, LessonText> = {
         ],
       },
       {
-        heading: "Sun’iy intellekt yordamidagi ilmiy tarjima nima",
+        heading: "Ilmiy tarjima nima",
         paragraphs: [
-          "Atlas tarjimalari nomi ko‘rsatilgan manba nashridan sun’iy intellekt yordamida qoralama qilinadi va muharrir tomonidan ma’no va izchillik jihatidan tekshiriladi. Ular o‘qishli va foydali, ammo aksariyati hali manba tili mutaxassisi tomonidan mustaqil ko‘rib chiqilmagan. Har bir sahifa qaysi bosqichga yetganini ko‘rsatadi: sun’iy intellekt yordamidagi ilmiy tarjima, mustaqil ko‘rilgan yoki mutaxassis ko‘rgan.",
+          "Atlas tarjimalari nomi ko‘rsatilgan manba nashridan qilinadi va muharrir tomonidan ma’no va izchillik jihatidan tekshiriladi. Ular o‘qishli va foydali, ammo aksariyati hali manba tili mutaxassisi tomonidan mustaqil ko‘rib chiqilmagan. Har bir sahifa qaysi bosqichga yetganini ko‘rsatadi: ilmiy tarjima, mustaqil ko‘rilgan yoki mutaxassis ko‘rgan.",
           "Tarjimonlar biror so‘z yoki sarlavhani ishonchli o‘qiy olmagan joyda matn taxmin qilish o‘rniga buni belgilangan ochiq savol bilan aytadi. Bu belgilarni Porso kursida uchratasiz. Ularni davom etayotgan ishning halol belgilari deb qabul qiling.",
         ],
       },
@@ -263,14 +263,14 @@ export const uzOrientation: Record<string, LessonText> = {
         explanation: "791 − 24 + 622 = 1389. Bahouddin Naqshband hijriy 791, milodiy 1389-yilda vafot etgan.",
       },
       {
-        prompt: "Bu saytda «sun’iy intellekt yordamidagi ilmiy tarjima» nimani anglatadi?",
+        prompt: "Bu saytda «ilmiy tarjima» nimani anglatadi?",
         options: [
-          "Inson tekshiruvisiz sun’iy intellekt qilgan tarjima",
-          "Nomi ko‘rsatilgan nashrdan sun’iy intellekt yordamida tayyorlangan, muharrir tekshirgan, ammo hali mustaqil ko‘rib chiqilmagan qoralama",
+          "Hech kim tekshirmagan tarjima",
+          "Nomi ko‘rsatilgan nashrdan qilingan, muharrir tekshirgan, ammo hali mustaqil ko‘rib chiqilmagan tarjima",
           "Mutaxassis olim ko‘rib chiqqan tarjima",
           "Tarjima emas, qisqacha bayon",
         ],
-        explanation: "U nomi ko‘rsatilgan nashrdan sun’iy intellekt yordamida qoralama qilinadi va muharrir tekshiradi, ammo hali mustaqil ko‘rib chiqilmagan.",
+        explanation: "U nomi ko‘rsatilgan nashrdan qilinadi va muharrir tekshiradi, ammo hali mustaqil ko‘rib chiqilmagan.",
       },
       {
         prompt: "Nega darsda sahifa va bo‘lak raqamlari beriladi?",
@@ -284,7 +284,7 @@ export const uzOrientation: Record<string, LessonText> = {
       },
     ],
     further: [
-      { label: "Atlas haqida: usul va sun’iy intellekt", to: "/about" },
+      { label: "Atlas haqida: usul, savol-javoblar", to: "/about" },
       { label: "Tarjimalar", to: "/translations" },
     ],
   },

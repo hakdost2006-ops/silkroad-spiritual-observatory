@@ -1,6 +1,6 @@
 import type { ParsaText } from "./types";
 
-// Parsa course, Module 1 lessons 3–4, Russian. AI-assisted; editorial review pending.
+// Parsa course, Module 1 lessons 3–4, Russian. editorial review pending.
 export const ruParsa2: Record<string, ParsaText> = {
   "three-ways-of-knowing": {
     title: "Три пути знания и немеющий язык",

@@ -1,6 +1,6 @@
 import type { LessonText } from "./types";
 
-// What Sufism Is: The Central Asian Way, Part I, Russian. AI-assisted; editorial language review pending.
+// What Sufism Is: The Central Asian Way, Part I, Russian. editorial language review pending.
 const RUTBAT =
   "Ходжа Юсуф Хамадани, «Рутбат ал-хайат» (Ступень жизни), изд. М. А. Рияхи (Тегеран, 1983); исследовательский перевод Sufi Atlas, черновик (2026), с персидского.";
 const TESTAMENT =

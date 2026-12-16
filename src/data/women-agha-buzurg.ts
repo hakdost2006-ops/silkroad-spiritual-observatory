@@ -77,5 +77,5 @@ The women of Central Asian Sufism usually reach us as mothers, wives and patrons
 
 **Studies.** Aziza Shanazarova, "Locating the Non-Aḥrārī Silsila of the Naqshbandīya in Central Asia", *International Journal of Islam in Asia* 1 (2021): 1–51; Aziza Shanazarova, *A Female Saint in Muslim Polemics: Āghā-yi Buzurg and Her Legacy in Early Modern Central Asia* (PhD diss., Indiana University, 2019); Gulnara Aminova, *Removing the Veil of Taqiyya: Dimensions of the Biography of Agha-e Buzurg* (PhD diss., Harvard, 2009); Devin DeWeese, "Walī: in Central Asia", *Encyclopaedia of Islam*, 2nd ed.
 
-**Status.** Draft, December 2026. Prepared by Munir Samarkandi and the Navoi Society, with AI assistance (CC BY-NC 4.0); published for the editor's review.
+**Status.** Draft, December 2026. Prepared by Munir Samarkandi and the Navoi Society (CC BY-NC 4.0); published for the editor's review.
 `;

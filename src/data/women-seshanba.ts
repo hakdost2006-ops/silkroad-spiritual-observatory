@@ -157,5 +157,5 @@ For women in Uzbekistan and Tajikistan today the Tuesday gathering does what few
 
 **The book.** Munir Samarkandi, a book in progress on Bibi Seshanba, Mushkul Kusho and women's Sufism in Central Asia.
 
-**Status.** Draft, December 2026. Prepared by Munir Samarkandi and the Navoi Society, with AI assistance (CC BY-NC 4.0); published for the editor's review on the live site. Readings of the booklet marked uncertain in the transcription are not quoted. Quotations from Munir Samarkandi's book in progress, and the passages of this page drawn from it, are © Munir Samarkandi, all rights reserved; they are published with the author's permission and are not covered by the CC BY-NC licence.
+**Status.** Draft, December 2026. Prepared by Munir Samarkandi and the Navoi Society (CC BY-NC 4.0); published for the editor's review on the live site. Readings of the booklet marked uncertain in the transcription are not quoted. Quotations from Munir Samarkandi's book in progress, and the passages of this page drawn from it, are © Munir Samarkandi, all rights reserved; they are published with the author's permission and are not covered by the CC BY-NC licence.
 `;

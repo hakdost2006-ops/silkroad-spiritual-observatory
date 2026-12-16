@@ -29,7 +29,7 @@ export const halalEnterpriseAbout = `
 
 **Lesson pattern.** *The case* (an Afandi tale or a real-life Uzbek situation), *The rule* (the Ḥanafī text), *In plain words*, *In Uzbekistan today*, *Worksheet*, *Ask a scholar*, *Check*, and *Sources*.
 
-**Credit.** Munir Samarkandi and the Navoi Society, with AI assistance. Licence CC BY-NC 4.0. Status: draft for editor review, December 2026.
+**Credit.** Munir Samarkandi and the Navoi Society. Licence CC BY-NC 4.0. Status: draft for editor review, December 2026.
 `;
 
 export const halalEnterpriseLessons: CourseLesson[] = [

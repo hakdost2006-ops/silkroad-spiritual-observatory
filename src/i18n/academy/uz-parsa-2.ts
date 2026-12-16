@@ -1,6 +1,6 @@
 import type { ParsaText } from "./types";
 
-// Parsa course, Module 1 lessons 3–4, Uzbek. AI-assisted; editorial review pending.
+// Parsa course, Module 1 lessons 3–4, Uzbek. editorial review pending.
 export const uzParsa2: Record<string, ParsaText> = {
   "three-ways-of-knowing": {
     title: "Bilishning uch yo‘li va tutilgan til",

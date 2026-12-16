@@ -299,9 +299,9 @@ export const lessons: Lesson[] = [
         ],
       },
       {
-        heading: "What an AI-assisted research translation is",
+        heading: "What a research translation is",
         paragraphs: [
-          "The Atlas translations were drafted with AI from a named source edition and checked by the editor for sense and consistency. They are readable and useful, but most have not yet been independently reviewed by a specialist in the source language. Every page says which stage it has reached: AI-assisted research translation, independently reviewed, or specialist reviewed.",
+          "The Atlas translations are made from a named source edition and checked by the editor for sense and consistency. They are readable and useful, but most have not yet been independently reviewed by a specialist in the source language. Every page says which stage it has reached: research translation, independently reviewed, or specialist reviewed.",
           "Where the translators could not read a word or heading securely, the text says so with a marked open question rather than guessing. You will meet these marks in the Parsa course. Treat them as honest signs of work in progress.",
         ],
       },
@@ -352,16 +352,16 @@ export const lessons: Lesson[] = [
         explanation: "791 − 24 + 622 = 1389. Baha al-Din Naqshband died in 791 AH, 1389 CE.",
       },
       {
-        prompt: "What does “AI-assisted research translation” mean on this site?",
+        prompt: "What does “research translation” mean on this site?",
         options: [
-          "A translation made by AI with no human checking",
-          "A draft made with AI from a named edition and checked by the editor, not yet independently reviewed",
+          "A translation that no one has checked",
+          "A translation made from a named edition and checked by the editor, not yet independently reviewed",
           "A translation reviewed by a specialist scholar",
           "A summary rather than a translation",
         ],
         answer: 1,
         explanation:
-          "It is drafted with AI from a named source edition and checked by the editor, but not yet independently reviewed.",
+          "It is made from a named source edition and checked by the editor, but not yet independently reviewed.",
       },
       {
         prompt: "Why does a lesson give page and unit numbers?",
@@ -376,7 +376,7 @@ export const lessons: Lesson[] = [
       },
     ],
     further: [
-      { label: "About the Atlas: method and AI", to: "/about" },
+      { label: "About the Atlas: method, questions and answers", to: "/about" },
       { label: "Translations", to: "/translations" },
     ],
   },

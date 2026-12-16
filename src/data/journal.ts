@@ -73,7 +73,7 @@ export const journalArticles: JournalArticle[] = [
         paragraphs: [
           "The Sufi Atlas is a map, a library and a school. The map places the masters and their shrines. The Masters and Orders pages tell their stories with the evidence for each claim marked. The Atlas Library now holds nine works in English translation, most for the first time, from Hamadani's Rank of Life and Ghijduvani's Testament to the Rashahat and Navoi's Breezes of Love. Each has a catalogue entry and a sample, and the full texts are shared with students and researchers while they are being reviewed.",
           "Turaniya, the Atlas's academy, teaches these texts in English, Uzbek and Russian, and it gives the practices that the tradition has always given openly: a daily vird and the foundations of breath. What belongs to a living teacher stays with a living teacher.",
-          "We are honest about method. Most of the translations are drafted with AI from named source editions and then checked by the editor, because there is not yet a budget for a team of specialists. Every page says how far its review has gone. We would rather open these texts carefully now than leave them closed for another generation.",
+          "We are honest about method. The translations are made from named source editions and checked by the editor, and every page says how far its review has gone. We would rather open these texts carefully now than leave them closed for another generation.",
         ],
       },
       {
@@ -126,7 +126,7 @@ export const journalArticles: JournalArticle[] = [
         heading: "Why begin here",
         paragraphs: [
           "Turaniya, the Sufi Atlas Academy, opens with this book for three reasons. It is Central Asian: written by a Bukharan at the heart of the Khwajagan and Naqshbandi world. It is a library in one volume: a learner who reads it meets most of the classical authorities of Sufism in the words Central Asian Sufis themselves chose to keep. And it begins with how to read, which is where any serious study should begin.",
-          "The Atlas's English translation now covers the whole printed text, 528 pages. It is an AI-assisted research translation. The first 116 pages have passed a stronger review; the rest is a draft still being checked. The first course module, built on pages 2 to 8, is in editorial review and will open on the Academy page when it passes.",
+          "The Atlas's English translation now covers the whole printed text, 528 pages. It is a research translation. The first 116 pages have passed a stronger review; the rest is a draft still being checked. The first course module, built on pages 2 to 8, is in editorial review and will open on the Academy page when it passes.",
         ],
       },
     ],

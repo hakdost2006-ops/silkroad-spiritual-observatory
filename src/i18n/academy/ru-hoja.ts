@@ -1,6 +1,6 @@
 import type { LessonText } from "./types";
 
-// The Hoja's Mirror, Russian. AI-assisted; editorial language review pending.
+// The Hoja's Mirror, Russian. editorial language review pending.
 const borrow = (tale: number) =>
   `Джордж Борроу, пер., «The Turkish Jester; or, The Pleasantries of Cogia Nasr Eddin Efendi» (Ипсвич, 1884). Общественное достояние. История ${tale}; с английского на русский перевёл Суфийский атлас.`;
 

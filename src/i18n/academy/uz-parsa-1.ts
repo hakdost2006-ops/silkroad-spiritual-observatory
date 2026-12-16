@@ -1,7 +1,7 @@
 import type { ParsaText } from "./types";
 
 // Parsa course, Module 1 lessons 1–2, Uzbek. Quotations rendered from the Sufi Atlas English
-// research translation; references in square brackets are unchanged. AI-assisted; review pending.
+// research translation; references in square brackets are unchanged. review pending.
 export const uzParsa1: Record<string, ParsaText> = {
   "who-is-speaking": {
     title: "Kim gapiryapti va kim haqida",

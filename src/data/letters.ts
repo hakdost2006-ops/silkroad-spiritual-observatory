@@ -72,7 +72,7 @@ export const lettersOverview = {
   intro:
     "For more than a thousand years, scholars in the Islamic world asked what the letters of the Arabic alphabet are: sounds, written shapes, numbers, or something more. This section introduces that inquiry as history and as a field of learning. It teaches the foundations openly. The operative side of the tradition is described, not taught.",
   editionNote:
-    "These pages draw on the Atlas's own translations of Ibn Turka's Book of Inquiries and of works attributed to al-Būnī, and on modern scholarship, chiefly Matthew Melvin-Koushki. The translations are AI-assisted research drafts under editorial review.",
+    "These pages draw on the Atlas's own translations of Ibn Turka's Book of Inquiries and of works attributed to al-Būnī, and on modern scholarship, chiefly Matthew Melvin-Koushki. The translations are research drafts under editorial review.",
 };
 
 export const heldBack = {

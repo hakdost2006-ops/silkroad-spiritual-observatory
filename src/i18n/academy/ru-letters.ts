@@ -1,6 +1,6 @@
 import type { LessonText } from "./types";
 
-// Door C, the Arabic letters, Russian. AI-assisted; editorial language review pending.
+// Door C, the Arabic letters, Russian. editorial language review pending.
 export const ruLetters: Record<string, LessonText> = {
   "letters/letters-and-their-sounds": {
     title: "Буквы и их звуки",

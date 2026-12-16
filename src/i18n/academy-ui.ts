@@ -82,7 +82,7 @@ export const academyUi = {
       "Behind the school is a living practice, not only an archive. Students who complete the Studies level may ask to continue in personal study with the editor, who was formed in the Naqshbandi and Yassavi traditions of Central Asia. This is offered privately, at the teacher's discretion, and is not a pledge to any order.",
       "The school gives its own daily vird in full, with its counted dhikr, as an optional practice for anyone who wants to deepen their devotion before meeting the Sheikh. Beyond the vird and the Qurʾanic and prophetic recitations in the lessons, practices of other orders are described as the sources describe them; the foundations of breath are taught openly in the Nafas class, while breath holds, retreat and healing belong to study with a teacher.",
       "It gives no medical, psychological or religious rulings.",
-      "Course materials are AI-assisted and reviewed by the editors before they open. Each lesson shows its review status and the pages it draws on.",
+      "Course materials are reviewed by the editors before they open. Each lesson shows its review status and the pages it draws on.",
     ],
     accountsNote:
       "Learner accounts, progress tracking and Advanced School enrolment are in development. This page collects no personal or payment information.",
@@ -104,7 +104,7 @@ export const academyUi = {
     allModules: "All modules of the course",
     parsaArticle: "Journal: Muhammad Parsa and The Decisive Discourse",
     parsaNote:
-      "Quotations are from the Sufi Atlas AI-assisted research translation of the Bukhara lithograph. References in square brackets give the printed page and the unit number, so every passage can be checked against the source.",
+      "Quotations are from the Sufi Atlas research translation of the Bukhara lithograph. References in square brackets give the printed page and the unit number, so every passage can be checked against the source.",
     printedPagesLong: (p: string) => `Printed pages ${p}.`,
     englishOnly: "",
     // quiz
@@ -193,7 +193,7 @@ export const academyUi = {
       "Maktab ortida faqat arxiv emas, tirik amaliyot turadi. Tahsil bosqichini yakunlagan o‘quvchilar Markaziy Osiyoning naqshbandiy va yassaviy an’analarida tarbiya topgan muharrir bilan shaxsiy tahsilni davom ettirishni so‘rashlari mumkin. Bu xususiy tarzda, ustozning ixtiyori bilan taklif qilinadi va biror tariqatga bay’at hisoblanmaydi.",
       "Maktab o‘zining kundalik virdini sanoqli zikri bilan birga to‘liq beradi — Shayx bilan uchrashishdan oldin ibodatini chuqurlashtirmoqchi bo‘lgan har kim uchun ixtiyoriy amal sifatida. Vird va darslardagi Qur’on va Payg‘ambar tilovatlaridan tashqari, boshqa tariqatlarning amallari manbalar qanday tasvirlasa, shunday bayon qilinadi; nafas asoslari «Nafas» darsida ochiq o‘rgatiladi, nafasni ushlab turish, xilvat va shifo esa ustoz huzuridagi tahsilga tegishli.",
       "U tibbiy, psixologik yoki diniy hukm chiqarmaydi.",
-      "Kurs materiallari sun’iy intellekt yordamida tayyorlanadi va ochilishidan oldin muharrirlar tomonidan ko‘rib chiqiladi. Har bir darsda uning ko‘rik holati va tayangan sahifalari ko‘rsatiladi.",
+      "Kurs materiallari ochilishidan oldin muharrirlar tomonidan ko‘rib chiqiladi. Har bir darsda uning ko‘rik holati va tayangan sahifalari ko‘rsatiladi.",
     ],
     accountsNote:
       "O‘quvchi hisoblari, natijalarni kuzatish va Oliy maktabga yozilish ishlab chiqilmoqda. Bu sahifa hech qanday shaxsiy yoki to‘lov ma’lumotlarini to‘plamaydi.",
@@ -214,7 +214,7 @@ export const academyUi = {
     allModules: "Kursning barcha modullari",
     parsaArticle: "Jurnal: Muhammad Porso va «Fasl ul-xitob» (inglizcha)",
     parsaNote:
-      "Iqtiboslar Buxoro toshbosma nashrining Sufi Atlas tomonidan sun’iy intellekt yordamida qilingan inglizcha ilmiy tarjimasidan o‘zbekchaga o‘girilgan. Kvadrat qavslardagi havolalar bosma sahifa va bo‘lak raqamini ko‘rsatadi, shunda har bir parchani manba bilan solishtirish mumkin.",
+      "Iqtiboslar Buxoro toshbosma nashrining Sufi Atlas tomonidan qilingan inglizcha ilmiy tarjimasidan o‘zbekchaga o‘girilgan. Kvadrat qavslardagi havolalar bosma sahifa va bo‘lak raqamini ko‘rsatadi, shunda har bir parchani manba bilan solishtirish mumkin.",
     printedPagesLong: (p: string) => `Bosma sahifalar: ${p}.`,
     englishOnly: "Bu dars hozircha faqat ingliz tilida. Tarjimasi tayyorlanmoqda.",
     notQuite: "Unchalik emas. Yuqoridagi matnni yana bir bor o‘qib, boshqa javobni tanlang.",
@@ -302,7 +302,7 @@ export const academyUi = {
       "За школой стоит живая практика, а не только архив. Ученики, завершившие ступень углублённого изучения, могут попросить продолжить личные занятия с редактором, получившим воспитание в накшбандийской и ясавийской традициях Центральной Азии. Это предлагается частным образом, по усмотрению учителя, и не является присягой какому-либо ордену.",
       "Школа даёт свой ежедневный вирд полностью, вместе с зикром со счётом, как необязательную практику для каждого, кто хочет углубить поклонение до встречи с Шейхом. Помимо вирда и чтений из Корана и мольб Пророка в уроках, практики других орденов описываются так, как их описывают источники; основы дыхания открыто даются в занятии «Нафас», а задержки дыхания, уединение и целительство относятся к занятиям с учителем.",
       "Школа не выносит медицинских, психологических или религиозных суждений.",
-      "Материалы курсов готовятся с помощью ИИ и проверяются редакторами перед открытием. В каждом уроке указаны статус проверки и страницы, на которые он опирается.",
+      "Материалы курсов проверяются редакторами перед открытием. В каждом уроке указаны статус проверки и страницы, на которые он опирается.",
     ],
     accountsNote:
       "Учётные записи учеников, отслеживание прогресса и запись в Высшую школу находятся в разработке. Эта страница не собирает никаких личных или платёжных данных.",
@@ -323,7 +323,7 @@ export const academyUi = {
     allModules: "Все модули курса",
     parsaArticle: "Журнал: Мухаммад Парса и «Решающее слово» (на английском)",
     parsaNote:
-      "Цитаты переведены на русский с английского исследовательского перевода бухарской литографии, выполненного Суфийским атласом с помощью ИИ. Ссылки в квадратных скобках указывают печатную страницу и номер фрагмента, чтобы каждый отрывок можно было сверить с источником.",
+      "Цитаты переведены на русский с английского исследовательского перевода бухарской литографии, выполненного Суфийским атласом. Ссылки в квадратных скобках указывают печатную страницу и номер фрагмента, чтобы каждый отрывок можно было сверить с источником.",
     printedPagesLong: (p: string) => `Печатные страницы ${p}.`,
     englishOnly: "Этот урок пока доступен только на английском. Перевод готовится.",
     notQuite: "Не совсем. Перечитайте текст выше и выберите другой ответ.",

@@ -1,6 +1,6 @@
 import type { LessonText } from "./types";
 
-// What Sufism Is: The Central Asian Way, Part I, Uzbek (Latin script). AI-assisted; editorial language review pending.
+// What Sufism Is: The Central Asian Way, Part I, Uzbek (Latin script). editorial language review pending.
 const RUTBAT =
   "Xoja Yusuf Hamadoniy, «Rutbat ul-hayot» (Hayot martabasi), M. A. Riyohiy nashri (Tehron, 1983); Sufi Atlas tadqiqot tarjimasi, qoralama (2026), forschadan.";
 const TESTAMENT =

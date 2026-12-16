@@ -11,7 +11,7 @@ export type LibraryStatus = "reviewed" | "partly-reviewed" | "editor-revised" | 
 export const statusLabel: Record<LibraryStatus, T> = {
   reviewed: { en: "Independently reviewed", uz: "Mustaqil ko‘rikdan o‘tgan", ru: "Прошёл независимую проверку" },
   "partly-reviewed": { en: "Partly reviewed", uz: "Qisman ko‘rib chiqilgan", ru: "Частично проверен" },
-  "editor-revised": { en: "AI-assisted translation, editor-revised", uz: "AI yordamidagi tarjima, muharrir tahriri bilan", ru: "Перевод с помощью ИИ, правка редактора" },
+  "editor-revised": { en: "Research translation, editor-revised", uz: "Ilmiy tarjima, muharrir tahriri bilan", ru: "Исследовательский перевод, правка редактора" },
   draft: { en: "Complete draft, awaiting the editor's review", uz: "To‘liq qoralama, muharrir ko‘rigini kutmoqda", ru: "Полный черновик, ждёт проверки редактора" },
 };
 
@@ -363,7 +363,7 @@ export const libraryUi = {
     open: "Open the entry",
     back: "All works",
     method: "How the Atlas translates",
-    credit: "AI-assisted translations from the named source editions, checked by the editor. See how AI is used.",
+    credit: "Research translations from the named source editions, checked by the editor. See questions and answers.",
     count: "works",
   },
   uz: {
@@ -390,7 +390,7 @@ export const libraryUi = {
     open: "Yozuvni ochish",
     back: "Barcha asarlar",
     method: "Atlas qanday tarjima qiladi",
-    credit: "Nomlangan manba nashrlaridan AI yordamida qilingan va muharrir tekshirgan tarjimalar. AI qanday ishlatilishini ko‘ring.",
+    credit: "Nomlangan manba nashrlaridan qilingan va muharrir tekshirgan ilmiy tarjimalar. Savol-javoblarni ko‘ring.",
     count: "asar",
   },
   ru: {
@@ -417,7 +417,7 @@ export const libraryUi = {
     open: "Открыть статью",
     back: "Все произведения",
     method: "Как Атлас переводит",
-    credit: "Переводы с помощью ИИ с указанных изданий, проверенные редактором. Как используется ИИ.",
+    credit: "Исследовательские переводы с указанных изданий, проверенные редактором. Вопросы и ответы.",
     count: "произведений",
   },
 } satisfies Record<Locale, unknown>;

@@ -1,6 +1,6 @@
 import type { LessonText } from "./types";
 
-// Door C, the Arabic letters, Uzbek (Latin script). AI-assisted; editorial language review pending.
+// Door C, the Arabic letters, Uzbek (Latin script). editorial language review pending.
 export const uzLetters: Record<string, LessonText> = {
   "letters/letters-and-their-sounds": {
     title: "Harflar va ularning tovushlari",

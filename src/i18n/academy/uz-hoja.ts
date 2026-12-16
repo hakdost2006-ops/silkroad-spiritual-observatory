@@ -1,6 +1,6 @@
 import type { LessonText } from "./types";
 
-// The Hoja's Mirror, Uzbek (Latin script). AI-assisted; editorial language review pending.
+// The Hoja's Mirror, Uzbek (Latin script). editorial language review pending.
 const borrow = (tale: number) =>
   `Jorj Borrou tarjimasi, «The Turkish Jester; or, The Pleasantries of Cogia Nasr Eddin Efendi» (Ipsvich, 1884). Jamoat mulki. ${tale}-latifa; ingliz tilidan o‘zbekchaga Sufi Atlas o‘girgan.`;
 

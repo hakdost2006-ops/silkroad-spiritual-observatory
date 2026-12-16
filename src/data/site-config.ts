@@ -5,7 +5,7 @@ export const siteConfig = {
   publisherParent: "Vatandosh Connect",
   publisherParentNote: "a 501(c)(3) nonprofit organization based in North Carolina, USA",
   editor: "Munir Samarkandi",
-  creditLine: "Munir Samarkandi and the Navoi Society, with AI assistance",
+  creditLine: "Munir Samarkandi and the Navoi Society",
   licence: "CC BY-NC 4.0",
   licenceUrl: "https://creativecommons.org/licenses/by-nc/4.0/",
   contactEmail: "cocreatewithone@gmail.com",

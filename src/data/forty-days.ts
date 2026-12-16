@@ -2,7 +2,7 @@
 // One master a day, one idea per screen, about five minutes. Every saying is quoted from a Sufi Atlas
 // translation made from the Persian / Arabic / Chagatai original, never from a copyrighted translation.
 // Practices follow the limits of the Nafas class: natural breath only, no breath holds.
-// Status: AI-assisted draft, awaiting the editor's review (Munir Samarkandi).
+// Status: draft for the editor's review (Munir Samarkandi).
 import type { Locale } from "../i18n/locale";
 
 type T = Record<Locale, string>;
@@ -71,15 +71,10 @@ export const fortyDaysMeta = {
       ru: "Здесь нет баллов, серий и рейтингов. Время от времени карточка-напоминание возвращает прежнее изречение — как поминание возвращается к любимому. Пропустили день — просто продолжайте: прежде всего адаб.",
     },
   ] as T[],
-  status: {
-    en: "Prototype. AI-assisted draft, awaiting the editor's review. Days 1–10 are open; Days 11–40 are in preparation.",
-    uz: "Sinov nusxasi. Sun’iy intellekt yordamida tayyorlangan qoralama, muharrir ko‘rigini kutmoqda. 1–10-kunlar ochiq; 11–40-kunlar tayyorlanmoqda.",
-    ru: "Прототип. Черновик, подготовленный с помощью ИИ, ожидает проверки редактора. Дни 1–10 открыты; дни 11–40 готовятся.",
-  } as T,
   credit: {
-    en: "Translations: Munir Samarkandi and the Navoi Society, with AI assistance · CC BY-NC 4.0",
-    uz: "Tarjimalar: Munir Samarqandiy va Navoiy jamiyati, sun’iy intellekt yordamida · CC BY-NC 4.0",
-    ru: "Переводы: Мунир Самарканди и Общество Навои, с помощью ИИ · CC BY-NC 4.0",
+    en: "Translations: Munir Samarkandi and the Navoi Society · CC BY-NC 4.0",
+    uz: "Tarjimalar: Munir Samarqandiy va Navoiy jamiyati · CC BY-NC 4.0",
+    ru: "Переводы: Мунир Самарканди и Общество Навои · CC BY-NC 4.0",
   } as T,
 };
 

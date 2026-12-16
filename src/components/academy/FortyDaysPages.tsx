@@ -42,12 +42,8 @@ export function FortyDaysCoursePage({ locale }: { locale: Locale }) {
       <PageHeader eyebrow={`${academyUi[locale].brand} · ${fortyDaysMeta.eyebrow[locale]}`} title={fortyDaysMeta.title[locale]} intro={fortyDaysMeta.description[locale]} />
       <article className="mx-auto max-w-3xl px-5 py-12 lg:px-8">
         {locale !== "en" && <p className="mb-8 text-xs text-stone">{chrome[locale].notice}</p>}
-        <p className="border-l-2 border-gold bg-parchment px-5 py-4 text-sm text-stone">
-          <span className="font-semibold text-lapis-deep">{ui.status}. </span>
-          {fortyDaysMeta.status[locale]}
-        </p>
 
-        <h2 className="mt-12 font-serif text-3xl text-lapis-deep">{ui.howHeading}</h2>
+        <h2 className="font-serif text-3xl text-lapis-deep">{ui.howHeading}</h2>
         {fortyDaysMeta.how.map((p) => (
           <p key={p.en.slice(0, 24)} className="mt-4 text-lg leading-relaxed text-stone">
             {p[locale]}
@@ -217,7 +213,6 @@ function CardBody({ card, day, locale }: { card: DayCard; day: FortyDay; locale:
               {p[locale]}
             </p>
           ))}
-          <p className="mt-8 text-xs text-stone/70">{fortyDaysMeta.status[locale].split(".").slice(0, 2).join(".")}.</p>
         </div>
       );
     case "saying":
@@ -408,7 +403,6 @@ function ClosingCard({ card, day, locale }: { card: Extract<DayCard, { kind: "cl
           </p>
         ))}
         <p className="mt-2">{fortyDaysMeta.credit[locale]}</p>
-        <p className="mt-1 font-semibold text-lapis-deep">{fortyDaysMeta.status[locale]}</p>
       </div>
     </div>
   );
