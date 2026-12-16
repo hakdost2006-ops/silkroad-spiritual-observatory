@@ -103,6 +103,13 @@ export function FortyDayLesson({ day, locale }: { day: FortyDay; locale: Locale 
   const track = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState(0);
   const total = day.cards.length;
+  const nextDay = fortyDays.find((d) => d.day === day.day + 1);
+
+  // A new day opens at its first card, even when the router reuses this component.
+  useEffect(() => {
+    track.current?.scrollTo({ left: 0 });
+    setIndex(0);
+  }, [day.day]);
 
   const go = useCallback(
     (to: number) => {
@@ -180,14 +187,22 @@ export function FortyDayLesson({ day, locale }: { day: FortyDay; locale: Locale 
             <ArrowLeft className="h-4 w-4" /> {ui.prev}
           </button>
           <span className="hidden text-xs text-stone sm:inline">{ui.swipe}</span>
-          <button
-            type="button"
-            onClick={() => go(index + 1)}
-            disabled={index === total - 1}
-            className="inline-flex h-12 items-center gap-2 bg-lapis-deep px-6 text-ivory hover:bg-lapis disabled:opacity-30"
-          >
-            {ui.next} <ArrowRight className="h-4 w-4" />
-          </button>
+          {index < total - 1 ? (
+            <button
+              type="button"
+              onClick={() => go(index + 1)}
+              className="inline-flex h-12 items-center gap-2 bg-lapis-deep px-6 text-ivory hover:bg-lapis"
+            >
+              {ui.next} <ArrowRight className="h-4 w-4" />
+            </button>
+          ) : (
+            <AcademyLink
+              href={localeHref(nextDay ? `/academy/forty-days/${nextDay.day}` : "/academy/forty-days", locale)}
+              className="inline-flex h-12 items-center gap-2 bg-lapis-deep px-6 text-ivory hover:bg-lapis"
+            >
+              {nextDay ? `${ui.day} ${nextDay.day}` : ui.allDays} <ArrowRight className="h-4 w-4" />
+            </AcademyLink>
+          )}
         </div>
       </div>
     </div>
