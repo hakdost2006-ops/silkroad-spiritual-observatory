@@ -34,9 +34,9 @@ const yassaviLink = mastersLink("ahmad-yasawi", { en: "Ahmad Yassavi in the Atla
 const hakimLink = mastersLink("hakim-ata", { en: "Hakim Ata in the Atlas", uz: "Atlasda Hakim ota", ru: "Хаким-ата в Атласе" });
 
 const eightWords = {
-  en: "The eight words: Ghijduvani's eight short Persian phrases, on which, says the Rashaḥāt, the path of the Khwajagan rests (p. 38).",
-  uz: "Sakkiz kalima: G‘ijduvoniyning sakkiz qisqa forscha iborasi. «Rashahot»ga ko‘ra, Xojagon yo‘li shularga asoslanadi (38-sahifa).",
-  ru: "Восемь слов: восемь коротких персидских формул Гиждувани, на которых, по «Рашахат», стоит путь Ходжаган (с. 38).",
+  en: "The eight phrases: Ghijduvani's eight short Persian sayings, on which, says the Rashaḥāt, the path of the Khwajagan rests (p. 38).",
+  uz: "Sakkiz ibora: G‘ijduvoniyning sakkiz qisqa forscha so‘zi. «Rashahot»ga ko‘ra, Xojagon yo‘li shularga asoslanadi (38-sahifa).",
+  ru: "Восемь фраз: восемь коротких персидских изречений Гиждувани, на которых, по «Рашахат», стоит путь Ходжаган (с. 38).",
 };
 
 export const movementOne = [
@@ -318,9 +318,9 @@ export const movementOne = [
     dates: { en: "12th century", uz: "XII asr", ru: "XII век" },
     lead: [
       {
-        en: "The first of Ghijduvani's eight words: hūsh dar dam.",
-        uz: "G‘ijduvoniyning sakkiz kalimasidan birinchisi: hush dar dam.",
-        ru: "Первое из восьми слов Гиждувани: хуш дар дам.",
+        en: "The first of Ghijduvani's eight phrases: hūsh dar dam.",
+        uz: "G‘ijduvoniyning sakkiz iborasidan birinchisi: hush dar dam.",
+        ru: "Первая из восьми фраз Гиждувани: хуш дар дам.",
       },
     ],
     quote: {
@@ -344,14 +344,14 @@ export const movementOne = [
     visual: {
       kind: "star",
       lit: [0],
-      label: { en: "The eight words", uz: "Sakkiz kalima", ru: "Восемь слов" },
+      label: { en: "The eight phrases", uz: "Sakkiz ibora", ru: "Восемь фраз" },
       caption: eightWords,
     },
     context: [
       {
-        en: "Ghijduvani's eight words became the rule of the whole Khwajagan and later Naqshbandi path. Kashifi's Rashaḥāt, written around 1500 in Herat, explains each of them with sayings of the Masters.",
-        uz: "G‘ijduvoniyning sakkiz kalimasi butun Xojagon, keyinroq Naqshbandiya yo‘lining qoidasiga aylandi. Koshifiyning taxminan 1500-yilda Hirotda yozilgan «Rashahot» asari har birini ustozlar so‘zlari bilan izohlaydi.",
-        ru: "Восемь слов Гиждувани стали правилом всего пути Ходжаган, а затем Накшбандийи. «Рашахат» Кашифи, написанный около 1500 года в Герате, объясняет каждое из них изречениями учителей.",
+        en: "Ghijduvani's eight phrases became the rule of the whole Khwajagan and later Naqshbandi path. Kashifi's Rashaḥāt, written around 1500 in Herat, explains each of them with sayings of the Masters.",
+        uz: "G‘ijduvoniyning sakkiz iborasi butun Xojagon, keyinroq Naqshbandiya yo‘lining qoidasiga aylandi. Koshifiyning taxminan 1500-yilda Hirotda yozilgan «Rashahot» asari har birini ustozlar so‘zlari bilan izohlaydi.",
+        ru: "Восемь фраз Гиждувани стали правилом всего пути Ходжаган, а затем Накшбандийи. «Рашахат» Кашифи, написанный около 1500 года в Герате, объясняет каждое из них изречениями учителей.",
       },
     ],
     question: {
@@ -377,9 +377,9 @@ export const movementOne = [
     recall: {
       prompt: { en: "“Every breath that comes out from within must come out …”", uz: "«Ichdan chiqadigan har bir nafas …»", ru: "«Каждый выдох, что выходит изнутри, должен выходить …»" },
       answer: {
-        en: "“… in presence and awareness, and heedlessness must find no way into it.” The first of the eight words",
-        uz: "«… hozirlik va ogohlik bilan chiqmog‘i lozim, g‘aflat unga yo‘l topmasin.» Sakkiz kalimaning birinchisi",
-        ru: "«… в присутствии и осознанности, и беспечность не должна найти к нему пути». Первое из восьми слов",
+        en: "“… in presence and awareness, and heedlessness must find no way into it.” The first of the eight phrases",
+        uz: "«… hozirlik va ogohlik bilan chiqmog‘i lozim, g‘aflat unga yo‘l topmasin.» Sakkiz iboraning birinchisi",
+        ru: "«… в присутствии и осознанности, и беспечность не должна найти к нему пути». Первая из восьми фраз",
       },
     },
     sources: [rashahat("38–39")],
@@ -394,9 +394,9 @@ export const movementOne = [
     dates: { en: "12th century", uz: "XII asr", ru: "XII век" },
     lead: [
       {
-        en: "The second of the eight words: naẓar bar qadam.",
-        uz: "Sakkiz kalimaning ikkinchisi: nazar bar qadam.",
-        ru: "Второе из восьми слов: назар бар кадам.",
+        en: "The second of the eight phrases: naẓar bar qadam.",
+        uz: "Sakkiz iboraning ikkinchisi: nazar bar qadam.",
+        ru: "Вторая из восьми фраз: назар бар кадам.",
       },
     ],
     quote: {
@@ -426,7 +426,7 @@ export const movementOne = [
     visual: {
       kind: "star",
       lit: [0, 1],
-      label: { en: "The eight words", uz: "Sakkiz kalima", ru: "Восемь слов" },
+      label: { en: "The eight phrases", uz: "Sakkiz ibora", ru: "Восемь фраз" },
       caption: eightWords,
     },
     context: [
@@ -463,9 +463,9 @@ export const movementOne = [
     recall: {
       prompt: { en: "“The wayfarer keeps his gaze on the back of his foot …”", uz: "«Solik nazarini oyog‘ining ustida tutadi …»", ru: "«Путник держит взгляд на подъёме своей стопы …»" },
       answer: {
-        en: "“… so that his gaze is not scattered and does not fall where it should not.” The second of the eight words",
-        uz: "«… toki nazari tarqalmasin va tushmasligi kerak bo‘lgan joyga tushmasin.» Sakkiz kalimaning ikkinchisi",
-        ru: "«… чтобы взгляд не рассеивался и не падал туда, куда не должен». Второе из восьми слов",
+        en: "“… so that his gaze is not scattered and does not fall where it should not.” The second of the eight phrases",
+        uz: "«… toki nazari tarqalmasin va tushmasligi kerak bo‘lgan joyga tushmasin.» Sakkiz iboraning ikkinchisi",
+        ru: "«… чтобы взгляд не рассеивался и не падал туда, куда не должен». Вторая из восьми фраз",
       },
     },
     sources: [rashahat("40–41")],
@@ -480,9 +480,9 @@ export const movementOne = [
     dates: { en: "12th–14th century", uz: "XII–XIV asrlar", ru: "XII–XIV века" },
     lead: [
       {
-        en: "The fourth of the eight words, khalwat dar anjuman, in the words of Bahauddin Naqshband.",
-        uz: "Sakkiz kalimaning to‘rtinchisi — xilvat dar anjuman — Bahouddin Naqshband so‘zlarida.",
-        ru: "Четвёртое из восьми слов, хальват дар анджуман, в словах Бахауддина Накшбанда.",
+        en: "The fourth of the eight phrases, khalwat dar anjuman, in the words of Bahauddin Naqshband.",
+        uz: "Sakkiz iboraning to‘rtinchisi — xilvat dar anjuman — Bahouddin Naqshband so‘zlarida.",
+        ru: "Четвёртая из восьми фраз, хальват дар анджуман, в словах Бахауддина Накшбанда.",
       },
     ],
     quote: {
@@ -517,7 +517,7 @@ export const movementOne = [
     visual: {
       kind: "star",
       lit: [0, 1, 3],
-      label: { en: "The eight words", uz: "Sakkiz kalima", ru: "Восемь слов" },
+      label: { en: "The eight phrases", uz: "Sakkiz ibora", ru: "Восемь фраз" },
       caption: eightWords,
     },
     context: [
