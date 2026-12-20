@@ -25,6 +25,109 @@ export const journalCategories = [
 
 export const journalArticles: JournalArticle[] = [
   {
+    "slug": "amir-kulal-and-naqshband-two-memories",
+    "title": "Amīr Kulāl and Naqshband: two memories of one bond",
+    "dek": "Two fifteenth-century books tell how the potter-saint of Sūkhār trained, tested and finally let go of Bahāʾ al-Dīn Naqshband. One was written by Naqshband's followers, the other by Amīr Kulāl's great-grandson. Read side by side, they share the same stories and part ways on what those stories meant.",
+    "date": "2026-12-20",
+    "category": "Masters",
+    "readingMinutes": 10,
+    "published": true,
+    "body": [
+      {
+        "paragraphs": [
+          "Every order remembers its founder's teacher. The Naqshbandiyya remembers Sayyid Amīr Kulāl, the potter and former wrestler of Sūkhār near Bukhara, as the man who gave Bahāʾ al-Dīn Naqshband his first training and then sent him on. Amīr Kulāl's own family remembered him differently: as the head of a house of guides whose line passed to his son Amīr Ḥamza. Both memories survive in Persian books that we have now translated in full draft.",
+          "The first is Muḥammad Bāqir's Maqāmāt-i Khwāja Naqshband, a life of Naqshband written by a disciple of his circle in the fifteenth century. The second is the Maqāmāt-i Amīr Kulāl by Mawlānā Shihāb al-Dīn, Amīr Kulāl's great-grandson. They were written from two houses with two loyalties, and yet they tell many of the same stories, sometimes with the same verses. Bāqir even names his source for some of them: “the treatise of Sayyid Amīr Kulāl”.",
+          "We set the two accounts beside each other here, not to decide which one is true, but to show how one bond between a master and a disciple was remembered by the people who inherited each side of it."
+        ]
+      },
+      {
+        "heading": "The sword that would not cut",
+        "paragraphs": [
+          "Both books begin the bond in the same unlikely place: Naqshband as a young executioner at a Mongol court. In the family's version he serves “before the king Qazan Sulṭān”; in Bāqir's he is “an executioner and servant of Sulṭān Khalīl”. A condemned man is brought to him, and three blows of the sword do nothing. Each time, the man's lips move.",
+          "Asked what he is reciting, the man names his shaykh. The family book has him say: “My shaykh is Amīr Kulāl, God's mercy upon him.” Naqshband throws down the sword and draws the lesson both books share. In Bāqir's words: “one who protects his disciple in this world from the harm of the sword can be hoped to protect him from the fire of Hell too.”",
+          "The picture of Naqshband as a khan's executioner is unusual, and our translators have flagged it for the editor. What matters here is that both houses agreed on how the story began: with Amīr Kulāl's power reaching Naqshband before Naqshband ever reached him."
+        ]
+      },
+      {
+        "heading": "The coat in the kiln",
+        "paragraphs": [
+          "Amīr Kulāl kept his family's craft. Both books place a lesson at his potter's kiln in the village of Khwāja Mubārak near Nasaf. Naqshband is set to tend the fire; the heat is unbearable, and he throws his old sheepskin coat into the flames. The master tells him to go in and bring it out. Naqshband protests: “Master, if this coat were made of stone and iron, it would have melted by now.”",
+          "Here the two memories start to differ in texture. Bāqir, citing Amīr Kulāl's own treatise, gives the master's answer and a single line of verse: “No one roasts again what is already burned.” The family book is earthier and goes further. It explains that the coat was full of lice, which is why Naqshband threw it off. And it adds a teaching that Bāqir does not have: “Going in is one thing, and being brought in is another.” Then Naqshband steps into the kiln and brings the coat out “whole, so that not one strand of its wool had been burnt.”",
+          "For the family, the point is the master's command: what is done at a guide's order is safe, what is done on one's own account is not. It is a theme their book returns to again and again."
+        ]
+      },
+      {
+        "heading": "The sheep and the thought of nearness",
+        "paragraphs": [
+          "In both books Naqshband, sitting with Amīr Kulāl, privately thinks that no one is closer to the master than he is. A sheep is brought as a gift, and Naqshband wishes that Mawlānā ʿĀrif were there to cook it. The master tells him to call ʿĀrif. He calls softly three times, and ʿĀrif walks in at once, annoyed: “Do you want to make me known to the whole world?”",
+          "The lesson is the same in both, almost word for word. Bāqir has the master say: “Bahāʾ al-Dīn, you have seen who has been nearest among them. Beware: put away seeing yourself. Nothing is worse for a man than self-regard.” The family book adds a detail that sharpens the wonder: Naqshband objects that ʿĀrif is far away in Karmīna, while they are in the region of Nasaf.",
+          "That both houses kept this story matters. It is a story in which Naqshband is corrected, not praised, and Mawlānā ʿĀrif, not Naqshband, is shown as the hidden one nearest the master."
+        ]
+      },
+      {
+        "heading": "Sent away, and the gambler's answer",
+        "paragraphs": [
+          "The most moving episode in both books is the night Naqshband is turned away from his master's door. In Bāqir's account Naqshband tells it himself. He arrives in winter, his feet torn by thorns, and the master says: “Put him out of here at once.” In the family's account the dismissal is quieter and stranger: “Bahāʾ al-Dīn, go; you have no more need of us.”",
+          "On the road back to the city Naqshband passes a gambling house. A man who has lost everything is still asking for one more throw, ready to stake his own life. Both books quote the same quatrain at this point, and both put the same reproach in Naqshband's mouth. Bāqir: “Shame on you, Bahāʾ al-Dīn, that on this path you should be less than a gambler.” The family book: “Bahāʾ al-Dīn, on this road you have proved less than a gambler. Shame on you, Bahāʾ al-Dīn!”",
+          "He goes back and lays his head on the threshold through a night of snow. At dawn the master steps out and his foot falls on Naqshband's head. Here the two memories give the master different words. In Bāqir he says: “My son, this robe of good fortune fits and suits your upright stature,” and draws the thorns from his feet with his own hand. In the family book he says: “Son Bahāʾ al-Dīn, rise. Just as our foot is on your head, the heads of all creatures will be at your feet.” And the family adds: “That very night Khwāja Bahāʾ al-Dīn reached perfection.”",
+          "It is worth noticing that the family book, written to honour Amīr Kulāl's own line, gives Naqshband the greater promise in this scene."
+        ]
+      },
+      {
+        "heading": "Where the memories part: the release",
+        "paragraphs": [
+          "After the shared stories the two books divide, and they divide over the question every lineage cares about most: who carried the master's work forward.",
+          "Bāqir tells of a formal release. In front of the companions Amīr Kulāl says that he has fulfilled Bābā Sammāsī's charge to train Naqshband, and then: “The bird of your spirituality has come out of the egg of humanity; but the bird of your aspiration has flown high. Now you have permission and leave: wherever a scent reaches your nostrils, from Turk or Tajik, seek it.” Bāqir also preserves Naqshband's own candid comment on that permission: “If we had stayed in the same form, following the Amīr, we would have been farther from trial and nearer to safety.”",
+          "Bāqir does not hide that the parting had friction. In a later chapter he explains that “one of the necessities of love is jealousy”, and that for this reason Amīr Kulāl forbade some companions from following Naqshband in his early days, and made one of them, Shaykh Khusraw, swear not to keep his company. The difference between them had a visible form. Amīr Kulāl's circle performed the remembrance of God aloud; Naqshband held to silent remembrance. Bāqir even records a party of scholars riding to Sūkhār to object to the loud form. These are matters of history in the sources, and we describe them as such.",
+          "Bāqir closes the story with a deathbed scene: “in his last illness Sayyid Amīr Kulāl directed all the companions to follow our Khwāja.” When the companions object that Naqshband had not followed him in loud remembrance, the master answers that what passes over Naqshband “is certainly founded on a wisdom from God”."
+        ]
+      },
+      {
+        "heading": "Where the memories part: the succession",
+        "paragraphs": [
+          "The family book tells the last days quite differently. Amīr Kulāl gives a long testament on knowledge and the Law: keep company with scholars, keep far from the dancing gatherings of samāʿ, act on resolve and not on dispensations. Then he turns to his four sons and commends each to one of his senior companions. The eldest, Amīr Burhān, he commends to Naqshband.",
+          "He asks which of his sons will take on the service. All four decline. After a long silence he points to his third son: “The spirits of the shaykhs, God's mercy upon them, have also pointed to you.” Amīr Ḥamza protests that he is not fit for it, and his father answers: “Son, this has been laid in you as a trust. Whether you accept it or refuse it, it is not a matter of choice.”",
+          "The book dates his death precisely: “at the time of true dawn on Thursday, the eighth of the month of Jumādā I, in the year seven hundred and seventy-two”, that is, in November 1370. And it ends the scene with Naqshband, not as rival heir but as honoured disciple: “Mawlānā ʿĀrif and Khwāja Bahāʾ al-Dīn committed him to the earth, as Ḥaḍrat Amīr's testament had been.”"
+        ]
+      },
+      {
+        "heading": "Two memories, one bond",
+        "paragraphs": [
+          "Read together, the books do not contradict each other as much as one might expect. Both agree that Amīr Kulāl trained Naqshband, tested him hard, turned him away and took him back. Both agree that he valued him above most of his companions, and both put Naqshband at his master's grave. They agree, too, that the two men differed over loud and silent remembrance.",
+          "Where they part is on what the master left behind. For Naqshband's followers, Amīr Kulāl's last word was to send his whole circle after Naqshband. For Amīr Kulāl's descendants, his last act was to place the trust in his own son, while commending another son to Naqshband's care. Each house kept the memory that explained its own existence. Neither memory needs to be called false for the other to be true: a master can release one great disciple to found something new and still hand his own house to his son.",
+          "What the two books give us, side by side, is rare: a founding story seen from both ends. That is why we have published the two translations together, and why each master's page on the Atlas now shows what the sources say in their own words.",
+          "Both translations are drafts awaiting our editor's review. Quotations are from our own translations of the Persian, cited by printed page."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "Sayyid Amīr Kulāl",
+        "href": "/masters/sayyid-amir-kulal"
+      },
+      {
+        "label": "Bahāʾ al-Dīn Naqshband",
+        "href": "/masters/bahauddin-naqshband"
+      },
+      {
+        "label": "The Stations of Amīr Kulāl (edition)",
+        "href": "/editions/maqamat-amir-kulal"
+      },
+      {
+        "label": "The Stations of Khwāja Naqshband (edition)",
+        "href": "/editions/maqamat-naqshband"
+      },
+      {
+        "label": "The Khwājagān",
+        "href": "/orders/khwajagan"
+      }
+    ],
+    "sources": [
+      "Muḥammad Bāqir, Maqāmāt-i Khwāja Naqshband, printed pp. 13–14 (the sword), 23–24 (turned out), 25 (the kiln), 31–35 (the sheep, the release), 33 and 37 (last illness), 108–109 (jealousy and Shaykh Khusraw). Sufi Atlas draft translation.",
+      "Mawlānā Shihāb al-Dīn, Maqāmāt-i Amīr Kulāl, ed. Ghulam Mustafa Khan, printed pp. 33–36 (the sword, the kiln, the sheep), 48–49 (sent away, the night in the snow), 49–61 (testament, succession, death and burial). Sufi Atlas draft translation."
+    ]
+  },
+  {
     slug: "why-the-sufi-atlas",
     title: "The treasure of Central Asia: why we are building the Sufi Atlas",
     dek: "Three of the great Sufi orders were born between the Amu Darya and the Syr Darya. Their texts are still mostly locked in Persian, Arabic and Chagatai. This is why we are opening them, and how we will trace the masters from Hamadani to today.",

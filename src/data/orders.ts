@@ -99,8 +99,8 @@ export const orders: Order[] = [
       "Solitude in the crowd (khalwat dar anjuman)",
     ],
     practices: ["Silent dhikr", "Ṣuḥbat with the shaykh", "Vigilance over the breath"],
-    texts: [{ title: "Kalimāt-i Qudsiyya" }, { title: "Risāla of ʿAbd al-Khāliq Ghujdawānī" }],
-    masters: ["yusuf-hamadani", "abd-al-khaliq-ghujdawani", "bahauddin-naqshband"],
+    texts: [{ title: "Kalimāt-i Qudsiyya" }, { title: "Risāla of ʿAbd al-Khāliq Ghujdawānī" }, { title: "Maqāmāt-i Amīr Kulāl", author: "Mawlānā Shihāb al-Dīn" }],
+    masters: ["yusuf-hamadani", "abd-al-khaliq-ghujdawani", "arif-riwgari", "mahmud-faghnawi", "azizan-ali-ramitani", "muhammad-baba-samasi", "sayyid-amir-kulal", "bahauddin-naqshband"],
     sites: ["ghujduwan", "qasr-i-arifan"],
     related: ["naqshbandiyya", "yasaviyya"],
     legacy:
@@ -129,9 +129,11 @@ export const orders: Order[] = [
     ],
     texts: [
       { title: "Rashaḥāt ʿAyn al-Ḥayāt", author: "Fakhr al-Dīn Kāshifī" },
+      { title: "Maqāmāt-i Khwāja Naqshband", author: "Abū'l-Ḥasan Muḥammad Bāqir" },
+      { title: "Silsilat al-ʿĀrifīn", author: "Muḥammad Qāḍī" },
       { title: "Maktūbāt", author: "Aḥmad Sirhindī" },
     ],
-    masters: ["bahauddin-naqshband", "khwaja-ahrar"],
+    masters: ["bahauddin-naqshband", "ala-al-din-attar", "muhammad-parsa", "yaqub-charkhi", "khwaja-ahrar", "ahmad-kasani"],
     sites: ["qasr-i-arifan", "samarkand"],
     related: ["khwajagan", "mujaddidiyya"],
     legacy:
@@ -209,7 +211,7 @@ export const orders: Order[] = [
     teachings: ["Universal love", "Service to creation", "Music as remembrance"],
     practices: ["Samāʿ (spiritual audition)", "Langar (open kitchen)", "Dhikr"],
     texts: [{ title: "Fawāʾid al-Fuʾād", author: "Amīr Ḥasan Sijzī" }],
-    masters: [],
+    masters: ["nizam-al-din-awliya"],
     sites: [],
     related: ["kubrawiyya"],
     legacy: "Defining spiritual culture of the Indian subcontinent.",

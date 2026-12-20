@@ -4,6 +4,7 @@ import { getOrder } from "../data/orders";
 import { library } from "../data/library";
 import { getSite } from "../data/sites";
 import { getMasterDeepReading } from "../data/master-deep-readings";
+import { getMasterWitnesses, witnessStatusNote, type MasterWitnessSet } from "../data/master-witnesses";
 import {
   kubraCorpusNote,
   kubraPhilosophy,
@@ -48,6 +49,7 @@ function MasterPage() {
   const order = getOrder(master.order);
   const shrine = master.shrine ? getSite(master.shrine) : undefined;
   const deepReading = getMasterDeepReading(master.slug);
+  const witnesses = getMasterWitnesses(master.slug);
   const masterReadings = library.filter((item) => item.tags.includes(master.slug));
   const downloads = (
     masterReadings.length > 0
@@ -113,6 +115,7 @@ function MasterPage() {
               ))}
             </div>
           </div>
+          {witnesses && <WitnessPanel set={witnesses} />}
           {master.slug === "najm-al-din-kubra" && <KubraVisualMemory />}
           {deepReading && (
             <section className="border-y border-gold/30 py-8">
@@ -261,6 +264,37 @@ function MasterPage() {
         </aside>
       </section>
     </div>
+  );
+}
+
+function WitnessPanel({ set }: { set: MasterWitnessSet }) {
+  return (
+    <section className="border-y border-gold/30 py-8">
+      <div className="text-[10px] uppercase tracking-[0.25em] text-gold">Witnesses</div>
+      <h2 className="mt-2 font-serif text-3xl text-lapis-deep">In the words of the sources</h2>
+      <p className="mt-4 text-lg leading-relaxed text-stone">{set.summary}</p>
+      <div className="mt-6 space-y-5">
+        {set.witnesses.map((w) => (
+          <figure key={w.ref + w.text.slice(0, 24)} className="border-l-2 border-gold bg-parchment p-5">
+            <blockquote lang="en" className="font-serif text-lg leading-relaxed text-lapis-deep/90">
+              {w.text}
+            </blockquote>
+            {w.note && <p className="mt-2 text-sm leading-relaxed text-stone">{w.note}</p>}
+            <figcaption className="mt-3 text-xs text-stone">
+              <Link
+                to="/editions/$slug"
+                params={{ slug: w.edition }}
+                className="border-b border-gold/50 text-lapis-deep hover:text-gold"
+              >
+                {w.work}
+              </Link>
+              <span> · {w.ref}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <p className="mt-5 text-xs italic text-stone">{witnessStatusNote}</p>
+    </section>
   );
 }
 

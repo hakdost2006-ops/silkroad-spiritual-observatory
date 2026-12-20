@@ -105,6 +105,20 @@ export function LibraryEntry({ slug, locale }: { slug: string; locale: Locale })
           <p className="mt-3 text-lg leading-relaxed text-stone">{work.why[locale]}</p>
         </section>
 
+        {work.mainIdeas && work.mainIdeas.length > 0 && (
+          <section className="mt-10">
+            <FieldLabel>{ui.mainIdeas}</FieldLabel>
+            <dl className="mt-3 space-y-5" lang={locale === "en" ? undefined : "en"}>
+              {work.mainIdeas.map((idea) => (
+                <div key={idea.title}>
+                  <dt className="font-serif text-xl text-lapis-deep">{idea.title}</dt>
+                  <dd className="mt-1 leading-relaxed text-stone">{idea.body}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
+
         <section className="mt-10">
           <FieldLabel>{ui.contents}</FieldLabel>
           <ol className="mt-2 list-decimal space-y-1 pl-6 text-stone">

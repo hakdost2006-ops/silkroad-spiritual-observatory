@@ -476,16 +476,19 @@ export const masters: Master[] = [
     dates: "1318 – 1389 CE",
     region: "Qasr-i ʿĀrifān, near Bukhara",
     order: "naqshbandiyya",
+    teachers: ["muhammad-baba-samasi", "sayyid-amir-kulal"],
+    students: ["ala-al-din-attar", "muhammad-parsa", "yaqub-charkhi"],
     teachings: [
       "The eleven principles of the path",
       "Silent, engraved dhikr",
       "Solitude in the crowd",
     ],
-    works: ["Aurād of Bahāʾ al-Dīn"],
+    works: ["Aurād of Bahāʾ al-Dīn", "Sayings gathered by Pārsā in the Qudsiyya", "Life and sayings in Bāqir, Maqāmāt-i Khwāja Naqshband"],
     shrine: "qasr-i-arifan",
     biography: [
       "Bahāʾ al-Dīn Naqshband was born near Bukhara and became the eponymous master of the Naqshbandiyya. His principal teacher was Amīr Kulāl, while later accounts also remember encounters with Yassavi teachers and the inherited Khwajagan path.",
       "His reputation grew through companions, shrine culture, and the literary work of later disciples. The designation of the earlier masters as one continuous Naqshbandi order is retrospective; the site presents that continuity as a tradition of memory, not as an unbroken institutional fact.",
+      "Bāqir's Maqāmāt, now translated in full, is the fullest life we hold: his beginnings with Sammāsī, Amīr Kulāl and the Turkic shaykhs, his way and character, and more than a hundred stories of his wonders. Asked at Herat whether his way used loud dhikr, retreat and samāʿ, he answered no: it was \"awareness in the breath and retreat in the crowd\". He owned no house and kept no servant, saying that lordship does not sit right with servanthood.",
     ],
     contributions: [
       "Gave the Naqshbandiyya its enduring name and central devotional model.",
@@ -511,7 +514,7 @@ export const masters: Master[] = [
     impact:
       "Eponym of the Naqshbandī order and one of the most influential Sufi masters of the Islamic east.",
     sources:
-      "Encyclopaedia Iranica, “Baha-al-Din Naqshband”; Anīs al-Ṭālibīn; Rashaḥāt ʿAyn al-Ḥayāt.",
+      "Atlas translations: Bāqir, Maqāmāt-i Khwāja Naqshband; Pārsā, Qudsiyya; Anīs al-ṭālibīn; Rashaḥāt ʿayn al-ḥayāt; Jāmī, Nafaḥāt al-uns; Charkhī, Unsiyya; Maqāmāt-i Amīr Kulāl. Encyclopaedia Iranica, “Baha-al-Din Naqshband”.",
   },
   {
     slug: "khwaja-ahrar",
@@ -519,16 +522,19 @@ export const masters: Master[] = [
     dates: "1404 – 1490 CE",
     region: "Samarkand",
     order: "naqshbandiyya",
+    teachers: ["yaqub-charkhi"],
+    students: ["ahmad-kasani"],
     teachings: [
       "The path as public service",
       "Silent dhikr and vigilance",
       "Political intercession as spiritual duty",
     ],
-    works: ["Fiqarāt", "Volume of letters"],
+    works: ["Fiqarāt", "Letters (Ruqaʿāt), including to Sultan Abū Saʿīd, ʿAlī Shīr Nawāʾī and Jāmī", "Sayings recorded by his disciples (Malfūẓāt)"],
     shrine: "samarkand",
     biography: [
       "Khwāja ʿUbaydullāh Aḥrār emerged from the Tashkent region and made Samarkand a centre of Naqshbandi teaching, patronage, and public life. He was not only a spiritual teacher: landholding, endowments, correspondence, and mediation connected his household to the politics of the Timurid world.",
       "His career shows how a Sufi master could act in markets, courts, and rural estates while insisting on service to the community. It is a major case study in the social history of Central Asian Sufism.",
+      "Two new Atlas translations let him speak for himself. Silsilat al-ʿārifīn, by his disciple Muḥammad Qāḍī, records his table talk; the collected Aḥwāl wa sukhanān adds two books of sayings, his letters to rulers and to Nawāʾī and Jāmī, and a book of wonders. He explains there that he turned to farming after seeing a shaykh's table fed from public endowments in Herat, and that the world, once allowed in, \"took hold entirely\". He told his visitors: \"we are farmers and know nothing but farming.\"",
     ],
     contributions: [
       "Built a powerful Timurid-era network of disciples, endowments, and correspondence.",
@@ -546,7 +552,7 @@ export const masters: Master[] = [
     impact:
       "Timurid-era master whose social and political influence extended from Herat to Kashgar.",
     sources:
-      "Jo-Ann Gross, The Waqf Documents of Khwāja ʿUbayd Allāh Aḥrār; Rashaḥāt ʿAyn al-Ḥayāt; Timurid-era sources.",
+      "Atlas translations: Muḥammad Qāḍī, Silsilat al-ʿārifīn; Aḥrār, Aḥwāl wa sukhanān (sayings, letters, Khawāriq-i ʿādāt); Rashaḥāt ʿayn al-ḥayāt; Jāmī, Nafaḥāt al-uns. Jo-Ann Gross, The Waqf Documents of Khwāja ʿUbayd Allāh Aḥrār.",
   },
   {
     slug: "sayf-al-din-bakharzi",
@@ -762,16 +768,17 @@ export const masters: Master[] = [
     slug: "sayyid-amir-kulal",
     name: "Sayyid Amīr Kulāl",
     variants: ["Amir Kulal", "Amir Kulyal"],
-    dates: "c. 1281–1370 CE; traditional chronology",
+    dates: "d. 8 Jumādā I 772 AH (November 1370 CE), per his family history; birth date traditional",
     region: "Sukhar, near Bukhara",
     order: "khwajagan",
     teachers: ["muhammad-baba-samasi"],
     students: ["bahauddin-naqshband"],
     teachings: ["Training through service", "Adab, endurance, and companionship"],
-    works: ["Teachings preserved in later Naqshbandi literature"],
+    works: ["Last counsels preserved in the Maqāmāt-i Amīr Kulāl, by his great-grandson"],
     biography: [
       "Sayyid Amīr Kulāl is one of the most tangible presences in the Khwajagan landscape. His shrine near Bukhara remains a place where spiritual memory, craft, and pilgrimage meet. Later accounts present him as the principal human teacher of Baha al-Din Naqshband, shaping the future master through companionship, discipline, and a life close to ordinary people.",
       "This is a master whose language is practical: the heart is formed through service, steadiness, and fidelity to adab. In that sense, his legacy is not only a link in a chain; it is a proposal for how authority should feel in human life.",
+      "His great-grandson Mawlānā Shihāb al-Dīn wrote the family's own account of him, now translated in the Atlas Library. It remembers a wrestler and potter of Sūkhār who refused Tīmūr's offer of a province, a city and even his own village; whose last counsels bound his followers to knowledge, the Law and the lawful morsel; and who chose his son Amīr Ḥamza, not Naqshband, to sit in his place. He died at dawn on Thursday 8 Jumādā I 772, and Mawlānā ʿĀrif and Naqshband laid him in the earth at Sūkhār.",
     ],
     contributions: [
       "Served as Baha al-Din Naqshband’s principal teacher in early Naqshbandi sources.",
@@ -789,7 +796,7 @@ export const masters: Master[] = [
     impact:
       "The great teacher at the threshold of the Naqshbandiyya, still encountered through a living Bukhara shrine landscape.",
     sources:
-      "Encyclopaedia Iranica, “Baha-al-Din Naqshband”; early Naqshbandi hagiography; Uzbek heritage documentation for the Amir Kulal mausoleum.",
+      "Atlas translations: Shihāb al-Dīn, Maqāmāt-i Amīr Kulāl; Bāqir, Maqāmāt-i Khwāja Naqshband; Jāmī, Nafaḥāt al-uns. Encyclopaedia Iranica, “Baha-al-Din Naqshband”; Uzbek heritage documentation for the Amir Kulal mausoleum.",
   },
   {
     slug: "yaqub-charkhi",
@@ -798,13 +805,14 @@ export const masters: Master[] = [
     dates: "d. 1447 CE",
     region: "Charkh, Logar; Herat and Transoxiana",
     order: "naqshbandiyya",
-    teachers: ["bahauddin-naqshband"],
+    teachers: ["bahauddin-naqshband", "ala-al-din-attar"],
     students: ["khwaja-ahrar"],
     teachings: ["Qur'anic commentary and inward remembrance", "A bridge between Bukhara and Herat"],
-    works: ["Tafsīr-i Charkhī", "Risāla on dhikr"],
+    works: ["Tafsīr-i Charkhī", "Risāla-yi Unsiyya (Atlas translation)", "Sharḥ-i Asmāʾ, Ḥawrāʾiyya, Abdāliyya and other short treatises"],
     biography: [
       "Yaʿqūb Charkhī carried the Naqshbandi current from the Bukhara world into the Persianate courts and scholarly circles of Herat. He was a teacher, commentator, and careful interpreter of the path, giving written shape to a tradition often carried through intimate speech and companionship.",
       "For a modern reader, his importance is that of a bridge: he shows how an inward discipline entered the world of Qur'anic commentary, literature, and public learning without losing its attention to the heart.",
+      "He came to Naqshband as a young scholar already licensed to give legal opinions in Bukhara, and was told to wait a night while the masters decided whether to accept him. After Naqshband's death he kept the company of ʿAlāʾ al-Dīn ʿAṭṭār. His Unsiyya, now in the Atlas Library, treats purity, the remembrance of the heart and the company of the shaykh, and ends with sayings he heard from Naqshband and ʿAṭṭār.",
     ],
     contributions: [
       "Wrote influential works on Qur'anic interpretation and remembrance.",
@@ -822,7 +830,7 @@ export const masters: Master[] = [
     impact:
       "A literary and scholarly transmitter who gave the early Naqshbandi teaching a durable Persian textual form.",
     sources:
-      "Yaqub Charkhi's surviving writings; later Naqshbandi sources; studies of Timurid Herat and early Naqshbandiyya.",
+      "Atlas translations: Charkhī, Risāla-yi Unsiyya; Bāqir, Maqāmāt-i Khwāja Naqshband; Jāmī, Nafaḥāt al-uns; Silsilat al-ʿārifīn. Studies of Timurid Herat and early Naqshbandiyya.",
   },
   {
     slug: "abd-al-rahman-jami",
@@ -862,6 +870,129 @@ export const masters: Master[] = [
       "The poet and historian of Sufi memory whose work made Central Asian spiritual culture legible far beyond its own cities.",
     sources:
       "Jami's own works; Timurid biographical sources; modern scholarship on Persian literature and Naqshbandiyya.",
+  },
+  {
+    slug: "ala-al-din-attar",
+    name: "ʿAlāʾ al-Dīn ʿAṭṭār",
+    variants: ["Khwāja ʿAlāʾ al-Dīn Muḥammad ʿAṭṭār", "Alauddin Attar"],
+    dates: "d. 802 AH / 1400 CE",
+    region: "Bukhara; Chaghāniyān",
+    order: "naqshbandiyya",
+    teachers: ["bahauddin-naqshband"],
+    students: ["yaqub-charkhi"],
+    teachings: ["Training seekers on the master's behalf", "Vigilance against the self", "Company as the means of the path"],
+    works: ["Sayings preserved at the end of Charkhī's Unsiyya and in the Rashaḥāt"],
+    biography: [
+      "ʿAlāʾ al-Dīn ʿAṭṭār was Naqshband's son-in-law and chief deputy. Naqshband kept him close in his early days, \"so that the wolf does not eat him; the wolf of the self lies in ambush\", and later handed many seekers to his training, saying that ʿAlāʾ al-Dīn had lightened his load a great deal.",
+      "After Naqshband's death his circle carried the line on. Yaʿqūb Charkhī, Niẓām al-Dīn Khāmūsh and many others were trained in his company, and through them the way passed to Saʿd al-Dīn Kāshgharī, Jāmī and Khwāja Aḥrār.",
+    ],
+    contributions: [
+      "Held the Naqshbandī circle together in the generation after its founder.",
+      "Trained Yaʿqūb Charkhī, the master of Khwāja Aḥrār.",
+      "Left sayings on aspiration, visions and the lawful morsel that his disciples wrote down.",
+    ],
+    tomb: {
+      name: "Tomb tradition of Khwāja ʿAlāʾ al-Dīn ʿAṭṭār",
+      location: "Chaghāniyān, in the upper Surkhan Darya valley, southern Uzbekistan",
+      geography:
+        "The early sources say he died in Chaghāniyān. The local shrine tradition is recorded here as tradition until heritage documentation is collated.",
+    },
+    evidence:
+      "His place as Naqshband's deputy is attested by several independent early sources; the miracle stories about him belong to hagiography.",
+    impact: "Naqshband's chief deputy, through whom the early Naqshbandī circle passed to Charkhī, Jāmī's masters and Aḥrār.",
+    sources:
+      "Atlas translations: Jāmī, Nafaḥāt al-uns; Bāqir, Maqāmāt-i Khwāja Naqshband; Charkhī, Unsiyya; Rashaḥāt ʿayn al-ḥayāt.",
+  },
+  {
+    slug: "muhammad-parsa",
+    name: "Khwāja Muḥammad Pārsā",
+    variants: ["Muhammad Parsa", "Khwāja Pārsā"],
+    dates: "d. 822 AH / 1420 CE, at Medina",
+    region: "Bukhara",
+    order: "naqshbandiyya",
+    teachers: ["bahauddin-naqshband"],
+    teachings: ["The masters' sayings as a body of knowledge", "Law and path held together", "Reticence and humility in leadership"],
+    works: ["Qudsiyya (the sayings of Naqshband)", "Faṣl al-khiṭāb", "Taḥqīqāt and other works"],
+    biography: [
+      "Muḥammad Pārsā was the great scholar of Naqshband's circle in Bukhara. Naqshband handed him the trust he had received from the Khwājagān and said in his last illness: \"The purpose of our appearing and our existence is his existence.\" Pārsā gathered his master's sayings in the Qudsiyya and wrote the vast Faṣl al-khiṭāb, both translated in the Atlas Library.",
+      "He was famously reluctant to take disciples. Asked why, he answered: \"We who have seen the attraction and the powers of disposal of the great Khwāja, how can we take up this great work? We are ashamed of ourselves.\" He died on pilgrimage in Medina in 822/1420.",
+    ],
+    contributions: [
+      "Preserved Naqshband's teaching in written form in the Qudsiyya.",
+      "Wrote the Faṣl al-khiṭāb, the great compendium of the early Naqshbandī library.",
+      "Joined the authority of a Bukhara jurist to the authority of the path.",
+    ],
+    tomb: {
+      name: "Grave of Khwāja Muḥammad Pārsā",
+      location: "Medina, Arabia (al-Baqīʿ tradition)",
+      geography: "He died on pilgrimage; his memory in Bukhara is carried by his books and his family.",
+    },
+    evidence:
+      "His works survive and his life is well attested in the Rashaḥāt, the Nafaḥāt and the Silsilat al-ʿārifīn.",
+    impact: "The scholar who gave Naqshband's teaching its first books.",
+    sources:
+      "Atlas translations: Pārsā, Qudsiyya and Faṣl al-khiṭāb; Jāmī, Nafaḥāt al-uns; Silsilat al-ʿārifīn; Maqāmāt-i Amīr Kulāl; Bāqir, Maqāmāt-i Khwāja Naqshband.",
+  },
+  {
+    slug: "ahmad-kasani",
+    name: "Makhdūm-i Aʿẓam Aḥmad Kāsānī",
+    variants: ["Makhdumi Azam", "Aḥmad Khwājagī Kāsānī"],
+    dates: "866–949 AH / 1461–1542 CE",
+    region: "Kāsān (Ferghana); Dahbīd, near Samarqand",
+    order: "naqshbandiyya",
+    teachers: ["Mawlānā Muḥammad Qāḍī, author of Silsilat al-ʿārifīn"],
+    teachings: ["The meaning of the formula of unity", "Three stages of forgetting (Q 18:24)", "Remembrance kept hidden and constant"],
+    works: ["Risāla dar bayān-i dhikr (Atlas translation)", "Many short Persian treatises"],
+    biography: [
+      "Aḥmad Kāsānī, called Makhdūm-i Aʿẓam, \"the Greatest Master\", was the leading Naqshbandī of the Shaybanid age. He was trained by Mawlānā Muḥammad Qāḍī, a disciple of Khwāja Aḥrār, and taught at Dahbīd near Samarqand, where his tomb complex still stands.",
+      "His treatise on remembrance, now in the Atlas Library, explains why \"There is no god but God\" is the best formula and reads the verse \"And remember your Lord when you forget\" as three stages: forgetting what is other than God, forgetting oneself, and at last forgetting even one's own selflessness. It quotes a quatrain by the Shaybanid ruler ʿUbaydallāh Khān, a sign of how close the master stood to the court in Bukhara.",
+      "His descendants, the Khwājas of Kashgar, carried the Naqshbandiyya into East Turkestan.",
+    ],
+    contributions: [
+      "Carried Aḥrār's line into the Shaybanid sixteenth century.",
+      "Wrote short Persian treatises that made Naqshbandī teaching portable.",
+      "Founded the family of the Kashgar Khwājas.",
+    ],
+    tomb: {
+      name: "Makhdumi Azam complex",
+      location: "Dahbed (Dahbīd), near Samarkand, Uzbekistan",
+      geography: "On the Zarafshan plain north of Samarqand, on the old roads between Samarqand and Bukhara.",
+    },
+    evidence:
+      "His treatises survive in many manuscripts; dates and family history are documented in later Naqshbandī sources.",
+    impact: "The Shaybanid-era master whose line reached from Samarqand to Kashgar.",
+    sources:
+      "Atlas translation: Kāsānī, Risāla dar bayān-i dhikr (ed. Ṣādiqī, Pazhūhishnāma-yi ʿirfān, 2010); Silsilat al-ʿārifīn.",
+  },
+  {
+    slug: "nizam-al-din-awliya",
+    name: "Niẓām al-Dīn Awliyāʾ",
+    variants: ["Nizamuddin Auliya", "Sulṭān al-Mashāyikh", "Maḥbūb-i Ilāhī"],
+    dates: "c. 636–725 AH / c. 1238–1325 CE",
+    region: "Badaun; Delhi",
+    order: "chishtiyya",
+    teachers: ["Farīd al-Dīn Ganj-i Shakar"],
+    teachings: ["Repentance and the hidden friends of God", "Love and service of people", "Samāʿ within the bounds of the Law"],
+    works: ["His table talk, Fawāʾid al-fuʾād, recorded by Amīr Ḥasan Sijzī"],
+    biography: [
+      "Niẓām al-Dīn Awliyāʾ was the great Chishtī master of Delhi. For over half a century his lodge at Ghiyāthpur was open to rulers, poets and the poor alike, and his disciples included Amīr Khusraw and Amīr Ḥasan Sijzī.",
+      "From 707/1308 Amīr Ḥasan wrote down what he heard in the master's gatherings. The first volume of this Fawāʾid al-fuʾād is now in the Atlas Library. It opens with Niẓām al-Dīn's words on repentance: \"The penitent is equal to the God-fearing.\" The Chishtiyya is not a Central Asian order, but it shares the Khurasani inheritance, and its open embrace of samāʿ is the clearest contrast to the silent way of the Khwājagān.",
+    ],
+    contributions: [
+      "Made the Chishtiyya the most loved Sufi order of the Delhi Sultanate.",
+      "His table talk created a new genre of Persian Sufi literature, the malfūẓāt.",
+      "Trained Amīr Khusraw, the father of Indo-Persian devotional music.",
+    ],
+    tomb: {
+      name: "Dargah of Hazrat Nizamuddin",
+      location: "Nizamuddin, Delhi, India",
+      geography: "Beside the old Ghiyāthpur lodge on the Yamuna, now inside the city of Delhi.",
+    },
+    evidence:
+      "His life is very well documented, above all by Fawāʾid al-fuʾād, which is dated session by session.",
+    impact: "The Chishtī master of Delhi whose recorded table talk is a model of Persian Sufi teaching.",
+    sources:
+      "Atlas translation: Amīr Ḥasan Sijzī, Fawāʾid al-fuʾād, vol. 1 (ed. Laṭīf Malik, Lahore, 1966).",
   },
 ];
 
