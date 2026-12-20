@@ -17,7 +17,7 @@ export const witnessStatusNote =
 
 export const masterWitnesses: Record<string, MasterWitnessSet> = {
   "yusuf-hamadani": {
-    summary: "Jāmī's Nafaḥāt gives Hamadānī's learned beginnings in Baghdad and his turn to discipline, and names the four deputies who held his place in turn: Barqī, Andāqī, Yasawī and Ghijduwānī. Silsilat al-ʿārifīn and the family history of Amīr Kulāl repeat the same succession, so three independent witnesses now agree on the common root of the Yasawī and Khwājagān lines.",
+    summary: "Jāmī's Nafaḥāt gives Hamadānī's learned beginnings in Baghdad and his turn to discipline, and names the four deputies who held his place in turn: Barqī, Andāqī, Yasawī and Ghijduwānī. Silsilat al-ʿārifīn and the family history of Amīr Kulāl repeat the same succession, so three witnesses now agree on the common root of the Yasawī and Khwājagān lines.",
     witnesses: [
       {
         work: "Jāmī, Nafaḥāt al-uns",
@@ -30,12 +30,12 @@ export const masterWitnesses: Record<string, MasterWitnessSet> = {
         edition: "nafahat-central-asia",
         ref: "Nafaḥāt al-uns, lithograph p. 339",
         text: "The deputies of Khwāja Yūsuf Hamadānī (God Most High sanctify his secret) are four: Khwāja ʿAbdallāh Barqī, Khwāja Ḥasan Andāqī, Khwāja Aḥmad Yasawī and Khwāja ʿAbd al-Khāliq Ghijduwānī (God Most High sanctify their secrets). After Khwāja Yūsuf, each of these four in turn held the place of summoning [others to God], and the other deputies stayed in his service out of courtesy.",
-        note: "The same succession is told in Silsilat al-ʿārifīn and in the Maqāmāt-i Amīr Kulāl: three independent witnesses to the shared root of the Yasawī and Khwājagān lines.",
+        note: "The same succession is told in Silsilat al-ʿārifīn and in the Maqāmāt-i Amīr Kulāl: three witnesses to the shared root of the Yasawī and Khwājagān lines.",
       },
     ],
   },
   "abd-al-khaliq-ghujdawani": {
-    summary: "The new translations show how later generations remembered Ghijduwānī: Jāmī on the heart-remembrance he received from Khiḍr, Aḥrār quoting his saying \"Our way is seclusion in society\" a century and a half later, and Amīr Kulāl's family sending its readers to his writings as the summary of the path.",
+    summary: "The new translations show how later generations remembered Ghijduwānī: Jāmī on the heart-remembrance he received from Khiḍr, Aḥrār quoting his saying \"Our way is seclusion in society\" some two and a half centuries later, and Amīr Kulāl's family sending its readers to his writings as the summary of the path.",
     witnesses: [
       {
         work: "Jāmī, Nafaḥāt al-uns",
@@ -48,7 +48,7 @@ export const masterWitnesses: Record<string, MasterWitnessSet> = {
         edition: "silsilat-al-arifin",
         ref: "Silsilat al-ʿārifīn, p. 125",
         text: "He said: \"Khwāja ʿAbd al-Khāliq Ghijduwānī (God hallow his secret) said: 'Our way is seclusion in society (khalwat dar anjuman).' Khwāja Awliyāʾ, one of Khwāja ʿAbd al-Khāliq's deputies, used to say: 'Seclusion in society means that through the domination of the inward connection, if, let us suppose, one goes into the bazaar, one hears no sound.'\"",
-        note: "Khwāja Aḥrār quoting Ghijduwānī, a century and a half later.",
+        note: "Khwāja Aḥrār quoting Ghijduwānī, some two and a half centuries later.",
       },
       {
         work: "Jāmī, Nafaḥāt al-uns",
@@ -59,20 +59,21 @@ export const masterWitnesses: Record<string, MasterWitnessSet> = {
     ],
   },
   "arif-riwgari": {
-    summary: "Jāmī names Rīwgarī among Ghijduwānī's four deputies and the one through whom Naqshband's chain runs. Amīr Kulāl's great-grandson lists him in the same place in his family chain.",
+    summary: "Jāmī names Rīwgarī among Ghijduwānī's three deputies and the one through whom Naqshband's chain runs. Amīr Kulāl's great-grandson lists him in the same place in his family chain.",
     witnesses: [
       {
         work: "Jāmī, Nafaḥāt al-uns",
         edition: "nafahat-central-asia",
         ref: "Nafaḥāt al-uns, lithograph p. 341",
-        text: "Khwāja ʿAbd al-Khāliq had four deputies: Khwāja Aḥmad Ṣiddīq, Khwāja ʿĀrif Rīwgarī, Khwāja Awliyā-yi Kalān, and [a fourth]. … The chain of discipleship of his lordship Khwāja Bahāʾ al-Ḥaqq wa-l-Dīn Naqshband (God Most High have mercy on him) goes back from this group to Khwāja ʿĀrif.",
+        text: "Khwāja ʿAbd al-Khāliq had three deputies: Khwāja Aḥmad Ṣiddīq, Khwāja ʿĀrif Rīwgarī and Khwāja Awliyā-yi Kalān. … The chain of discipleship of his lordship Khwāja Bahāʾ al-Ḥaqq wa-l-Dīn Naqshband (God Most High have mercy on him) goes back from this group to Khwāja ʿĀrif.",
+        note: "The lithograph names three deputies; the later Rashaḥāt adds a fourth, Sulaymān Karmīnī.",
       },
       {
         work: "Shihāb al-Dīn, Maqāmāt-i Amīr Kulāl",
         edition: "maqamat-amir-kulal",
         ref: "Maqāmāt-i Amīr Kulāl, printed p. 116",
         text: "His devotion was to that intimate of the divine secrets, Khwāja ʿĀrif Riwgarī.",
-        note: "Line of the chain written down by Amīr Kulāl's great-grandson, an independent family witness.",
+        note: "Line of the chain written down by Amīr Kulāl's great-grandson, a family witness.",
       },
     ],
   },
@@ -131,7 +132,7 @@ export const masterWitnesses: Record<string, MasterWitnessSet> = {
     ],
   },
   "sayyid-amir-kulal": {
-    summary: "Two new sources change what we can say about Amīr Kulāl. His great-grandson's Maqāmāt gives the family's own history: the potter of Sūkhār, his last counsels on knowledge and the Law, his refusal of Tīmūr's gifts, the exact day of his death in 772 (1370) and his burial by Mawlānā ʿĀrif and Naqshband. Bāqir and Jāmī tell the same years from Naqshband's side. Read the two together in the essay \"Two memories of one master\".",
+    summary: "Two new sources change what we can say about Amīr Kulāl. His great-grandson's Maqāmāt gives the family's own history: the potter of Sūkhār, his last counsels on knowledge and the Law, the family's story of his refusal of Tīmūr's gifts, the exact day of his death in 772 (1370) and his burial by Mawlānā ʿĀrif and Naqshband. Bāqir and Jāmī tell the same years from Naqshband's side. Read the two together in the essay \"Two memories of one master\".",
     witnesses: [
       {
         work: "Shihāb al-Dīn, Maqāmāt-i Amīr Kulāl",

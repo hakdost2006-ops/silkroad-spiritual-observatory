@@ -25,6 +25,93 @@ export const journalCategories = [
 
 export const journalArticles: JournalArticle[] = [
   {
+    "slug": "why-khwaja-ahrar-farmed",
+    "title": "“We are farmers”: why Khwāja Aḥrār chose the plough over the patron",
+    "dek": "The greatest Naqshbandi master of the fifteenth century was also one of the largest landowners of Transoxiana. His own sayings, now translated, explain why he chose to farm, what it cost him, and why his followers were told to hide their path inside ordinary work.",
+    "date": "2026-12-20",
+    "category": "Masters",
+    "readingMinutes": 8,
+    "published": true,
+    "body": [
+      {
+        "paragraphs": [
+          "Khwāja ʿUbaydallāh Aḥrār (1404–1490) is remembered in two ways that seem hard to join. To the Naqshbandi order he is the master who carried the silent path of Bahāʾ al-Dīn Naqshband to the centre of Timurid life in Samarqand. To historians he is also one of the great landholders of his age, whose farms, orchards and endowments are documented in deeds and letters that still survive. How did a Sufi master become a farmer on that scale, and what did he think he was doing?",
+          "Two books written by people who sat with him answer in his own words. The Silsilat al-ʿārifīn by Mawlānā Muḥammad Qāḍī, his disciple, and the collected sayings in Aḥwāl wa sukhanān both preserve his explanation. Both are now in our translation, in draft."
+        ]
+      },
+      {
+        "heading": "A hot day at Gāzurgāh",
+        "paragraphs": [
+          "Aḥrār traced the decision to one day in Herat when he was a young seeker. It was Ramaḍān and very hot. He went to sit with a famous shaykh who was in retreat at the shrine of Khwāja ʿAbdallāh Anṣārī at Gāzurgāh. The crowd was so large that there was no shade left, so he sat in the sun all day, pouring water on his clothes to stay cool. At sunset everyone broke the fast together.",
+          "The next day he learned where the meal had come from. In the words of the Silsila: “it came out that the food assigned for the shaykh and his companions had been assigned from the public endowments. I was greatly pained at seeing this. Seeing such things was what moved me to concern myself with farming, to bind myself to means and to set my hand to the world.”",
+          "The collection of his sayings gives the same reason in a single sentence: “the reason [I took up] farming and worldly means was that the shaykhs of Herat needed to humour the amirs and rulers and accepted their gifts. This manner was very hard for me and did not seem good.”",
+          "This is the heart of it. Aḥrār did not farm because he despised the spiritual life or because he loved wealth. He farmed so that he would never have to eat at a patron's table, or live on funds set aside for the poor."
+        ]
+      },
+      {
+        "heading": "Hiding the path inside work",
+        "paragraphs": [
+          "The choice became a rule for his circle. The Khwājagān before him had already held that the seeker should be inwardly with God while outwardly among people. Aḥrār made ordinary earning the very place where that inner life was kept hidden: “our belief is that people should hide their way in the way of earning and farming. Some people have thought earning a hindrance, have withdrawn their hands from it and chosen the way of seclusion and cutting off. Since this way is not our belief, their affair does not prosper.”",
+          "He gave his friends two honest options. Either “they accept something from a lawful source and busy themselves with farming, and guard themselves in all their occupations, as is the way of the poor of the house of the Khwājagān”, or they give themselves up entirely and lose their own wants in the service of another. What he did not allow was the middle path of living on other people's gifts while calling it renunciation.",
+          "Work, in this view, does not interrupt the inner life; it tests it. Even a quarrel over a field could be a lesson. The Silsila records his description of the Khwājagān way: “if, say, someone is a farmer and quarrels with his partners over farming, his quarrel should be outward only; inwardly there should be no quarrel at all.”",
+          "He could even find the divine names at the dinner table. Eating bread, he remarked that it was tasty, and asked how it could not be, “when it is the place where the name al-Qayyūm, 'the Self-Subsisting Sustainer,' appears, just as farmers are the places where the name al-Razzāq, 'the Provider,' appears?”"
+        ]
+      },
+      {
+        "heading": "“We are farmers”",
+        "paragraphs": [
+          "Aḥrār also used farming as a picture of how a master's company works. Some came to him hoping that, one day, a spiritual gift would simply be handed to them. He refused that hope plainly: “Whoever profits now, in cash, from our company and sitting with us, may it be blessed for him. But if he is waiting for something to reach him from us [later], tell him not to trouble himself in vain, for we are farmers and know nothing but farming. Credit is nothing; one must cling to cash.”",
+          "A farmer does not sell promises. He works the field in front of him and gathers what grows. In the same passage Aḥrār says that, as a young man, he had gone from master to master believing that a perfect man's glance would do the work for him, and found instead that “the work had fallen to me: I must strive”. Company with the masters was real, but it had to be received now, in the present, and it could not replace one's own effort."
+        ]
+      },
+      {
+        "heading": "What the choice cost",
+        "paragraphs": [
+          "Aḥrār did not pretend that the world could be handled without risk. In the same passage where he tells the Gāzurgāh story, he adds a frank admission: “But once I had allowed the world, it took hold entirely, and harm reached the household of my children and companions. In the end it became clear that the great ones gave up the world because of these accidents.”",
+          "Not everyone accepted his position either. The Silsila records a rival shaykh who wrote to a Timurid amir complaining that “a man whose buying and selling, farming and agriculture are not straight by the law of the Sharīʿa should have so much weight in your hearts”. The book answers with Aḥrār's anger and a hagiographic story of the critic's downfall; we read that ending as the loyalty of a disciple, not as history. But the complaint itself is worth noticing. Aḥrār's wealth was an open question even in his lifetime."
+        ]
+      },
+      {
+        "heading": "Wealth as a shield for others",
+        "paragraphs": [
+          "What made the choice more than a private scruple was what Aḥrār did with the standing it gave him. Because he did not depend on rulers, he could ask things of them. The best known case is the tamghā, a Mongol-era trade tax that the jurists counted unlawful. He once asked Sultan Abū Saʿīd to excuse a single man from it, and then reproached himself for asking so little: “For the tamghā is unlawful to take from anyone. What befitted a high aspiration was to have asked for all of it.” According to the Silsila, the sultan soon after remitted the tax.",
+          "His letters to princes, also in our translation, use the same freedom. A master who eats from his own field can tell a sultan the truth."
+        ]
+      },
+      {
+        "heading": "Reading Aḥrār today",
+        "paragraphs": [
+          "For readers who come to Sufism through stories of renunciation, Aḥrār can be a surprise. His path did not run away from fields, markets and courts; it ran through them. The masters before him had said that the seeker should be alone in the crowd. Aḥrār showed what that could mean in the economy of a whole region: to work, to own, to trade and to govern, while keeping the heart where it belongs and refusing to live on what belongs to the poor.",
+          "His own warning stands beside that ideal. The world, once allowed in, takes hold. Aḥrār's sayings are worth reading precisely because he kept both truths in view.",
+          "Both books are draft translations awaiting our editor's review. Quotations are from our own translations of the Persian."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "Khwāja ʿUbaydallāh Aḥrār",
+        "href": "/masters/khwaja-ahrar"
+      },
+      {
+        "label": "The Chain of the Gnostics (edition)",
+        "href": "/editions/silsilat-al-arifin"
+      },
+      {
+        "label": "The Sayings, Letters and Wonders of Khwāja Aḥrār (edition)",
+        "href": "/editions/ahwal-ahrar"
+      },
+      {
+        "label": "The Naqshbandiyya",
+        "href": "/orders/naqshbandiyya"
+      }
+    ],
+    "sources": [
+      "Mawlānā Muḥammad Qāḍī, Silsilat al-ʿārifīn, pp. 140 (the farmer's quarrel), 147–148 (the tamghā), 180 (“we are farmers”), 245 (Gāzurgāh and the turn to farming), 279 (a critic's letter). Sufi Atlas draft translation.",
+      "Aḥwāl wa sukhanān-i Khwāja ʿUbaydallāh Aḥrār, ed. ʿĀrif Nawshāhī: first collection of sayings, saying 278 (printed p. 210); second collection, sayings 54, 88 and 145 (printed pp. 514, 522, 534). Sufi Atlas draft translation.",
+      "Further reading: Jo-Ann Gross and Asom Urunbaev, The Letters of Khwāja ʿUbayd Allāh Aḥrār and his Associates (Brill, 2002), on his estates and correspondence."
+    ]
+  },
+  {
     "slug": "amir-kulal-and-naqshband-two-memories",
     "title": "Amīr Kulāl and Naqshband: two memories of one bond",
     "dek": "Two fifteenth-century books tell how the potter-saint of Sūkhār trained, tested and finally let go of Bahāʾ al-Dīn Naqshband. One was written by Naqshband's followers, the other by Amīr Kulāl's great-grandson. Read side by side, they share the same stories and part ways on what those stories meant.",

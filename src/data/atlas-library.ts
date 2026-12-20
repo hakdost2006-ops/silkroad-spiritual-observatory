@@ -377,7 +377,7 @@ export const libraryWorks: LibraryWork[] = [
       ref: "Second Aim, printed pp. 39 and 53",
       paragraphs: [
         "Our Khwāja owned no house; he lived like a stranger in a borrowed one. In winter there was rubbish in his house and mosque, and in summer an old reed mat and a broken jug. He had no maidservant and no manservant, and when he was asked the meaning of this he said: \"Lordship does not sit right with servanthood.\"",
-        "Again he asked: \"In your way are there loud dhikr, retreat and samāʿ?\" The Khwāja said: \"No.\" Again he said: \"Then on what is your way built?\" He said: \"Awareness in the breath (hūsh dar dam) and retreat in the crowd (khalwat dar anjuman); travel in the homeland; outwardly with creatures, inwardly with God, majestic is His majesty",
+        "Again he asked: \"In your way are there loud dhikr, retreat and samāʿ?\" The Khwāja said: \"No.\" Again he said: \"Then on what is your way built?\" He said: \"Awareness in the breath (hūsh dar dam) and retreat in the crowd (khalwat dar anjuman); travel in the homeland; outwardly with creatures, inwardly with God, majestic is His majesty.\"",
       ],
     },
     related: [
