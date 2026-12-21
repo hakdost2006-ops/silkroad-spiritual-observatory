@@ -25,6 +25,178 @@ export const journalCategories = [
 
 export const journalArticles: JournalArticle[] = [
   {
+    "slug": "loud-and-silent-remembrance",
+    "title": "Loud and silent: how the masters argued about remembrance and music",
+    "dek": "Yasawīs remembered God aloud, Naqshband in silence, and the Chishtīs of Delhi with music. The new translations let these schools speak for themselves, and show that the old argument was conducted with more courtesy than its reputation suggests.",
+    "date": "2026-12-20",
+    "category": "Schools",
+    "readingMinutes": 8,
+    "published": true,
+    "body": [
+      {
+        "paragraphs": [
+          "Every Sufi path is built around dhikr, the remembrance of God. But the paths of Central Asia and India disagreed sharply about its outward form. Should the names of God be said aloud, in a circle, or held silently in the heart? Should the gathering include samāʿ, listening to poetry sung to music, or should music be kept out of the lodge altogether?",
+          "These questions divided the Yasawiyya from the Naqshbandiyya, and both of them from the Chishtiyya of Delhi. Several of the books we have just translated record the argument from the inside. This article describes what they say. It is history, not instruction: we describe practices as the sources describe them, and do not teach them."
+        ]
+      },
+      {
+        "heading": "Yasawī and the scholar who came to object",
+        "paragraphs": [
+          "The loud remembrance (dhikr-i jahr) was the mark of Khwāja Aḥmad Yasawī's followers in the Turkic lands. Its opponents called it an innovation. A story told in Khwāja Aḥrār's circle, and preserved in the Aḥwāl wa sukhanān, shows how the Naqshbandis themselves remembered this dispute.",
+          "Ṣūfī Muḥammad Dānishmand, “a very knowledgeable and God-fearing man”, heard that Yasawī had set people to the loud remembrance, and “it came into his mind to go and stop the Sultan from this, because it was an innovation.” He never delivered his objection. Yasawī, the story says, knew he was coming, and by the time they met the scholar had become his disciple. Aḥrār's circle used the story to explain the old saying that Yasawī had “one and a half disciples”: Dānishmand was the whole one.",
+          "It is worth noticing who is telling the story. Aḥrār's order practised silent remembrance. Yet his circle told a story in which the critic of loud remembrance is won over, not vindicated."
+        ]
+      },
+      {
+        "heading": "Naqshband in a loud circle",
+        "paragraphs": [
+          "Naqshband himself was trained in a circle that remembered God aloud. Bāqir's life of Naqshband describes the companions of his first master, Sayyid Amīr Kulāl, through the eyes of a sceptic: “Among your companions we see only that on Monday and Friday evenings they keep to the duty (wazīfa) of loud dhikr.” Amīr Kulāl's answer was that the people of perfection were sitting there, but the critic could not see them.",
+          "Naqshband, guided by what Bāqir describes as a vision of the earlier master ʿAbd al-Khāliq Ghijduwānī, held to the silent form instead. This difference set him apart from his teacher's circle and later became the mark of his order. Bāqir does not hide the friction it caused. He even records that, at a time when Naqshband was busy enforcing the Law, a party of scholars rode to Amīr Kulāl's village of Sūkhār to object to the loud form, and that the Amīr agreed to stop.",
+          "Yet the same book closes the story with reconciliation. On his deathbed, Bāqir says, Amīr Kulāl sent his companions to follow Naqshband. When they objected that Naqshband “has not followed you in loud dhikr”, the old master answered that what passed over Naqshband was “certainly founded on a wisdom from God”."
+        ]
+      },
+      {
+        "heading": "“I do not do this, and I do not deny it”",
+        "paragraphs": [
+          "Music was a separate question. Here too the sources are more nuanced than the later stereotype of the austere Naqshbandi.",
+          "Khwāja Aḥrār, in the Silsilat al-ʿārifīn, recalls an old man from Khwārazm who had kept Naqshband's company but loved dance and music. He and his friends once brought a singer, a drum and a flute into Naqshband's gathering, to see what he would say. Naqshband stayed, did not forbid it, and said: “I do not do this, and I do not deny it.”",
+          "Aḥrār then explains, in the same passage, why some of the later shaykhs had allowed samāʿ. Disciples worn down by discipline, he says, sometimes fall into weariness and despair; music of “the lawful kind” could lift that weariness so that “they might return to their works with fresh, intense longing and keen delight.” It could also break through the dry spells of the path, when “the sharpness of longing wanes in long separation.” This is a description of other people's reasons, not a recommendation. But it is offered with understanding, not contempt."
+        ]
+      },
+      {
+        "heading": "A family that said no",
+        "paragraphs": [
+          "Amīr Kulāl's own descendants took a firmer line. In the family history written by his great-grandson, the dying master's testament warns his companions: “You must not attend gatherings of samāʿ, that is, of dancers, and you must not sit with them, for the company of that crowd kills the heart, because that crowd has no true state.”",
+          "Even here there is a qualification. The true man of state, the testament goes on, is one who would not notice if a knife were plunged into him during samāʿ. The objection is to imitation, to people who dance without having the state that dancing is supposed to express."
+        ]
+      },
+      {
+        "heading": "Delhi: music as a gift",
+        "paragraphs": [
+          "In Delhi, in the early fourteenth century, around the time Naqshband was born, the Chishtī master Niẓām al-Dīn Awliyāʾ was teaching a different view. His table talk, the Fawāʾid al-fuʾād, which we have begun to translate, treats samāʿ as one of the ways divine blessing reaches a person. In recitation and in samāʿ, he says, “a blessedness is gained, and it is of three kinds: lights (anwār), states (aḥwāl) and traces (āthār).” Lights touch the spirit, states the heart, and traces the limbs.",
+          "Niẓām al-Dīn was generous to those who did not share his taste. He repeated a remark of the great Central Asian master Najm al-Dīn Kubrā about the Baghdad shaykh Shihāb al-Dīn Suhrawardī, who did not listen to music: “Every blessing that is possible for a human being has been given to Shaykh Shihāb al-Dīn, except the taste for samāʿ.” And he told admiringly how Suhrawardī once arranged a samāʿ for a guest, then spent the night in prayer in a corner and in the morning said: “I knew nothing of it.”"
+        ]
+      },
+      {
+        "heading": "An argument among friends",
+        "paragraphs": [
+          "Put side by side, these passages show three schools with real differences. The Yasawīs remembered God aloud; the Naqshbandis held remembrance in silence; the Chishtīs listened to music. The differences were argued seriously, sometimes bitterly. The Silsila records a quarrel in Kish between a scholar and a shaykh who practised loud remembrance, which grew so heated that Aḥrār stepped in to protect the scholar from the shaykh's angry followers.",
+          "But what stands out in the sources is how often the masters refused to turn the difference into condemnation. Yasawī wins over his critic. Amīr Kulāl blesses the disciple who left his practice. Naqshband neither joins the music nor forbids it. Niẓām al-Dīn honours the shaykh who could not hear the singers. The disagreement was about the form of remembrance. On its aim, the masters agreed.",
+          "All the books quoted here are draft translations from the Persian, awaiting our editor's review."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "Khwāja Aḥmad Yasawī",
+        "href": "/masters/ahmad-yasawi"
+      },
+      {
+        "label": "Bahāʾ al-Dīn Naqshband",
+        "href": "/masters/bahauddin-naqshband"
+      },
+      {
+        "label": "Niẓām al-Dīn Awliyāʾ",
+        "href": "/masters/nizam-al-din-awliya"
+      },
+      {
+        "label": "Amīr Kulāl and Naqshband: two memories of one bond",
+        "href": "/journal/amir-kulal-and-naqshband-two-memories"
+      },
+      {
+        "label": "Fawāʾid al-fuʾād (edition)",
+        "href": "/editions/fawaid-al-fuad"
+      }
+    ],
+    "sources": [
+      "Aḥwāl wa sukhanān-i Khwāja ʿUbaydallāh Aḥrār, ed. ʿĀrif Nawshāhī, Khawāriq-i ʿādāt, anecdote 178 (printed p. 671). Sufi Atlas draft translation.",
+      "Muḥammad Bāqir, Maqāmāt-i Khwāja Naqshband, printed pp. 15–17 (the vision), 35–37 (Amīr Kulāl's circle, his last illness), 109 (the scholars at Sūkhār). Sufi Atlas draft translation.",
+      "Mawlānā Muḥammad Qāḍī, Silsilat al-ʿārifīn, pp. 129–130 (on samāʿ), 278–279 (the quarrel in Kish). Sufi Atlas draft translation.",
+      "Mawlānā Shihāb al-Dīn, Maqāmāt-i Amīr Kulāl, printed pp. 57–58 (the testament on samāʿ). Sufi Atlas draft translation.",
+      "Amīr Ḥasan Sijzī, Fawāʾid al-fuʾād, ed. Latif Malik, printed pp. 56–57, 60. Sufi Atlas draft translation."
+    ]
+  },
+  {
+    "slug": "ahrar-letters-to-herat-jami-navoi",
+    "title": "Letters to Herat: Khwāja Aḥrār writes to Jāmī and Nawāʾī",
+    "dek": "In the late fifteenth century the Naqshbandi master of Samarqand kept up a correspondence with the two great men of Timurid Herat, the poet Jāmī and the statesman ʿAlī Shīr Nawāʾī. His short letters, now translated, show a Sufi network used for one purpose above all: to protect ordinary people from the state.",
+    "date": "2026-12-20",
+    "category": "History",
+    "readingMinutes": 7,
+    "published": true,
+    "body": [
+      {
+        "paragraphs": [
+          "In the second half of the fifteenth century the Timurid world had two capitals of culture. Samarqand, north of the Amu Darya, was the seat of Khwāja ʿUbaydallāh Aḥrār (1404–1490), the master of the Naqshbandi order, whose word carried weight with the princes who ruled there. Herat, to the south, was the court of Sultan Ḥusayn Bāyqarā, where ʿAbd al-Raḥmān Jāmī (1414–1492) wrote his poetry and his lives of the saints, and where Amīr ʿAlī Shīr Nawāʾī (1441–1501) served as the sultan's companion and minister and wrote the works that made Chaghatay Turkic a literary language.",
+          "Jāmī was a Naqshbandi himself and admired Aḥrār deeply. Nawāʾī was Jāmī's close friend and disciple. A handful of Aḥrār's letters to the two men survive, gathered by the modern editor of Aḥrār's papers from Timurid sources. We have now translated them, in draft, as part of the Aḥwāl wa sukhanān volume. They are short, plain and practical. What they ask for, again and again, is help for people in trouble."
+        ]
+      },
+      {
+        "heading": "“Keep your noble mind under the burden of service”",
+        "paragraphs": [
+          "The one letter addressed to Nawāʾī himself answers a rumour. Word had reached Samarqand that the minister was tired of court life and thinking of withdrawing from the sultan's service. Aḥrār, who had never met him, wrote to ask him to stay:",
+          "“After the presentation of neediness, the submission of this poor one is that this poor one greatly longs to be honoured once with meeting you. I do not know how or when this felicity may come about. It is heard that, because of events, you sometimes become weary of attending on His Majesty. The request is that, so as to help the Muslims, you keep your noble mind under the burden of service.”",
+          "It is a striking request from a Sufi master. The ordinary Sufi advice to a weary courtier would be to leave the world. Aḥrār asks Nawāʾī to remain in it, because his place at the sultan's side lets him lift burdens from other people. And he promises that the inner life will not suffer for it, but grow: “such an opening will appear in your heart that, in the very midst of outward dispersion, taste, witnessing and presence with God (glory be to Him) will increase.”",
+          "The letter ends with a sentence that could stand as a summary of Aḥrār's whole public life: “To grieve for the Muslims at this time, when no one grieves for them, seems the best of works.”",
+          "It is reported that Nawāʾī kept the original of this letter among his papers. Whether or not that is so, he did stay at court for most of his life, and he spent his wealth on mosques, schools, hospitals and caravanserais across Khurasan."
+        ]
+      },
+      {
+        "heading": "A message passed through Jāmī",
+        "paragraphs": [
+          "Most of the letters to Herat went to Jāmī, and some of them were really meant for Nawāʾī and, through him, for the sultan. In one, Aḥrār asks Jāmī to visit the minister from time to time and to stiffen his resolve: “the request from you is that from time to time you go to attend on Mawlānā ʿAlī Shīr (God make eternal the shade of his kindness), bring this poor one's prayer to his noble mind, and ask that, purely for the sake of God (glory be to Him), he have no hesitation or worry in conveying to His Majesty what must be conveyed.”",
+          "The reason he gives is the same argument he used with every ruler: “What is good for the Muslims is in truth His Majesty's good in both worlds.” A just ruler, in this view, is not doing his subjects a favour. He is securing his own salvation.",
+          "Other letters to Jāmī are requests for particular people. One asks him to look kindly on a group of amirs from Samarqand who had crossed into Khurasan without permission and were pressing Aḥrār to intercede. Another commends a man of Marv who had helped Aḥrār on a journey long before, and asks Jāmī to repay the debt on his behalf: “Until now no repayment of that kindness has come from this poor one.”"
+        ]
+      },
+      {
+        "heading": "The master's own longing",
+        "paragraphs": [
+          "Not all the letters are business. Two of them, written to Jāmī, are almost private confessions. In one Aḥrār speaks of “the ruin of my states” and asks Jāmī to keep towards him “the way of compassion, which belongs to the character of the noble.” In the other he writes of his wish to come to Herat in person: “the longing and desire to kiss the threshold is great.”",
+          "It is unusual to see the most powerful Sufi of his age write in this register to a younger contemporary. The language is the courteous humility of Persian letter-writing, and should not be read too literally. But it also shows the friendship between the two men. Jāmī, for his part, honoured Aḥrār in verse: his poem Tuḥfat al-aḥrār, “The Gift of the Free”, is dedicated to him, and its title plays on his name."
+        ]
+      },
+      {
+        "heading": "The same voice at home",
+        "paragraphs": [
+          "The Herat letters are not a special case. Aḥrār wrote the same way to the rulers and amirs of Samarqand. In the year 880 (1475–76) a heavy levy known as the “ten-eleven” was laid on the poor. Aḥrār wrote to the ruler offering his own camels, horses and sheep, and added: “If you have mercy on the Muslims, we too will be in their line; and if the Muslims are to suffer hardship, at least let us not be separated from them.”",
+          "On another occasion, when the amirs were raising unlawful levies, he left the city and sent them a note of two lines: “one, 'Patience is the key to relief'; two, 'Do not, do not, lest you regret it and it turn out badly.'” In a third, he asks a sultan to free a man's son who was being held “without legal ground”.",
+          "Our earlier article on why Aḥrār farmed explains the background. Because he lived from his own land and not from princely gifts, he could speak to princes without fear. These letters show what he did with that freedom."
+        ]
+      },
+      {
+        "heading": "Why these letters matter",
+        "paragraphs": [
+          "For readers in Uzbekistan and Afghanistan, Jāmī and Nawāʾī are national classics, and Aḥrār is a revered saint whose shrine stands in Samarqand. These letters show the three of them as people in a working relationship: a master in one capital, a poet and a minister in the other, passing requests back and forth across the Amu Darya for the sake of people who could not speak for themselves.",
+          "They also correct a common picture of Sufism as a turning away from politics. In Aḥrār's circle, the inner life and public responsibility were one work. The highest service a man at court could do, he told Nawāʾī, was to stay there and carry other people's burdens.",
+          "The letters are part of our draft translation of the Aḥwāl wa sukhanān volume, awaiting our editor's review. The translations are our own, from the Persian."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "Khwāja ʿUbaydallāh Aḥrār",
+        "href": "/masters/khwaja-ahrar"
+      },
+      {
+        "label": "ʿAbd al-Raḥmān Jāmī",
+        "href": "/masters/abd-al-rahman-jami"
+      },
+      {
+        "label": "The Sayings, Letters and Wonders of Khwāja Aḥrār (edition)",
+        "href": "/editions/ahwal-ahrar"
+      },
+      {
+        "label": "“We are farmers”: why Khwāja Aḥrār chose the plough",
+        "href": "/journal/why-khwaja-ahrar-farmed"
+      }
+    ],
+    "sources": [
+      "Aḥwāl wa sukhanān-i Khwāja ʿUbaydallāh Aḥrār, ed. ʿĀrif Nawshāhī: Ruqaʿāt (letters) 15–21, 31 and 35, printed pp. 556–560 and 566–567. Sufi Atlas draft translation.",
+      "Further reading: Jo-Ann Gross and Asom Urunbaev, The Letters of Khwāja ʿUbayd Allāh Aḥrār and his Associates (Brill, 2002)."
+    ]
+  },
+  {
     "slug": "why-khwaja-ahrar-farmed",
     "title": "“We are farmers”: why Khwāja Aḥrār chose the plough over the patron",
     "dek": "The greatest Naqshbandi master of the fifteenth century was also one of the largest landowners of Transoxiana. His own sayings, now translated, explain why he chose to farm, what it cost him, and why his followers were told to hide their path inside ordinary work.",
