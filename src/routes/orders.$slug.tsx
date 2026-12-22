@@ -8,6 +8,7 @@ import { PageHeader, Panel, FieldLabel, Chip, Ornament } from "../components/ui-
 import { KubrawiyyaStory } from "../components/KubrawiyyaStory";
 import { YasawiyyaStory } from "../components/YasawiyyaStory";
 import { KhwajaganStory } from "../components/KhwajaganStory";
+import { ChishtiyyaStory } from "../components/ChishtiyyaStory";
 import { NaqshbandiyyaMasthead } from "../components/NaqshbandiyyaMasthead";
 import {
   ArrowRight,
@@ -51,6 +52,7 @@ function OrderPage() {
   if (order.slug === "kubrawiyya") return <KubrawiyyaStory />;
   if (order.slug === "yasaviyya") return <YasawiyyaStory />;
   if (order.slug === "khwajagan") return <KhwajaganStory />;
+  if (order.slug === "chishtiyya") return <ChishtiyyaStory />;
   if (order.slug === "naqshbandiyya") return <NaqshbandiyyaPage />;
 
   const relatedDownloads = library.filter((l) => l.order === order.slug);
