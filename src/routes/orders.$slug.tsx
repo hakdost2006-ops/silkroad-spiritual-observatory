@@ -10,6 +10,7 @@ import { YasawiyyaStory } from "../components/YasawiyyaStory";
 import { KhwajaganStory } from "../components/KhwajaganStory";
 import { ChishtiyyaStory } from "../components/ChishtiyyaStory";
 import { NaqshbandiyyaMasthead } from "../components/NaqshbandiyyaMasthead";
+import { NaqshbandiyyaPrinciples } from "../components/NaqshbandiyyaPrinciples";
 import {
   ArrowRight,
   BookOpenText,
@@ -226,20 +227,6 @@ function OrderPage() {
   );
 }
 
-const naqshbandiPrinciples = [
-  ["Hush dar dam", "Awareness in the breath", "Khwajagan inheritance"],
-  ["Nazar bar qadam", "Watchfulness over the step", "Khwajagan inheritance"],
-  ["Safar dar watan", "The inward journey home", "Khwajagan inheritance"],
-  ["Khalwat dar anjuman", "Solitude in the gathering", "Khwajagan inheritance"],
-  ["Yad kard", "Returning to remembrance", "Khwajagan inheritance"],
-  ["Baz gasht", "The return to God", "Khwajagan inheritance"],
-  ["Nigah dasht", "Guarding attention", "Khwajagan inheritance"],
-  ["Yad dasht", "Sustained recollection", "Khwajagan inheritance"],
-  ["Wuquf zamani", "Reckoning with time", "Later Naqshbandi formulation"],
-  ["Wuquf adadi", "Awareness of number", "Later Naqshbandi formulation"],
-  ["Wuquf qalbi", "Presence of the heart", "Later Naqshbandi formulation"],
-] as const;
-
 const naqshbandiTransmitters = [
   [
     "Sayyid Amir Kulal",
@@ -275,6 +262,7 @@ function NaqshbandiyyaPage() {
   return (
     <div>
       <NaqshbandiyyaMasthead />
+      <NaqshbandiyyaPrinciples />
       <section className="relative isolate overflow-hidden bg-lapis-deep text-ivory">
         {baha?.image && (
           <img
@@ -407,7 +395,7 @@ function NaqshbandiyyaPage() {
         </div>
       </section>
 
-      <section id="principles" className="bg-lapis-deep py-20 text-ivory">
+      <section className="bg-lapis-deep py-20 text-ivory">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="max-w-3xl">
             <div className="text-[11px] uppercase tracking-[0.28em] text-gold">
@@ -422,15 +410,6 @@ function NaqshbandiyyaPage() {
               inheritance traditionally associated with Abd al-Khaliq Ghijduwani; three further
               forms of vigilance are attached to Baha al-Din in the later Naqshbandi formulation.
             </p>
-          </div>
-          <div className="mt-12 grid gap-px overflow-hidden border border-ivory/15 bg-ivory/15 md:grid-cols-2 lg:grid-cols-3">
-            {naqshbandiPrinciples.map(([term, meaning, period]) => (
-              <div key={term} className="bg-lapis-deep p-6">
-                <div className="text-[9px] uppercase tracking-[0.2em] text-ivory/45">{period}</div>
-                <div className="mt-2 font-serif text-2xl text-gold-soft">{term}</div>
-                <div className="mt-2 text-sm text-ivory/70">{meaning}</div>
-              </div>
-            ))}
           </div>
           <div className="mt-10 max-w-3xl border-l-4 border-gold pl-6">
             <div className="font-serif text-2xl text-gold-soft">Khalwat dar anjuman</div>
